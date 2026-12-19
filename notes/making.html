@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halin: Making</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/notes/tokens.css">
+    <link rel="stylesheet" href="../css/notes/base.css">
+    <link rel="stylesheet" href="../css/notes/masthead.css">
+    <link rel="stylesheet" href="../css/notes/dock.css">
+    <link rel="stylesheet" href="../css/notes/tabs.css">
+    <link rel="stylesheet" href="../css/notes/end.css">
+    <link rel="stylesheet" href="../css/notes/motion.css">
+    <link rel="stylesheet" href="../css/notes/pages.css">
+    <link rel="stylesheet" href="../css/notes/glossary.css">
+    <link rel="stylesheet" href="../css/notes/print.css">
+    <link rel="stylesheet" href="../css/notes/hnotes.css">
+    <script src="../js/notes/base/core.js" defer></script>
+    <script src="../js/notes/base/theme.js" defer></script>
+    <script src="../js/notes/base/motion.js" defer></script>
+    <script src="../js/notes/text/pretty.js" defer></script>
+    <script src="../js/notes/text/width.js" defer></script>
+    <script src="../js/notes/pages/concept.js" defer></script>
+    <script src="../js/notes/reading/settings.js" defer></script>
+    <script src="../js/notes/reading/tocmenu.js" defer></script>
+    <script src="../js/notes/pages/settings.js" defer></script>
+    <script src="../js/notes/base/scrollfocus.js" defer></script>
+  </head>
+  <body class="cx-page pretty">
+    <header class="mast cx-mast">
+      <div class="mast-title">
+        <h1>Hǟlĭn</h1>
+        <p class="mast-sub">How the story was written</p>
+      </div>
+      <button type="button" class="tool set-btn" aria-expanded="false" aria-controls="settings">Settings<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L8 10l3.5-3.5"/></svg></button>
+      <div class="mast-tools-wrap" id="settings" role="group" aria-label="Settings" data-open-key="notes-settings-open" data-start="closed" hidden>
+        <div class="mast-tools">
+          <span class="set-close-part"><button type="button" class="tool set-close">Close</button></span>
+          <button type="button" class="tool" data-toggle="pretty" data-default="1" aria-pressed="true">Pretty wrap: on</button>
+          <button type="button" class="tool" id="t-store" aria-pressed="false">Remember settings: this tab</button>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="th-label">
+            <span class="tg-label" id="th-label">Theme</span>
+            <button type="button" class="tool" data-theme-set="dark" aria-pressed="true">Dark</button>
+            <button type="button" class="tool" data-theme-set="light" aria-pressed="false">Light</button>
+            <button type="button" class="tool" data-theme-set="system" aria-pressed="false">System</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="mo-label">
+            <span class="tg-label" id="mo-label">Motion</span>
+            <button type="button" class="tool" data-motion-set="system" aria-pressed="true">System</button>
+            <button type="button" class="tool" data-motion-set="reduced" aria-pressed="false">Reduced</button>
+            <button type="button" class="tool" data-motion-set="full" aria-pressed="false">Full</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="sp-label">
+            <span class="tg-label" id="sp-label">Scroll speed</span>
+            <button type="button" class="tool" data-speed-set="slow" aria-pressed="false">Slow</button>
+            <button type="button" class="tool" data-speed-set="normal" aria-pressed="true">Normal</button>
+            <button type="button" class="tool" data-speed-set="fast" aria-pressed="false">Fast</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="pw-label">
+            <span class="tg-label" id="pw-label">Page width</span>
+            <button type="button" class="tool" data-step="-4" aria-label="Narrower">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8h10"/>
+              </svg>
+            </button>
+            <output class="tg-out" id="t-width-out" aria-live="polite">76 rem</output>
+            <button type="button" class="tool" data-step="4" aria-label="Wider">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3v10M3 8h10"/>
+              </svg>
+            </button>
+            <button type="button" class="tool" data-width="full" aria-pressed="false">Full</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="toc-dock">
+      <button type="button" class="toc-tuck" aria-pressed="false" aria-label="Hide the settings button" title="Hide the settings button"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="toc-set" aria-expanded="false" aria-controls="settings">Settings</button>
+    </div>
+    <main class="cx">
+      <nav class="cx-tabs" aria-label="Pages">
+        <a class="tab" href="../index.html">Story</a>
+        <a class="tab" href="concept.html">Concept</a>
+        <a class="tab" href="summary.html">Summary</a>
+        <a class="tab" href="glossary.html">Glossary</a>
+        <a class="tab" href="yeirane.html">Yeirane</a>
+        <a class="tab" href="language.html">Language</a>
+        <a class="tab" href="ship.html">Ship</a>
+        <a class="tab" href="maps.html">Maps</a>
+        <a class="tab" href="self-analysis.html">Self-analysis</a>
+        <a class="tab" href="making.html" aria-current="page">Making</a>
+        <a class="tab" href="critics.html">Critics</a>
+        <a class="tab" href="credits.html">Credits</a>
+      </nav>
+      <p class="cx-title">How Halin was written, in my words.</p>
+      <h2 id="mk-who">Who wrote what</h2>
+      <section aria-labelledby="mk-who">
+        <p>Halin was written as a roleplay between me and Claude. I wrote every line of Matias. Claude played Korel, Heile, Orai, Sofija, the ship's council and every other voice, and wrote the narration. After each reply I wrote editing notes, and Claude applied them to the text, so every reply was corrected before it stayed. I take responsibility for the result.</p>
+      </section>
+      <h2 id="mk-rules">Skills and instructions</h2>
+      <section aria-labelledby="mk-rules">
+        <ul class="cx-conv">
+          <li>roleplay: one labelled reply per turn, stage directions limited to what a camera would see, my editing notes applied into the finished text.</li>
+          <li>halin-conlang and conlang: every native word, suffix and spelling recorded in a table and identical across chapters.</li>
+          <li>sally-anne: each character knows only what that character was told or read.</li>
+          <li>scientific-roleplay: the physical constraints apply on every turn, and machine output matches the dialogue under it.</li>
+          <li>fiscal-harm-guard: care with real debt crises and fiscal measures.</li>
+          <li>hyper-standardization, label-colons-and-indefinite-agents and standard-terminology: the block list of English patterns, colons after labels, no indefinite agents, and standard terms.</li>
+        </ul>
+      </section>
+      <h2 id="mk-ideas">Where the ideas came from</h2>
+      <section aria-labelledby="mk-ideas">
+        <h3>My own life</h3>
+        <p>The personal parts of the story are mine: Matias's Romanian family, the kürtőskalács and the Transylvanian food, the Romanian wording and the Romanian sentence to Orai, and the Laz song. Anything Laz is from self-study, and my study is almost always self-study.</p>
+        <h3>Poetic license</h3>
+        <p>In chapters 1 and 3 Matias is "humming" while he sings words. I use the word with the meaning of the Romanian verb <span lang="ro">a murmura</span>: singing in a long way, which is hard to describe in English.</p>
+        <h3>My studies and reading</h3>
+        <p>No specific course stands behind the story. The politics, the languages and the history come from self-study.</p>
+        <h3>The European Union</h3>
+        <p>I chose the European Union because I genuinely love it and its slogans, while being a eurosceptic. Both sides are in the story: the council plays the anthem and quotes the motto and the Schuman declaration, and the canteen answers with the Troika, the euro and the distance from Brussels.</p>
+        <h3>Picardie debout!</h3>
+        <p>The chant of chapter 4 is inspired by "Picardie debout!", the slogan of François Ruffin's campaign of 2017 in the Somme and the name of his movement. I named the ship Picardie so that the "debout" and the regionalism would fit. The <a href="self-analysis.html#sa-miniature">self-analysis</a> explains Picard regionalism and its parallels in the story.</p>
+        <h3>NATO</h3>
+        <p>The story is also a critique of NATO, which Romania cannot leave and should not. The fleet opens a hole in an air defense, a government walks through it ten days later, and the statement of the North Atlantic Council calls it self-defense.</p>
+        <h3>Games and media</h3>
+        <p>The Yeirane were inspired by the Rama, a species of plant beings in The Fermi Paradox, a strategy game by Anomaly Games in which the player guides civilizations through their history. I played the game and led the Rama.</p>
+        <p>The ship was inspired by IXION, and then by No Man's Sky. Much of the rest of the story was inspired by the real world. Kurzgesagt documented the limits of space travel, moving stars and other technology, and its video on terraforming Mars inspired the planet rich in oxygen, burnt like Mars after the lasers.</p>
+        <h3>Science and spaceflight</h3>
+        <p>The science is my own study. The Kardashev and Barrow scales are mine, and I already knew the superheavy elements. Claude supplied the rest, such as the exact numbers and the checks that made the worldbuilding consistent. The precursors of amino acids in chapter 14 were found by Claude after I asked it to find them. Claude chose molecules that water and hot basalt can make with no life involved: the keto acids of valine, leucine and isoleucine, and six aldehydes that give valine, leucine, isoleucine, phenylalanine, methionine and threonine through the Strecker reaction with ammonia and cyanide. Lysine, histidine and tryptophan are absent because they need longer chains of reactions, and the reply of JAMSTEC and JAXA names the measurements that would tell this chemistry apart from life: the mirror forms of 2-methylbutanal, carbon-13 and deuterium in the aldehydes, and a second borehole. The plasma wall is real as the Voyager probes crossed it at the edge of our solar system. The Casimir drive is an expansion of the Casimir effect.</p>
+      </section>
+      <h2 id="mk-title">The title</h2>
+      <section aria-labelledby="mk-title">
+        <p>Halin is the cube Korel teaches Matias in chapter 1, the word for a friend whose head you touched, two curves standing apart at the bottom and leaning in until they touch at the top. Leaning a little further gives the sign for the press that makes a child.</p>
+      </section>
+      <h2 id="mk-numbers">Numbers</h2>
+      <section aria-labelledby="mk-numbers">
+        <p>The figures below were counted from the story on 19 December 2026. Spoken words leave out the speaker's name, the stage directions in italics and the translations in brackets. Native lines count as spoken. Next to the average length of a reply, each speaker has the median, the length of the middle reply when all of a speaker's replies are lined up from shortest to longest, since a few long replies pull the average up.</p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Spoken words by speaker, the eight who speak most, of 31 speakers and 40,770 spoken words</caption>
+            <thead>
+              <tr>
+                <th>Speaker</th>
+                <th>Replies</th>
+                <th>Spoken words</th>
+                <th>Average</th>
+                <th>Median</th>
+                <th>Replies with a stage direction</th>
+                <th>Contractions per thousand words</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Korel</th>
+                <td class="num" data-label="Replies">458</td>
+                <td class="num" data-label="Spoken words">23,668</td>
+                <td class="num" data-label="Average">51.7</td>
+                <td class="num" data-label="Median">43</td>
+                <td class="num" data-label="Replies with a stage direction">331</td>
+                <td class="num" data-label="Contractions per thousand words">2.2</td>
+              </tr>
+              <tr>
+                <th>Matias</th>
+                <td class="num" data-label="Replies">433</td>
+                <td class="num" data-label="Spoken words">5,543</td>
+                <td class="num" data-label="Average">12.8</td>
+                <td class="num" data-label="Median">10</td>
+                <td class="num" data-label="Replies with a stage direction">90</td>
+                <td class="num" data-label="Contractions per thousand words">17.9</td>
+              </tr>
+              <tr>
+                <th>Marek</th>
+                <td class="num" data-label="Replies">34</td>
+                <td class="num" data-label="Spoken words">2,271</td>
+                <td class="num" data-label="Average">66.8</td>
+                <td class="num" data-label="Median">68</td>
+                <td class="num" data-label="Replies with a stage direction">30</td>
+                <td class="num" data-label="Contractions per thousand words">11.9</td>
+              </tr>
+              <tr>
+                <th>Sofija</th>
+                <td class="num" data-label="Replies">123</td>
+                <td class="num" data-label="Spoken words">1,816</td>
+                <td class="num" data-label="Average">14.8</td>
+                <td class="num" data-label="Median">10</td>
+                <td class="num" data-label="Replies with a stage direction">68</td>
+                <td class="num" data-label="Contractions per thousand words">20.4</td>
+              </tr>
+              <tr>
+                <th>Defense control</th>
+                <td class="num" data-label="Replies">9</td>
+                <td class="num" data-label="Spoken words">777</td>
+                <td class="num" data-label="Average">86.3</td>
+                <td class="num" data-label="Median">65</td>
+                <td class="num" data-label="Replies with a stage direction">0</td>
+                <td class="num" data-label="Contractions per thousand words">6.4</td>
+              </tr>
+              <tr>
+                <th>Aurélien</th>
+                <td class="num" data-label="Replies">12</td>
+                <td class="num" data-label="Spoken words">706</td>
+                <td class="num" data-label="Average">58.8</td>
+                <td class="num" data-label="Median">62</td>
+                <td class="num" data-label="Replies with a stage direction">7</td>
+                <td class="num" data-label="Contractions per thousand words">2.8</td>
+              </tr>
+              <tr>
+                <th>Kaarel</th>
+                <td class="num" data-label="Replies">10</td>
+                <td class="num" data-label="Spoken words">569</td>
+                <td class="num" data-label="Average">56.9</td>
+                <td class="num" data-label="Median">67</td>
+                <td class="num" data-label="Replies with a stage direction">10</td>
+                <td class="num" data-label="Contractions per thousand words">1.8</td>
+              </tr>
+              <tr>
+                <th>Eleni</th>
+                <td class="num" data-label="Replies">5</td>
+                <td class="num" data-label="Spoken words">541</td>
+                <td class="num" data-label="Average">108.2</td>
+                <td class="num" data-label="Median">87</td>
+                <td class="num" data-label="Replies with a stage direction">4</td>
+                <td class="num" data-label="Contractions per thousand words">0.0</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Korel is the most verbose speaker of the story, with four times Matias's words and replies of a median of 43 words against Matias's 10. Korel is a researcher who explains in full, with sources and caveats. Korel is the interpreter between Matias, Orai and the contact office, and most of Korel's lines explain something, a law, a body, a script, a history, to a human who knows none of it. Korel also contracts almost nothing, about 2 contractions per thousand words against about 18 for Matias, which suits a speaker of a second language who marks how sure each sentence is.</p>
+      </section>
+      <footer class="end">
+        <p>The <a href="critics.html">critics page</a> answers objections to the way the story was written, and the <a href="credits.html">credits page</a> lists the works it draws on.</p>
+      </footer>
+
+    </main>
+  </body>
+</html>

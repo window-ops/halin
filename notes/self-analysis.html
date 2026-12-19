@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halin: Self-analysis</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/notes/tokens.css">
+    <link rel="stylesheet" href="../css/notes/base.css">
+    <link rel="stylesheet" href="../css/notes/masthead.css">
+    <link rel="stylesheet" href="../css/notes/dock.css">
+    <link rel="stylesheet" href="../css/notes/tabs.css">
+    <link rel="stylesheet" href="../css/notes/end.css">
+    <link rel="stylesheet" href="../css/notes/motion.css">
+    <link rel="stylesheet" href="../css/notes/pages.css">
+    <link rel="stylesheet" href="../css/notes/glossary.css">
+    <link rel="stylesheet" href="../css/notes/print.css">
+    <link rel="stylesheet" href="../css/notes/hnotes.css">
+    <script src="../js/notes/base/core.js" defer></script>
+    <script src="../js/notes/base/theme.js" defer></script>
+    <script src="../js/notes/base/motion.js" defer></script>
+    <script src="../js/notes/text/pretty.js" defer></script>
+    <script src="../js/notes/text/width.js" defer></script>
+    <script src="../js/notes/pages/concept.js" defer></script>
+    <script src="../js/notes/reading/settings.js" defer></script>
+    <script src="../js/notes/reading/tocmenu.js" defer></script>
+    <script src="../js/notes/pages/settings.js" defer></script>
+    <script src="../js/notes/base/scrollfocus.js" defer></script>
+  </head>
+  <body class="cx-page pretty">
+    <header class="mast cx-mast">
+      <div class="mast-title">
+        <h1>Hǟlĭn</h1>
+        <p class="mast-sub">A reading of the work</p>
+      </div>
+      <button type="button" class="tool set-btn" aria-expanded="false" aria-controls="settings">Settings<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L8 10l3.5-3.5"/></svg></button>
+      <div class="mast-tools-wrap" id="settings" role="group" aria-label="Settings" data-open-key="notes-settings-open" data-start="closed" hidden>
+        <div class="mast-tools">
+          <span class="set-close-part"><button type="button" class="tool set-close">Close</button></span>
+          <button type="button" class="tool" data-toggle="pretty" data-default="1" aria-pressed="true">Pretty wrap: on</button>
+          <button type="button" class="tool" id="t-store" aria-pressed="false">Remember settings: this tab</button>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="th-label">
+            <span class="tg-label" id="th-label">Theme</span>
+            <button type="button" class="tool" data-theme-set="dark" aria-pressed="true">Dark</button>
+            <button type="button" class="tool" data-theme-set="light" aria-pressed="false">Light</button>
+            <button type="button" class="tool" data-theme-set="system" aria-pressed="false">System</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="mo-label">
+            <span class="tg-label" id="mo-label">Motion</span>
+            <button type="button" class="tool" data-motion-set="system" aria-pressed="true">System</button>
+            <button type="button" class="tool" data-motion-set="reduced" aria-pressed="false">Reduced</button>
+            <button type="button" class="tool" data-motion-set="full" aria-pressed="false">Full</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="sp-label">
+            <span class="tg-label" id="sp-label">Scroll speed</span>
+            <button type="button" class="tool" data-speed-set="slow" aria-pressed="false">Slow</button>
+            <button type="button" class="tool" data-speed-set="normal" aria-pressed="true">Normal</button>
+            <button type="button" class="tool" data-speed-set="fast" aria-pressed="false">Fast</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="pw-label">
+            <span class="tg-label" id="pw-label">Page width</span>
+            <button type="button" class="tool" data-step="-4" aria-label="Narrower">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8h10"/>
+              </svg>
+            </button>
+            <output class="tg-out" id="t-width-out" aria-live="polite">76 rem</output>
+            <button type="button" class="tool" data-step="4" aria-label="Wider">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3v10M3 8h10"/>
+              </svg>
+            </button>
+            <button type="button" class="tool" data-width="full" aria-pressed="false">Full</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="toc-dock">
+      <button type="button" class="toc-tuck" aria-pressed="false" aria-label="Hide the settings button" title="Hide the settings button"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="toc-set" aria-expanded="false" aria-controls="settings">Settings</button>
+    </div>
+    <main class="cx">
+      <nav class="cx-tabs" aria-label="Pages">
+        <a class="tab" href="../index.html">Story</a>
+        <a class="tab" href="concept.html">Concept</a>
+        <a class="tab" href="summary.html">Summary</a>
+        <a class="tab" href="glossary.html">Glossary</a>
+        <a class="tab" href="yeirane.html">Yeirane</a>
+        <a class="tab" href="language.html">Language</a>
+        <a class="tab" href="ship.html">Ship</a>
+        <a class="tab" href="maps.html">Maps</a>
+        <a class="tab" href="self-analysis.html" aria-current="page">Self-analysis</a>
+        <a class="tab" href="making.html">Making</a>
+        <a class="tab" href="critics.html">Critics</a>
+        <a class="tab" href="credits.html">Credits</a>
+      </nav>
+      <p class="cx-title">A reading of Halin as a literary work: its form, structure, characters, themes and the political miniature it builds. The page describes and sets no verdict. Real events are given with sources at the end.</p>
+      <h2 id="sa-overview">Overview</h2>
+      <section aria-labelledby="sa-overview">
+        <p>Halin is a first contact story of fourteen chapters, written as a roleplay and edited into a text that reads as a play with narration and screens. It covers about six months, from the first landing on Ornesh in late November 2128 to the borehole results on TOI-9184.01 at the end of May 2129. Its genre is science fiction of the near-realist kind with one speculative premise, the Casimir bubble, and ordinary physics, chemistry and politics everywhere else. The question set at its head is how beings with another body perceive love and friendship.</p>
+      </section>
+      <h2 id="sa-form">Form: dialogue, narration and screens</h2>
+      <section aria-labelledby="sa-form">
+        <p>The text has three layers. Most of it is dialogue, each line under its speaker's name, with stage directions in italics that describe what a camera would see. Narration opens scenes and moves time, in the present tense. The third layer is the screens, sixty-seven documents drawn as the devices would show them, from suit displays and printer slips to Korel's slate, command consoles, the decay tally, banknotes, ballots and the cards on the canteen trays.</p>
+        <p>The screens do work the dialogue cannot do. They show figures that characters would not recite (the datasheet of the fleet, the Casimir bank at 31%, the vote by group and constituency), they show institutions in their own voice (the code of public order of Uusti, the encyclopedia of the Naiir Islands, the letters of the ECB and of JAMSTEC and JAXA) and they make the alien script visible as cubes beside their translations. Several turning points happen on a screen, such as the calendar questionnaire that sets Matias's suit to the common day, the PARALLAX comparison, the decay chains above element 118, the oxygen band at 1.27 micrometers.</p>
+      </section>
+      <h2 id="sa-structure">Structure and time</h2>
+      <section aria-labelledby="sa-structure">
+        <p>The chapters fall into three movements. Chapters 1 to 5 alternate between the surface and the ship over ten days: contact, the north coast, the protest aboard, the laws and history of Uusti. Chapters 6 to 11 follow the consequences over three months: an early election in Uusti, the war, Korel's boarding, the first parliament of the ship, the departure from the system and the referendum on the euro. Chapters 12 to 14 are the passage and arrival: the bubble, the new star, the planet of oxygen.</p>
+        <p>Time is counted precisely and in two systems. Each chapter after the fifth opens with the day count since the first landing and the date on Earth. Scenes on the surface also give the slate's clock on the thirty hours of Ornesh, and chapter 6 gives the date in the common calendar. The double clock separates the two worlds even within a single sentence, as when the lander docks "at 25:21 by the slate's clock, 11:42 by the ship's".</p>
+      </section>
+      <h2 id="sa-voices">Voices and point of view</h2>
+      <section aria-labelledby="sa-voices">
+        <p>The two main voices differ in length and in function. Matias speaks in short lines, a median of ten words, often questions or flat statements of human facts. Korel speaks in long ones, a median of forty-three words, because Korel is a researcher who explains, the interpreter between Matias and Orai, and the first member of the species to answer for a whole world. The <a href="making.html">Making page</a> gives the counts.</p>
+        <p>Each character knows only what that character was told or read. Korel knows humanity only from the texts the ship sent, and says so each time, Orai knows neither human nor auxiliary language and Sofija learns about the Yeirane from Matias and the canteen. Korel's relays of Orai stay hedged ("I think it means").</p>
+      </section>
+      <h2 id="sa-characters">Characters</h2>
+      <section aria-labelledby="sa-characters">
+        <ul class="cx-conv">
+          <li>Matias: born on the ship, of a Romanian family, sent down with the surface team. He reads human politics through its parallels, names Turkey and Syria, quotes Eliade and remembers Laz, and seeks a friend for life.</li>
+          <li>Korel Yashi: a researcher of Uusti, thirty-one years of Ornesh old, grown in Kelsani near the north coast. Careful with the law of the president, marking every opinion as an opinion, Korel becomes the first non-human aboard and is elected president of the ship's parliament.</li>
+          <li>Heile Rasho: head of the coastal station, who opens the tour and closes the gate (and also takes the cord).</li>
+          <li>Orai Kautash: the oldest knot writer of Shainora, whose cords are not accepted at the border of Uusti.</li>
+          <li>Sofija Kazlauskaitė: a year above Matias at the ship school, shy, the first woman Korel speaks with.</li>
+          <li>Marek Novák and the voices of command, defense control and the science office: the ship's practical voice, explaining spin, hydrogen and the bank.</li>
+          <li>The members of the parliament, each from a family of a member state: Aurélien Dubois, Eleni Papadaki, Tomás Ferreira, Lukas Hoffmann, Kaarel Tamm, Emir Kovačević, Mette Lindholm, Ilze Bērziņa, Johan Eriksson, Sofia Andrade, Desislava Petrova, Ioana Marin.</li>
+        </ul>
+      </section>
+      <h2 id="sa-setting">Setting: two societies side by side</h2>
+      <section aria-labelledby="sa-setting">
+        <p>The two settings mirror each other. Ornesh is a planet of states with borders, laws and wars, seen from a station on the coast of Uusti. The Picardie is a closed society of about six thousand people, a fragment of the European Union governed from forty-seven light-years away. Each looks at the other through the texts it receives: the Yeirane read human history and find similarities with their own, and the ship hears of Uusti's laws and recognizes its own past. The settings are also physical, with basalt and black water on the coast, a turning hull and recycled water on the ship, and in both places soil, the light bed rebuilt on deck 6.</p>
+      </section>
+      <h2 id="sa-themes">Themes</h2>
+      <section aria-labelledby="sa-themes">
+        <ul class="cx-conv">
+          <li>Touch and friendship: the title cube, halin, is friendship made by touch and renewed by smell. Every meeting of Matias and Korel tests what is left of it through a suit, a glove and a visor, until the hands clasped in chapter 9.</li>
+          <li>Body and perception: the story builds a body different in sex, senses, food, sleep and age, and asks what friendship and love can mean to it. Korel sees in the violet, cannot cry and reads feelings by smell. Matias cannot press a head.</li>
+          <li>Language and power: the cubes of the auxiliary language replaced the old scripts, Latin letters arrive on signs after the humans, Tali lives in cords the state will not accept as proof. The story treats each script as a political fact.</li>
+          <li>Consent and votes: the vote of the north coast under soldiers, the early election in Uusti, the protest aboard, the parliament's votes with their figures, the referendum. The question of who decides for whom runs through every chapter.</li>
+          <li>Empire and extraction: the East digs the West and the moons, the Union writes rules for a ship it cannot see, and the fleet needs water that others own. Korel and Matias agree that empires end only for others to begin.</li>
+          <li>Money: the thirty million euro note, the common money that failed, the Picardian euro pegged a million to one. Money in the story is a statement about belonging before it is a means of payment.</li>
+        </ul>
+      </section>
+      <h2 id="sa-motifs">Motifs and symbols</h2>
+      <section aria-labelledby="sa-motifs">
+        <ul class="cx-conv">
+          <li>The white line: the protocol distance painted 2 meters from the ramp, crossed by the boots on the first day and stood on by Korel each time after.</li>
+          <li>The knotted cord: the year of a village, Matias's name tied into it, the cord taken at the gate, the border recorded in cords.</li>
+          <li>The cube: the unit of the script, Korel's mark as president drawn in three strokes, the battery of the slate drawn as nested cubes.</li>
+          <li>Soil: the tray in the lander, the bed on deck 6, the tray at the president's place, the soil for two feet under a canteen table.</li>
+          <li>The cradle: Tsiolkovsky's line, which Marek quotes, about Earth as the cradle of humanity. The ship is a cradle for those born aboard, and Ornesh a cradle with no way out for the Yeirane.</li>
+          <li>Warmth: the first word a child says to the glove, "Ȩ̄ĭlǟ!", warm.</li>
+        </ul>
+      </section>
+      <h2 id="sa-miniature">The political miniature</h2>
+      <section aria-labelledby="sa-miniature">
+        <p>Every state of Ornesh and every faction of the ship has real counterparts, combined and transposed. </p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>In the story</th>
+                <th>Parallels</th>
+                <th>Points of contact in the text</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Uusti</th>
+                <td data-label="Parallels">Turkey turning into Syria</td>
+                <td data-label="Points of contact in the text">A founder who reformed the script, gave families second names and took land for the state, as Mustafa Kemal Atatürk did with the alphabet of 1928 and the Surname Law of 1934; a long-serving president protected by an insult law, as under Article 299 of the Turkish penal code and Recep Tayyip Erdoğan; a successor who inherits his parent's party and wins an early election, whom Matias calls "Bashar" after Bashar al-Assad, followed by war. Uusti takes in families from a war, as Turkey took in Syrians.</td>
+              </tr>
+              <tr>
+                <th>Ishelli-Grav</th>
+                <td data-label="Parallels">The United States; China and the Soviet Union</td>
+                <td data-label="Points of contact in the text">The largest economy and army; companies that own the West's mines and plantations; a coup supported in the West. One language imposed on schools and courts, western music banned and human texts cut by a state office.</td>
+              </tr>
+              <tr>
+                <th>Orhuun</th>
+                <td data-label="Parallels">Chile and Guatemala; Ukraine</td>
+                <td data-label="Points of contact in the text">A coup backed by the great power, a military council of about twenty years, land returned to foreign companies; drones over the capital and its power stations, which Korel compares to Ukraine.</td>
+              </tr>
+              <tr>
+                <th>Keshtari</th>
+                <td data-label="Parallels">The Caucasus; Kurdistan</td>
+                <td data-label="Points of contact in the text">Mountain valleys with many languages written in a borrowed alphabet that does not fit them; poor, at war and united against the opening of new mines.</td>
+              </tr>
+              <tr>
+                <th>Naiir Islands</th>
+                <td data-label="Parallels">Chile under Pinochet; Austria and Switzerland; Iceland</td>
+                <td data-label="Points of contact in the text">A general backed by officers trained abroad, opponents detained and never found, a lost vote on extending his rule after seventeen years and his exit the following year, as in Chile from 1973 to 1990; neutrality guaranteed by both blocs; islands once occupied as a base for a foreign fleet.</td>
+              </tr>
+              <tr>
+                <th>Tal-Seraan and the south</th>
+                <td data-label="Parallels">Saudi Arabia, Mecca; Yemen; Oman; the United Arab Emirates</td>
+                <td data-label="Points of contact in the text">Five states sharing a language and a faith; the richest sells its warm stone to the great power; a holy city of pilgrims; the poorest on the salt flats; the last state ruled openly by one house; a union of oasis towns.</td>
+              </tr>
+              <tr>
+                <th>The north coast, Tali, Shainora</th>
+                <td data-label="Parallels">The Laz coast; Indigenous questions such as the Navajo</td>
+                <td data-label="Points of contact in the text">A small language of a north coast, which Korel compares to Laz; a border recorded in a form the state will not accept as proof; a language Matias cannot learn, as he says of Navajo.</td>
+              </tr>
+              <tr>
+                <th>The ista</th>
+                <td data-label="Parallels">The euro</td>
+                <td data-label="Points of contact in the text">A common money of several states without the great power, whose banks fail in one member while another refuses to pay for them.</td>
+              </tr>
+              <tr>
+                <th>The Picardie</th>
+                <td data-label="Parallels">The European Union in miniature</td>
+                <td data-label="Points of contact in the text">The Schengen line at the airlock, the euro in the accounts, the Draghi report as Union law, the Troika remembered by Greek and Portuguese families, Åland, Greenland and Bosnia's High Representative as models, Article 50 as the risk of leaving the euro, the rules of Strasbourg for the parliament.</td>
+              </tr>
+              <tr>
+                <th>The fleet in the war</th>
+                <td data-label="Parallels">NATO in Libya, Iraq and Syria</td>
+                <td data-label="Points of contact in the text">Fighters that open a hole in an air defense, a government that walks through it ten days later, the statements of the North Atlantic Council and the Union, and Emir's warning from Bosnia and Iraq that leaving is also a choice with a history.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Picard regionalism</h3>
+        <p>Picardy, the Aisne, the Oise and the Somme around Amiens, was a region of France until 1 January 2016, when it was merged with Nord-Pas-de-Calais into Hauts-de-France, with its seat in Lille. In February 2009, when a committee chaired by Édouard Balladur considered dividing the region among its neighbors, the petition "Touche pas à ma Picardie" gathered more than 34,000 signatures within weeks, and after the merger members of the National Assembly tabled a bill to restore the region. Picard, the Romance language of the area, joined the list of regional languages taught in state schools in December 2021. In 2017 François Ruffin gave this regionalism a left-wing form with Picardie debout!, a movement launched beside the workers of the Whirlpool factory in Amiens, with the Amiens puppet Lafleur as its symbol.</p>
+        <ul class="cx-conv">
+          <li>The name: the region left the map in 2016, and the ship takes its name in 2058. Aurélien Dubois says in the canteen that the movement came from the region the ship is named after and asked for the same thing, to be heard by the people who decide.</li>
+          <li>The distance: Picard regionalists object that decisions moved from Amiens to Lille. The council of the Picardie is appointed by ESA, and its requests wait for Brussels, forty-seven light-years away.</li>
+          <li>The demand: Picardie debout! sought a seat in the National Assembly, and Ruffin won it. The canteen asks for a seat and a vote, and receives a parliament of 45 seats, with constituencies by deck and frigate.</li>
+          <li>Work: the factories of Amiens have their counterpart in the recyclers, the reactor and the hydroponics, whose crews support the protest.</li>
+          <li>The language: Picard spent decades treated as a patois before the school list of 2021. On Ornesh, Tali is spoken by a small people of the north coast, and its knot cords are not accepted as proof.</li>
+          <li>The limit: most of the canteen wants a stronger voice inside the Union, through a seat, the autonomy of Åland or a common budget, and the exit of Greenland is one answer among many.</li>
+        </ul>
+      </section>
+      <h2 id="sa-intertexts">Intertexts</h2>
+      <section aria-labelledby="sa-intertexts">
+        <ul class="cx-conv">
+          <li>Mircea Eliade's Bengal Nights and Maitreyi Devi's reply, It Does Not Die: two books about the same months, one from each side, which Korel compares to the auxiliary language's rule that a sentence about another's feeling is marked as a guess.</li>
+          <li>Lojban: the human language of logic that Matias names. Korel answers that the cubes went further and left no room for a second meaning.</li>
+          <li>The Pioneer plaque, Fermi's question, the Great Filter and Tsiolkovsky: the human texts through which the Yeirane first imagined humans and their own isolation.</li>
+          <li>The motto In varietate concordia, the Schuman declaration and the Ode to Joy in the council's address; "Picardie debout!", from the slogan of François Ruffin, and "Liberté, égalité, fraternité, ou la mort" in the canteen.</li>
+          <li>Heyamo, a Laz work song, and the song of the cord; a Latin marching song invented for the story.</li>
+          <li>The Fermi Paradox, the game by Anomaly Games, for the Yeirane. Its Rama are tall, intelligent plants that walk slowly, so they first domesticate crabs to move faster and later build spacesuits with mechanical legs like those of a spider. The Yeirane are small and have six legs of their own, and they share with the Rama the question of how a plant becomes a civilization that travels.</li>
+          <li>IXION and No Man's Sky for the ship, and Kurzgesagt for the limits of travel.</li>
+          <li>Kurzgesagt's video on terraforming Mars, for TOI-9184.01. Lasers melt the surface of Mars and release the oxygen in its rocks. After fifty years the air is almost pure oxygen, hard to breathe and very flammable, and the ground is lava and ash. Mars then receives nitrogen. TOI-9184.01 resembles Mars before that step.</li>
+        </ul>
+      </section>
+      <h2 id="sa-style">Language and style</h2>
+      <section aria-labelledby="sa-style">
+        <p>The English of the story is plain and standard, with metric units, straight dates and figures, and stage directions limited to what can be seen. Native lines are spelled in extended Latin with diacritics that mark the Yeirane's sounds and contain a translation in brackets. The auxiliary language, with its evidential marking, shapes Korel's English, as Korel marks guesses as guesses and opinions "with the cube for opinion on it".</p>
+      </section>
+      <h2 id="sa-science">Science as a constraint on the plot</h2>
+      <section aria-labelledby="sa-science">
+        <p>The physics drives the plot. The fleet cannot leave without hydrogen for the wall, so it must negotiate for water with Uusti, which ties it to Uusti's politics and war. Iiler offers hydrogen without a landlord. The Casimir bank needs about three months to recharge, so every jump is followed by a stay, and the stay at TOI-9184.01 brings the boreholes. Spin gravity explains how a body of 85 centimeters boards a turning hull. The chemistry of the last chapter meets the same standard: precursors of six essential amino acids in basalt pores, explained by water and hot rock, with no life involved.</p>
+      </section>
+      <h2 id="sa-ending">The ending</h2>
+      <section aria-labelledby="sa-ending">
+        <p>The story ends in orbit, without a settlement and without life. The planet of oxygen is burnt and drying, the boreholes find chemistry, the institutes on Earth confirm that it fits a world without life. The last scene goes to the livestock chamber, where Korel meets cows and chickens, the animals of the human cradle, and then to the light bed, where Korel stands in soil under lamps with a parent's three signs saved on the slate. The question of the story, friendship across bodies, is answered as three people standing together with a world is still to be found.</p>
+      </section>
+      <h2 id="sa-open">Open questions</h2>
+      <section aria-labelledby="sa-open">
+        <p>The story is finished and leaves some questions open. The answers below are partial answers to the most significant ones.</p>
+        <h3>Is Iles Raneke still alive?</h3>
+        <p>Yes. Iles founded Uusti about 140 years ago, late in life, among a people who live five hundred years and more. Iles now stands with the very old in a public light bed of Raisala, in deep soil, and has made no sign for years. That the founder lives is common knowledge, and few are allowed near the bed. When Korel says that Iles is history now, the sentence is about the deeds, which are already in the school books. The silence may come from age, from choice or from the guards at the bed. Orai remembers that Iles said little and did much.</p>
+        <h3>Will the cord come back?</h3>
+        <p>At the gate, Heile Rasho gives the official reason for keeping the cord. On the north coast only the owner of the land can receive a guest, so Uusti treats the knot that records the first human guest as a land record, written in Tali. The new law for diplomats lists the cords beside salt, iron and foreign plants, and Heile applies it as written. The cord now lies in a drawer of the station with an attached request, and Raisala has read the request more than once.</p>
+        <p>The political reason is recognition. The villages already have photographs of their cords as proof of the old border, and Raisala decides whether to consider them. A cord given to a guest from another world presents Tali as a people who can receive guests in their own name, a right that Uusti reserves for the state.</p>
+        <p>Korel suspects that there may be an order given by the president to block the cord and admits to having no proof. Raisala may still be processing the request, or may have stopped caring about it. In Shainora the visit remains on record, in the second knot that Orai tied into the cord of the year.</p>
+        <h3>Is there life on TOI-9184.01?</h3>
+        <p>The evidence leans toward chemistry without life. A second borehole, a few kilometers away from the first, finds eight aldehydes. Each aldehyde can turn into one amino acid when ammonia and cyanide are present. Six of them were also in the first borehole. They give valine, leucine, isoleucine, phenylalanine, methionine and threonine, which humans, cows, chickens and other animals of Earth must get from food. The other two are new. Formaldehyde gives glycine, and glycolaldehyde gives serine. Adult humans make enough of both, but young chickens grow so fast that they also need them in their food.</p>
+        <p>Molecules of 2-methylbutanal come in two versions, left-handed and right-handed, which mirror each other like a pair of hands. Chemistry without life normally makes as many left-handed molecules as right-handed ones, while life usually makes only one of the two versions. In the new sample, 52 of every 100 molecules are left-handed and 48 are right-handed. The result is close to what chemistry makes, with a small difference that remains unexplained. Some meteorites show a similar difference in amino acids that formed without life. The institutes on Earth still conclude that chemistry made the molecules, and they request a third sample from deeper down.</p>
+        <h3>What happens to Uusti after the war?</h3>
+        <p>The war ends in an armistice. The front settles north of the prewar border, and both governments claim victory. Talne Lorne is the first leader since Iles Raneke to extend Uusti to the north, and places the occupied territory under military administration. Its population has never consented to the rule of Uusti. Raisala announces a plebiscite on annexation, following the precedent of the north coast, where the ballots were printed in cubes that the villagers could not read and soldiers stood at the ballot box. The fleet is already past the plasma wall, and the news reaches it late, through a buoy, in a few lines.</p>
+        <h3>What are elements 119 and 120 called?</h3>
+        <p>The claim is accepted as a joint one, and each laboratory proposes one name. The ship proposes picardium for element 119. The laboratory of Uusti proposes elasium for element 120, after Elas, the star of Ornesh. The government in Raisala would prefer ranekium, after Iles Raneke, and the laboratory has yet to answer. Until the names are approved, the tables keep the placeholders ununennium and unbinilium.</p>
+      </section>
+      <h2 id="sa-limits">Where the miniature stops making sense</h2>
+      <section aria-labelledby="sa-limits">
+        <ul class="cx-conv">
+          <li>The parallels combine: Uusti is Turkey and Syria at different moments, the Naiir Islands are Chile, Austria and Iceland. No state of Ornesh maps to one country.</li>
+          <li>The Picardie has no market and no bank to close, as its speakers say, so the euro crisis returns as memory and symbol more than as economics.</li>
+          <li>The biology changes the politics: a society where poverty shows in the shape of the body, where lies end at the next touch, and where lives last five hundred years, has no exact human counterpart.</li>
+          <li>The humans have the only way through the wall, so the ship is at once a small polity and the strongest power in the system, a position no member state of the Union has.</li>
+        </ul>
+      </section>
+      <h2 id="sa-sources">Sources</h2>
+      <section aria-labelledby="sa-sources">
+        <ul class="cx-conv">
+          <li><a href="https://en.wikipedia.org/wiki/Article_299_of_the_Turkish_Penal_Code">Article 299 of the Turkish Penal Code</a>; <a href="https://www.hrw.org/news/2025/05/20/prosecutions-insulting-president-continue-turkiye">Human Rights Watch, 20 May 2025</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Atat%C3%BCrk%27s_reforms">Atatürk's reforms</a>; <a href="https://en.wikipedia.org/wiki/Surname_Law_(Turkey)">Surname Law (Turkey)</a></li>
+          <li><a href="https://www.aljazeera.com/news/2025/12/8/one-year-since-the-fall-of-bashar-al-assad-a-timeline">Al Jazeera, one year since the fall of Bashar al-Assad</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/1988_Chilean_presidential_referendum">1988 Chilean presidential referendum</a>; <a href="https://en.wikipedia.org/wiki/1954_Guatemalan_coup_d%27%C3%A9tat">1954 Guatemalan coup</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Austrian_State_Treaty">Austrian State Treaty</a>; <a href="https://en.wikipedia.org/wiki/Invasion_of_Iceland">Invasion of Iceland</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Greek_government-debt_crisis">Greek government-debt crisis</a>; <a href="https://en.wikipedia.org/wiki/Greenland_Treaty">Greenland Treaty</a>; <a href="https://en.wikipedia.org/wiki/%C3%85land">Åland</a>; <a href="https://en.wikipedia.org/wiki/High_Representative_for_Bosnia_and_Herzegovina">High Representative for Bosnia and Herzegovina</a></li>
+          <li><a href="https://www.prefectures-regions.gouv.fr/hauts-de-france/Region-et-institutions/Portrait-de-la-region">Prefecture of Hauts-de-France, the merger of 2016</a>; <a href="https://maire-info.com/le-comite-balladur-devrait-finaliser-ses-propositions-ce-mercredi-et-remettre-son-rapport-la-semaine-prochaine-article2-10963">Maire-info, 25 February 2009, on the petition</a>; <a href="https://www.assemblee-nationale.fr/dyn/16/textes/l16b0882_proposition-loi.pdf">bill no. 882 to restore Picardy</a>; <a href="https://www.education.gouv.fr/bo/21/Hebdo47/MENE2136384C.htm">circular of 14 December 2021 on regional languages</a>; <a href="https://en.wikipedia.org/wiki/Debout!">Debout!</a> and <a href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_Ruffin">François Ruffin</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Laz_language">Laz language</a>; <a href="https://en.wikipedia.org/wiki/Navajo_language">Navajo language</a>; <a href="https://en.wikipedia.org/wiki/Lojban">Lojban</a>; <a href="https://en.wikipedia.org/wiki/Bengal_Nights">Bengal Nights</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2667035/">Glavin and Dworkin, 2009, on left-handed isovaline in the Murchison and Orgueil meteorites</a></li>
+        </ul>
+      </section>
+      <footer class="end">
+        <p>The <a href="credits.html">credits page</a> lists every source of real facts used on these pages.</p>
+      </footer>
+
+    </main>
+  </body>
+</html>

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halin: Maps</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/notes/tokens.css">
+    <link rel="stylesheet" href="../css/notes/base.css">
+    <link rel="stylesheet" href="../css/notes/masthead.css">
+    <link rel="stylesheet" href="../css/notes/dock.css">
+    <link rel="stylesheet" href="../css/notes/tabs.css">
+    <link rel="stylesheet" href="../css/notes/end.css">
+    <link rel="stylesheet" href="../css/notes/motion.css">
+    <link rel="stylesheet" href="../css/notes/pages.css">
+    <link rel="stylesheet" href="../css/notes/glossary.css">
+    <link rel="stylesheet" href="../css/notes/print.css">
+    <link rel="stylesheet" href="../css/notes/hnotes.css">
+    <script src="../js/notes/base/core.js" defer></script>
+    <script src="../js/notes/base/theme.js" defer></script>
+    <script src="../js/notes/base/motion.js" defer></script>
+    <script src="../js/notes/text/pretty.js" defer></script>
+    <script src="../js/notes/text/width.js" defer></script>
+    <script src="../js/notes/pages/concept.js" defer></script>
+    <script src="../js/notes/reading/settings.js" defer></script>
+    <script src="../js/notes/reading/tocmenu.js" defer></script>
+    <script src="../js/notes/pages/settings.js" defer></script>
+    <script src="../js/notes/base/scrollfocus.js" defer></script>
+    <script src="../js/notes/vendor/d3.js" defer></script>
+    <script src="../js/notes/pages/maps-draw.js" defer></script>
+    <script src="../js/notes/pages/maps-names.js" defer></script>
+    <script src="../js/notes/pages/maps.js" defer></script>
+  </head>
+  <body class="cx-page pretty no-tags">
+    <header class="mast cx-mast">
+      <div class="mast-title">
+        <h1>Hǟlĭn</h1>
+        <p class="mast-sub">The planets of the story</p>
+      </div>
+      <button type="button" class="tool set-btn" aria-expanded="false" aria-controls="settings">Settings<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L8 10l3.5-3.5"/></svg></button>
+      <div class="mast-tools-wrap" id="settings" role="group" aria-label="Settings" data-open-key="notes-settings-open" data-start="closed" hidden>
+        <div class="mast-tools">
+          <span class="set-close-part"><button type="button" class="tool set-close">Close</button></span>
+          <button type="button" class="tool" data-toggle="pretty" data-default="1" aria-pressed="true">Pretty wrap: on</button>
+          <button type="button" class="tool" data-toggle="tags" data-default="0" aria-pressed="false">Source tags: off</button>
+          <button type="button" class="tool mp-gl-set" aria-pressed="true" hidden>WebGL notice: on</button>
+          <button type="button" class="tool" id="t-store" aria-pressed="false">Remember settings: this tab</button>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="th-label">
+            <span class="tg-label" id="th-label">Theme</span>
+            <button type="button" class="tool" data-theme-set="dark" aria-pressed="true">Dark</button>
+            <button type="button" class="tool" data-theme-set="light" aria-pressed="false">Light</button>
+            <button type="button" class="tool" data-theme-set="system" aria-pressed="false">System</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="mo-label">
+            <span class="tg-label" id="mo-label">Motion</span>
+            <button type="button" class="tool" data-motion-set="system" aria-pressed="true">System</button>
+            <button type="button" class="tool" data-motion-set="reduced" aria-pressed="false">Reduced</button>
+            <button type="button" class="tool" data-motion-set="full" aria-pressed="false">Full</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="sp-label">
+            <span class="tg-label" id="sp-label">Scroll speed</span>
+            <button type="button" class="tool" data-speed-set="slow" aria-pressed="false">Slow</button>
+            <button type="button" class="tool" data-speed-set="normal" aria-pressed="true">Normal</button>
+            <button type="button" class="tool" data-speed-set="fast" aria-pressed="false">Fast</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="pw-label">
+            <span class="tg-label" id="pw-label">Page width</span>
+            <button type="button" class="tool" data-step="-4" aria-label="Narrower">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8h10"/>
+              </svg>
+            </button>
+            <output class="tg-out" id="t-width-out" aria-live="polite">76 rem</output>
+            <button type="button" class="tool" data-step="4" aria-label="Wider">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3v10M3 8h10"/>
+              </svg>
+            </button>
+            <button type="button" class="tool" data-width="full" aria-pressed="false">Full</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="toc-dock">
+      <button type="button" class="toc-tuck" aria-pressed="false" aria-label="Hide the settings button" title="Hide the settings button"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="toc-set" aria-expanded="false" aria-controls="settings">Settings</button>
+    </div>
+    <main class="cx">
+      <nav class="cx-tabs" aria-label="Pages">
+        <a class="tab" href="../index.html">Story</a>
+        <a class="tab" href="concept.html">Concept</a>
+        <a class="tab" href="summary.html">Summary</a>
+        <a class="tab" href="glossary.html">Glossary</a>
+        <a class="tab" href="yeirane.html">Yeirane</a>
+        <a class="tab" href="language.html">Language</a>
+        <a class="tab" href="ship.html">Ship</a>
+        <a class="tab" href="maps.html" aria-current="page">Maps</a>
+        <a class="tab" href="self-analysis.html">Self-analysis</a>
+        <a class="tab" href="making.html">Making</a>
+        <a class="tab" href="critics.html">Critics</a>
+        <a class="tab" href="credits.html">Credits</a>
+      </nav>
+      <p class="cx-title">The planets the story visits or names, in one map program. Choose a planet, then a globe, a flat map or its data, a physical or an elevation style, and turn the overlay, the names and the names of the relief on or off. The data view lists the figures of each planet. Source tags in Settings marks which of them the story states.</p>
+      <div class="mp-app">
+        <div class="mp-gl" data-gl="off" hidden>
+          <button type="button" class="tool mp-gl-x">Hide this notice</button>
+          <details>
+          <summary><strong>WebGL is off or hidden in this browser.</strong> The map works, and turns more smoothly with it on. <span class="mp-gl-more">What it does and how to turn it on</span></summary>
+          <p>WebGL is the part of a browser that lets a page draw with the graphics processor. Most browsers have it on by default. LibreWolf and some others turn it off, because websites can use it to recognize a visitor by the graphics card, which is called fingerprinting.</p>
+          <p>This page uses WebGL only to draw the planets. It collects nothing about you or your device and sends nothing anywhere.</p>
+          <p>With WebGL on, the graphics processor draws the globe at full sharpness while it turns, and the processor of the computer has less to do. With WebGL off, the page draws the same map itself, coarser in motion and sharp again at rest.</p>
+          <p>To turn it on in LibreWolf or Firefox, open <code>about:config</code>, set <code>webgl.disabled</code> to <code>false</code> and reload this page. The setting is applicable for every website until you change it back. Newer versions of LibreWolf add a permission for each website: with the setting changed, they hide WebGL from a website until you allow it there. If the browser asks for it on this page, allow it and reload. In Chrome, Edge and similar browsers the setting is under System, as graphics acceleration.</p>
+        </details>
+        </div>
+        <div class="mp-gl" data-gl="slow" hidden>
+          <button type="button" class="tool mp-gl-x">Hide this notice</button>
+          <details>
+          <summary><strong>This browser draws without a graphics processor.</strong> The map works, and turns more smoothly with one. <span class="mp-gl-more">What can be done</span></summary>
+          <p>WebGL is on and runs on the main processor, which is slower than the map's own drawing, so the page draws the map itself: coarser in motion and sharp again at rest.</p>
+          <p>In Chrome, Edge and similar browsers the setting is under System, as graphics acceleration. An update of the graphics driver can help as well.</p>
+          <p>This page uses the graphics processor only to draw the planets. It collects nothing about you or your device and sends nothing anywhere.</p>
+        </details>
+        </div>
+        <div class="mp-tools" role="group" aria-label="Map controls">
+          <div class="mp-group mp-pick">
+            <label for="mp-planet">Planet</label>
+            <select id="mp-planet" class="mp-planet-select">
+              <option value="ornesh" selected>Ornesh, Kepler-18746 d</option>
+              <option value="sirna">Sirna, Kepler-18746 b</option>
+              <option value="kesera">Kesera, Kepler-18746 c</option>
+              <option value="iiler">Iiler, Kepler-18746 e</option>
+              <option value="heroina">Heroina, Kepler-18746 f</option>
+              <option value="tailes">Tailes, Kepler-18746 g</option>
+              <option value="toi">TOI-9184.01</option>
+              <option value="earth">Earth</option>
+            </select>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="mp-group" role="group" aria-label="View">
+            <button type="button" class="tool" data-mode="globe" aria-pressed="true">Globe</button>
+            <button type="button" class="tool" data-mode="map" aria-pressed="false">Map</button>
+            <button type="button" class="tool" data-mode="data" aria-pressed="false">Data</button>
+          </div>
+          <span class="tool-sep mp-maponly" aria-hidden="true"></span>
+          <div class="mp-group mp-maponly" role="group" aria-label="Style">
+            <button type="button" class="tool" data-style="phys" aria-pressed="true">Physical</button>
+            <button type="button" class="tool" data-style="elev" aria-pressed="false">Elevation</button>
+          </div>
+          <span class="tool-sep mp-maponly" aria-hidden="true"></span>
+          <div class="mp-group mp-maponly" role="group" aria-label="Overlays">
+            <button type="button" class="tool" data-layer="political" aria-pressed="true">Political</button>
+            <button type="button" class="tool" data-layer="names" aria-pressed="true">Names</button>
+            <button type="button" class="tool" data-layer="relief" aria-pressed="false">Relief</button>
+          </div>
+        </div>
+        <div class="mp-body">
+          <div class="mp-stage">
+            <canvas class="mp-canvas" tabindex="0" role="application" aria-roledescription="map" aria-label="The chosen planet as a globe or a flat map. Drag or use the arrow keys to turn or move it; zoom with the wheel, two fingers, the plus and minus keys or the buttons"></canvas>
+            <canvas class="mp-over mp-lines" aria-hidden="true"></canvas>
+            <canvas class="mp-over mp-names" aria-hidden="true"></canvas>
+            <div class="mp-ctl" role="group" aria-label="Zoom and page">
+              <button type="button" class="mp-key-btn" data-full aria-pressed="false" aria-label="Full page" title="Full page"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="mp-grow" d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10"/><path class="mp-shrink" d="M6 2.5V6H2.5M13.5 6H10V2.5M10 13.5V10h3.5M2.5 10H6v3.5"/></svg></button>
+              <span class="mp-pair">
+                <button type="button" class="mp-key-btn" data-zoom="in" aria-label="Zoom in" title="Zoom in"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M3 8h10"/></svg></button>
+                <button type="button" class="mp-key-btn" data-zoom="out" aria-label="Zoom out" title="Zoom out"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10"/></svg></button>
+              </span>
+              <button type="button" class="mp-key-btn" data-zoom="reset" aria-label="Back to the first view" title="Back to the first view"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5 8 3l5.5 4.5M4 6.5V13h8V6.5"/></svg></button>
+              <details class="mp-res">
+                <summary class="mp-key-btn" aria-label="Map resolution" title="Map resolution"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3.6"/><path d="M8 4.4V2M8 14v-2.4M4.4 8H2M14 8h-2.4M5.45 5.45 3.8 3.8M12.2 12.2l-1.65-1.65M5.45 10.55 3.8 12.2M12.2 3.8l-1.65 1.65"/></svg></summary>
+                <div class="mp-res-menu" role="group" aria-labelledby="mr-label">
+                  <span id="mr-label">Map resolution</span>
+                  <button type="button" data-map-quality="low" aria-pressed="false">Low</button>
+                  <button type="button" data-map-quality="medium" aria-pressed="false">Medium</button>
+                  <button type="button" data-map-quality="high" aria-pressed="true">High</button>
+                  <button type="button" data-map-quality="max" aria-pressed="false">Maximum</button>
+                </div>
+              </details>
+            </div>
+            <p class="mp-scale" aria-hidden="true"></p>
+            <p class="mp-credit" hidden></p>
+          </div>
+          <aside class="mp-info" aria-live="polite"></aside>
+          <div class="mp-load" role="status" hidden>
+            <i class="mp-spin" aria-hidden="true"></i>
+            <span class="mp-load-text"></span>
+            <button type="button" class="tool mp-retry" hidden>Try again</button>
+          </div>
+        </div>
+        <p class="mp-hint mp-proj"></p>
+        <p class="mp-hint">Drag to turn the globe or move the map. Zoom with the wheel, two fingers, a double click or the buttons. A page that is already scrolling goes on past the map. The arrow keys move the map and the plus and minus keys zoom it once it is selected. The button in the corner lets the map fill the page, and Esc leaves that mode. The gear button at the bottom of the same column sets the resolution of the map, and lower settings run faster.</p>
+        <noscript><img class="mp-still" src="../img/maps/ornesh.png" alt="Flat physical map of Ornesh" width="4096" height="2048"></noscript>
+      </div>
+      <h2 id="mp-how">How the maps are made</h2>
+      <section aria-labelledby="mp-how">
+        <ul class="cx-conv">
+          <li><span class="tag tag-s">stated</span> Every placement the story gives is followed: the zero meridian through Sirishte, the station on the outer east coast of Uusti at the common day plus four, Shainora 340 km up the coast line, Raisala on the coast south of the station, Kelsani inland, the Naiir Islands between East and West.</li>
+          <li><span class="tag tag-a">added</span> The coastlines, relief, climate, borders and the invented towns are drawn for this page, and so are the craters of Sirna. Most relief names are new to the lore as well: on the planets of Elas each people names the land in its own language, the auxiliary language, Tali, Old Seraani, Sheiri, Orhuuni or Naiiri, and on TOI-9184.01 the science office of the Picardie gave the names. The data view explains them. The relief follows a plate layout and the colors follow a climate model of latitude, height and prevailing winds.</li>
+          <li><span class="tag tag-r">sourced</span> Earth uses the coasts, lakes, borders and the names of seas and relief of Natural Earth, the land colors and land heights of NASA's Visible Earth and the sea floor of ETOPO1, with the member states of the European Union except Cyprus, and Bosnia and Herzegovina, the nations aboard the Picardie, in gold with their names on the political layer.</li>
+        </ul>
+        <h3>Resolution</h3>
+        <p>At full detail the flat maps of Earth, Ornesh, Iiler and TOI-9184.01 are 16,384 pixels wide, those of Kesera, Sirna and Heroina 8,192, and that of Tailes 4,096. Sirna was drawn at that size. The other invented planets were drawn at 2,048 or 4,096 pixels and enlarged four times with the upscaling model Real-ESRGAN. When a view is closer than the sharpest tile, the page upscales the picture as it draws it. Globe and flat map use the same tiles and the same largest scale. The resolution, set with the gear button on the map, trades sharpness for speed.</p>
+        <h3>Names</h3>
+        <p>Names follow the rules of a web map. Each is fixed to a place on the ground, with its lines and its side of the dot, and appears from a set zoom level on. Important names are placed first, and a town waits for a level at which it has room. Dragging the map moves the names with it and changes none of them. An ocean, a state or a claim has one name near its middle, away from the coast. On the globe the middle and all distances are measured on the sphere, and on the flat map on the sheet. When the middle is behind the globe or off the screen, the name is set in the middle of the part in view once the map is at rest.</p>
+        <h3>Projection</h3>
+        <p>The flat map and its tiles use the equirectangular projection, also called plate carrée, with the equator as its standard parallel: longitude and latitude are drawn as a plain grid, 2 to 1, scale is true along the equator and every meridian, and shapes and areas stretch from west to east toward the poles. The globe is an orthographic projection of the same images. Both projections come from d3-geo, and dragging and zooming from d3-zoom, parts of the open-source library <a href="https://d3js.org/">D3</a>.</p>
+      </section>
+
+    </main>
+  </body>
+</html>

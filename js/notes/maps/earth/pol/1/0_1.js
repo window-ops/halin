@@ -1,0 +1,1 @@
+HalinTile("earth/pol/1/0_1","data:image/webp;base64,UklGRlAAAABXRUJQVlA4TEMAAAAvB8QBEQdQ3/4XJQICkqT//8mI/mf85z//+c9//vOf//znP//5z3/+85///Oc///nPf/7zn//85z//+c9//vOf/5sAAA==");

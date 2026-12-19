@@ -1,0 +1,1472 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halin: Ship</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/notes/tokens.css">
+    <link rel="stylesheet" href="../css/notes/base.css">
+    <link rel="stylesheet" href="../css/notes/masthead.css">
+    <link rel="stylesheet" href="../css/notes/dock.css">
+    <link rel="stylesheet" href="../css/notes/tabs.css">
+    <link rel="stylesheet" href="../css/notes/end.css">
+    <link rel="stylesheet" href="../css/notes/motion.css">
+    <link rel="stylesheet" href="../css/notes/pages.css">
+    <link rel="stylesheet" href="../css/notes/glossary.css">
+    <link rel="stylesheet" href="../css/notes/print.css">
+    <link rel="stylesheet" href="../css/notes/hnotes.css">
+    <script src="../js/notes/base/core.js" defer></script>
+    <script src="../js/notes/base/theme.js" defer></script>
+    <script src="../js/notes/base/motion.js" defer></script>
+    <script src="../js/notes/text/pretty.js" defer></script>
+    <script src="../js/notes/text/width.js" defer></script>
+    <script src="../js/notes/pages/concept.js" defer></script>
+    <script src="../js/notes/reading/settings.js" defer></script>
+    <script src="../js/notes/reading/tocmenu.js" defer></script>
+    <script src="../js/notes/pages/settings.js" defer></script>
+    <script src="../js/notes/base/scrollfocus.js" defer></script>
+  </head>
+  <body class="cx-page pretty no-tags">
+    <header class="mast cx-mast">
+      <div class="mast-title">
+        <h1>Hǟlĭn</h1>
+        <p class="mast-sub">The ICST-71 Picardie and its frigates</p>
+      </div>
+      <button type="button" class="tool set-btn" aria-expanded="false" aria-controls="settings">Settings<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L8 10l3.5-3.5"/></svg></button>
+      <div class="mast-tools-wrap" id="settings" role="group" aria-label="Settings" data-open-key="notes-settings-open" data-start="closed" hidden>
+        <div class="mast-tools">
+          <span class="set-close-part"><button type="button" class="tool set-close">Close</button></span>
+          <button type="button" class="tool" data-toggle="pretty" data-default="1" aria-pressed="true">Pretty wrap: on</button>
+          <button type="button" class="tool" data-toggle="tags" data-default="0" aria-pressed="false">Source tags: off</button>
+          <button type="button" class="tool" id="t-store" aria-pressed="false">Remember settings: this tab</button>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="th-label">
+            <span class="tg-label" id="th-label">Theme</span>
+            <button type="button" class="tool" data-theme-set="dark" aria-pressed="true">Dark</button>
+            <button type="button" class="tool" data-theme-set="light" aria-pressed="false">Light</button>
+            <button type="button" class="tool" data-theme-set="system" aria-pressed="false">System</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="mo-label">
+            <span class="tg-label" id="mo-label">Motion</span>
+            <button type="button" class="tool" data-motion-set="system" aria-pressed="true">System</button>
+            <button type="button" class="tool" data-motion-set="reduced" aria-pressed="false">Reduced</button>
+            <button type="button" class="tool" data-motion-set="full" aria-pressed="false">Full</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="sp-label">
+            <span class="tg-label" id="sp-label">Scroll speed</span>
+            <button type="button" class="tool" data-speed-set="slow" aria-pressed="false">Slow</button>
+            <button type="button" class="tool" data-speed-set="normal" aria-pressed="true">Normal</button>
+            <button type="button" class="tool" data-speed-set="fast" aria-pressed="false">Fast</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="pw-label">
+            <span class="tg-label" id="pw-label">Page width</span>
+            <button type="button" class="tool" data-step="-4" aria-label="Narrower">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8h10"/>
+              </svg>
+            </button>
+            <output class="tg-out" id="t-width-out" aria-live="polite">76 rem</output>
+            <button type="button" class="tool" data-step="4" aria-label="Wider">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3v10M3 8h10"/>
+              </svg>
+            </button>
+            <button type="button" class="tool" data-width="full" aria-pressed="false">Full</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="toc-dock">
+      <button type="button" class="toc-tuck" aria-pressed="false" aria-label="Hide the settings button" title="Hide the settings button"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="toc-set" aria-expanded="false" aria-controls="settings">Settings</button>
+    </div>
+    <main class="cx">
+      <nav class="cx-tabs" aria-label="Pages">
+        <a class="tab" href="../index.html">Story</a>
+        <a class="tab" href="concept.html">Concept</a>
+        <a class="tab" href="summary.html">Summary</a>
+        <a class="tab" href="glossary.html">Glossary</a>
+        <a class="tab" href="yeirane.html">Yeirane</a>
+        <a class="tab" href="language.html">Language</a>
+        <a class="tab" href="ship.html" aria-current="page">Ship</a>
+        <a class="tab" href="maps.html">Maps</a>
+        <a class="tab" href="self-analysis.html">Self-analysis</a>
+        <a class="tab" href="making.html">Making</a>
+        <a class="tab" href="critics.html">Critics</a>
+        <a class="tab" href="credits.html">Credits</a>
+      </nav>
+      <p class="cx-title">The ICST-71 Picardie and its eleven frigates: the full specification, a check of the figures against physics, and the ship as a society. The design draws on the generation stations of games such as IXION and is its own.</p>
+      <h2 id="sh-tags" class="tag-key">How to read the figures</h2>
+      <section aria-labelledby="sh-tags" class="tag-key">
+        <ul class="cx-conv">
+          <li><span class="tag tag-s">stated</span> The figure appears in the story, in dialogue or on a screen.</li>
+          <li><span class="tag tag-d">derived</span> The figure follows from stated figures by ordinary physics or arithmetic.</li>
+          <li><span class="tag tag-a">added</span> The figure is set for this page, as the builder's specification from ICST would give it. It is consistent with every stated figure and can be removed without changing the story.</li>
+        </ul>
+      </section>
+      <h2 id="sh-hull">The main hull</h2>
+      <section aria-labelledby="sh-hull">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Value</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Builder</th>
+                <td data-label="Value">ICST, InterCity Shuttle Transport, sp. z o.o., registered in Poland, for the European Union</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Launch</th>
+                <td data-label="Value">2058, seventy years before the arrival</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Form</th>
+                <td data-label="Value">A cylinder turning on its axis, with a front and a back section that stand still, and an outer ring around the middle that stands still</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Length</th>
+                <td class="num" data-label="Value">1.6 km</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Radius</th>
+                <td class="num" data-label="Value">225 m</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Spin</th>
+                <td class="num" data-label="Value">2 turns a minute</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Gravity on the rim</th>
+                <td class="num" data-label="Value">1.006 g (9.87 m/s²)</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Speed of the rim</th>
+                <td class="num" data-label="Value">47.1 m/s</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Gross volume of the cylinder</th>
+                <td class="num" data-label="Value">2.54 × 10⁸ m³</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Decks</th>
+                <td data-label="Value">30, in three rings of ten: upper 1 to 10, middle 11 to 20, lower 21 to 30</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Height of a deck</th>
+                <td class="num" data-label="Value">3.0 m</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Segments along the hull</th>
+                <td class="num" data-label="Value">20, each 80 m long</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Telescope</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Value</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Instrument</th>
+                <td data-label="Value">Near-infrared spectrograph, which separates light by wavelength</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Position on the ship</th>
+                <td data-label="Value">Front section, which stands still, so the image stays steady</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Mirror</th>
+                <td data-label="Value">2.4 m in diameter</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Light collection</th>
+                <td data-label="Value">4.52 m² of mirror area</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Range</th>
+                <td data-label="Value">0.90 to 2.50 micrometers in wavelength</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Resolving power</th>
+                <td data-label="Value">3,000, which separates two wavelengths 0.0004 micrometers apart at 1.27 micrometers</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Detector</th>
+                <td data-label="Value">2,048 pixels wide and 2,048 pixels high, at a temperature of 40 K (-233 °C)</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Field of view</th>
+                <td data-label="Value">2.2 minutes of arc wide and 2.2 minutes of arc high</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Angular resolution</th>
+                <td data-label="Value">0.133 seconds of arc, at a wavelength of 1.27 micrometers</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Pointing error</th>
+                <td data-label="Value">0.01 seconds of arc at most</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Smallest visible detail, near</th>
+                <td data-label="Value">0.65 m wide, at a distance of 1,000 km</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Smallest visible detail, far</th>
+                <td data-label="Value">97 km wide, at a distance of 1 AU</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Noise</th>
+                <td data-label="Value">5 parts per million of a star's light in each band, after 1 hour of observation</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Smallest measurable dimming</th>
+                <td data-label="Value">25 parts per million of a star's light, after 1 hour of observation</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Smallest detectable planet</th>
+                <td data-label="Value">6,960 km in diameter, in front of a star the size of the Sun, after 1 hour of observation</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Detection of water vapor in the air of a planet</th>
+                <td data-label="Value">Bands at 1.4 and 1.9 micrometers in wavelength</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Detection of oxygen in the air of a planet</th>
+                <td data-label="Value">Bands at 1.06 and 1.27 micrometers in wavelength</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <h2 id="sh-drive">Propulsion</h2>
+      <section aria-labelledby="sh-drive">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Value</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Main drive</th>
+                <td data-label="Value">Exotic-matter drive that opens a bubble from a Casimir bank and uses no hydrogen</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Casimir bank</th>
+                <td class="num" data-label="Value">4.0 × 10¹⁶ J, spent once per opening</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Speed in the bubble</th>
+                <td class="num" data-label="Value">1.20 light-years a day</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Speed in the bubble, in light speeds</th>
+                <td class="num" data-label="Value">438 c</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Recharge at 5.00 GW</th>
+                <td class="num" data-label="Value">92.6 days</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Recharge at 4.40 GW, with life support on</th>
+                <td class="num" data-label="Value">105.2 days</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Hydrogen motor</th>
+                <td data-label="Value">In the front section, for braking, orbit and the crossing of plasma walls</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Exhaust speed of the hydrogen motor</th>
+                <td class="num" data-label="Value">9.0 km/s</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Lateral system</th>
+                <td data-label="Value">24 side thrusters in 6 groups on the outer ring, gaps of 1 rad, the fourth 1.28 rad</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Crossing the wall of the Sun before the lateral system</th>
+                <td class="num" data-label="Value">10 years</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Crossing the wall of the Sun with the lateral system</th>
+                <td class="num" data-label="Value">A little over a year</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Crossing the wall of Elas, on departure</th>
+                <td class="num" data-label="Value">About 3 weeks</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Darts</th>
+                <td data-label="Value">60 probes, each 4 m long, sent ahead to map the plasma and clear the route</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <h2 id="sh-water">Water, hydrogen and power</h2>
+      <section aria-labelledby="sh-water">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Value</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Drinking and life-support water</th>
+                <td class="num" data-label="Value">400,000 m³, closed loop, never used as fuel</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Fuel water, distilled</th>
+                <td class="num" data-label="Value">Capacity 250,000 m³, empty at arrival</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Liquid hydrogen, main ship</th>
+                <td class="num" data-label="Value">150,000 m³, of which 6,000 m³ (4%) at arrival</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Liquid hydrogen, each frigate</th>
+                <td class="num" data-label="Value">10,000 m³</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Transfer reserve, each cargo frigate</th>
+                <td class="num" data-label="Value">60,000 m³</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>All hydrogen tanks of the fleet</th>
+                <td class="num" data-label="Value">440,000 m³ (31,174 t)</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <th>Need for one wall crossing</th>
+                <td class="num" data-label="Value">100,000 m³ (7,085 t), from 64,000 m³ of water</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Uranium reactors</th>
+                <td class="num" data-label="Value">2 × 2.30 GW</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Solar arrays on the ring</th>
+                <td class="num" data-label="Value">0.40 GW near a star, falling with distance</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Total power</th>
+                <td class="num" data-label="Value">5.00 GW; 0.37 on the Kardashev scale</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Share of power for life support, lights and recyclers</th>
+                <td class="num" data-label="Value">0.60 GW, taken from the bank's allocation between jumps</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <h2 id="sh-board">Boarding and the spokes</h2>
+      <section aria-labelledby="sh-board">
+        <p>Landers dock on the axis at four ports of the front section, which stands still. Passengers float through a square corridor 2 meters wide to the transfer car, a capsule with six seats. The car matches the spin of the hull in 90 seconds, then makes one hard push of 0.5 g for 0.4 seconds into a spoke rail, with an alignment error of 3 centimeters at most. It rolls out along one of six spokes at 2 meters a second while weight rises from nothing to full, and runs along the rim to the passenger's section. All furniture and fittings are bonded to the floor. The story gives the push as less than a second and the alignment as a few centimeters, and the exact values are set for this page.</p>
+      </section>
+      <h2 id="sh-frigates">The eleven frigates</h2>
+      <section aria-labelledby="sh-frigates">
+        <p>The frigates fly around the ship and dock in length along the outer ring between the thruster groups, fixed by yellow and black arms, with a covered walkway to each airlock. Four hundred people live on them. The story numbers them across the fleet (frigates two, five and nine intercept the missiles; Ravens fly from frigates three and seven) and also within each class (industrial one and two). The table follows the class order of the datasheet and leaves the fleet numbers open where the story does. Numbers and roles come from the story<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>, lengths and crews are set for this page<span class="tag-p"> <span class="tag-b">(<span class="tag tag-a tag-in">added</span>)</span></span>.</p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Class</th>
+                <th>Number</th>
+                <th>Role</th>
+                <th>Length and crew</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Industrial</th>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Role">Boxy, lined with factory modules; skim hydrogen from the upper air of Iiler with scoops, split ice into water and hydrogen; the heaviest of the fleet</td>
+                <td class="num" data-label="Length and crew">320 m, 60 each</td>
+              </tr>
+              <tr>
+                <th>Trade</th>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Role">Sample holds; transport goods and samples between the surface and the fleet</td>
+                <td class="num" data-label="Length and crew">180 m, 27 each</td>
+              </tr>
+              <tr>
+                <th>Cargo</th>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Role">Built almost entirely of tanks, 60,000 m³ of hydrogen reserve each; label printers aboard that printed the notes</td>
+                <td class="num" data-label="Length and crew">260 m, 22 each</td>
+              </tr>
+              <tr>
+                <th>Security</th>
+                <td class="num" data-label="Number">4</td>
+                <td data-label="Role">Drone bays along the hull; two transport Raven fighters and heavy landers with NATO tanks; intercept missiles</td>
+                <td class="num" data-label="Length and crew">200 m, 40 each</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The added crews total 400, the figure given in the debate of chapter 11.</p>
+      </section>
+      <h2 id="sh-decks">Constituencies</h2>
+      <section aria-labelledby="sh-decks">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Constituency</th>
+                <th>Seats</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Upper ring, decks 1 to 10</th>
+                <td class="num" data-label="Seats">12</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Middle ring, decks 11 to 20</th>
+                <td class="num" data-label="Seats">12</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Lower ring, decks 21 to 30</th>
+                <td class="num" data-label="Seats">11</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Front section, docking ports and hydrogen motor</th>
+                <td class="num" data-label="Seats">2</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Back section, the reactor</th>
+                <td class="num" data-label="Seats">2</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Industrial and trade frigates</th>
+                <td class="num" data-label="Seats">3</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Cargo and security frigates</th>
+                <td class="num" data-label="Seats">3</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <h2 id="sh-rooms">Rooms</h2>
+      <section aria-labelledby="sh-rooms">
+        <p>The first table lists the rooms that the story names. The story gives no number of cabins, corridors, stairs or ladders, no size for command, the hydroponics deck, the accelerator hall and the president's office, and no exact number of chickens. It also gives no deck for the livestock chamber, the science office, the diplomatic office, the council room, the ship school, the ship archive and the recyclers. These figures are set for this page. The other tables list the rooms that a ship of this size needs for generations of people aboard, with decks and numbers also set for this page.</p>
+        <h3>Named in the story</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Cabins</th>
+                <td data-label="Deck">1 to 30</td>
+                <td class="num" data-label="Number">6,200</td>
+                <td data-label="Use">2.4 by 3 m, with a bed, a wall console, a window screen and a speaker. One for each person aboard and 160 in reserve. Matias lives on deck 14, and the Lithuanian and Polish families live on deck 12</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Canteen</th>
+                <td data-label="Deck">12</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">The largest open room of the turning hull, 40 m long, with a counter, an oven, a screen and racks of lettuce. The votes are counted here</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Cold store</th>
+                <td data-label="Deck">12</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Behind the counter of the canteen; reserves for set occasions, among them twelve bottles of airag</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Hydroponics deck</th>
+                <td data-label="Deck">6</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Rows of lettuce, beans and wheat along one segment of the hull, 80 m long</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Light bed</th>
+                <td data-label="Deck">6</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">8 by 5 m, with soil 40 cm deep and white lamps on a day of 30 hours, built for Korel</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Livestock chamber</th>
+                <td data-label="Deck">8</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Twelve cows and 320 chickens behind a double door</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Earth simulation chamber</th>
+                <td data-label="Deck">9</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Round, 12 m across, with landscapes of Earth on the walls and ceiling. The parliament sits here</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Office of the president of the parliament</th>
+                <td data-label="Deck">9</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">3 by 4 m, beside the chamber</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Command</th>
+                <td data-label="Deck">4</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Front console, main screen and relay console, in a room 24 m long with a curved floor; two flights of stairs up from deck 6</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Science office</th>
+                <td data-label="Deck">4</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Physicists and astronomers; reference spectra and the data of the telescope</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Diplomatic office</th>
+                <td data-label="Deck">5</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Contact with Ornesh, ESA and the Union</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Council room</th>
+                <td data-label="Deck">5</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Where the council appointed by ESA spoke to the decks</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Ship school</th>
+                <td data-label="Deck">16</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Attended by Matias and Sofija</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Ship archive</th>
+                <td data-label="Deck">10</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Texts, films and music, with a cultural collection</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Accelerator hall</th>
+                <td data-label="Deck">22</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">36 m long and 2.6 m high, with the beam line, the separator and two detectors built from the plans of Uusti</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Medical service</th>
+                <td data-label="Deck">Every deck</td>
+                <td class="num" data-label="Number">30</td>
+                <td data-label="Use">Injuries and illness are reported to the one on each deck</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Recyclers and scrubbers</th>
+                <td data-label="Deck">5, 15, 25, 27 to 30</td>
+                <td class="num" data-label="Number">1 loop</td>
+                <td data-label="Use">Water and air for the whole ship, worked in shifts</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Corridors, stairs, ladders and lifts</th>
+                <td data-label="Deck">1 to 30</td>
+                <td class="num" data-label="Number">138</td>
+                <td data-label="Use">60 corridors, 24 stairs, 48 ladders and 6 lifts, one in each spoke. The floors of the corridors curve upward at both ends</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Docking ports</th>
+                <td data-label="Deck">Front section</td>
+                <td class="num" data-label="Number">4</td>
+                <td data-label="Use">Landers dock here, on the axis</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Airlock and decontamination corridor</th>
+                <td data-label="Deck">Front section</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">From the ports into the ship</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Schengen border</th>
+                <td data-label="Deck">Front section</td>
+                <td class="num" data-label="Number">3 booths</td>
+                <td data-label="Use">Under the blue sign with twelve stars</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Transfer car and its round chamber</th>
+                <td data-label="Deck">Front section</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Six seats, from the axis to the rim</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Printers</th>
+                <td data-label="Deck">Front section</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">They refuse any file that imitates a banknote</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <th>Reactor</th>
+                <td data-label="Deck">Back section</td>
+                <td class="num" data-label="Number">2 units</td>
+                <td data-label="Use">2.30 GW each</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Not named in the story</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Living</caption>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Family cabins</th>
+                <td data-label="Deck">11 to 20</td>
+                <td class="num" data-label="Number">600</td>
+                <td data-label="Use">300 groups of two cabins and 300 of three, joined by a door, for parents and children</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Washrooms and showers</th>
+                <td data-label="Deck">1 to 30</td>
+                <td class="num" data-label="Number">240</td>
+                <td data-label="Use">Eight on each deck; timed water, all of it returned to the loop</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Laundries</th>
+                <td data-label="Deck">1 to 30</td>
+                <td class="num" data-label="Number">30</td>
+                <td data-label="Use">One on each deck</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Deck lounges</th>
+                <td data-label="Deck">1 to 30</td>
+                <td class="num" data-label="Number">30</td>
+                <td data-label="Use">Tables, a screen and a tea counter</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Tea kitchens</th>
+                <td data-label="Deck">1 to 30</td>
+                <td class="num" data-label="Number">60</td>
+                <td data-label="Use">Hot water and heating plates for small meals</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Clothing and mending room</th>
+                <td data-label="Deck">17</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Issue, repair and reuse of clothes</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Distribution centers</th>
+                <td data-label="Deck">1 to 30</td>
+                <td class="num" data-label="Number">30</td>
+                <td data-label="Use">Soap, paper, tools and spare parts, by need</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Children and learning</caption>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Birth rooms</th>
+                <td data-label="Deck">11</td>
+                <td class="num" data-label="Number">4</td>
+                <td data-label="Use">Beside the main clinic</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Nurseries</th>
+                <td data-label="Deck">11, 15, 19</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Up to the age of three</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Kindergartens</th>
+                <td data-label="Deck">11, 15, 19</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Ages three to six</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Classrooms</th>
+                <td data-label="Deck">16</td>
+                <td class="num" data-label="Number">24</td>
+                <td data-label="Use">For the ship school, with lessons in the languages of the families</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>School laboratory and workshop</th>
+                <td data-label="Deck">16</td>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Use">Physics, chemistry, biology and crafts</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Training simulators</th>
+                <td data-label="Deck">21</td>
+                <td class="num" data-label="Number">6</td>
+                <td data-label="Use">Landers, docking, reactor and suit work</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Library and reading room</th>
+                <td data-label="Deck">10</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">12,000 paper books brought in 2058, beside the archive</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Health</caption>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Main clinic</th>
+                <td data-label="Deck">11</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">40 beds, for what the service on a deck cannot treat</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Operating rooms</th>
+                <td data-label="Deck">11</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">One of them kept ready</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Isolation ward</th>
+                <td data-label="Deck">11</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">12 beds with air of its own</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Pharmacy and medicine laboratory</th>
+                <td data-label="Deck">11</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Makes the 180 medicines that keep for less than ten years</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Dental rooms</th>
+                <td data-label="Deck">11</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Checks and treatment for the whole ship</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Counseling rooms</th>
+                <td data-label="Deck">11, 18</td>
+                <td class="num" data-label="Number">6</td>
+                <td data-label="Use">Talks with a psychologist or a mediator, alone or in a group</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Care home</th>
+                <td data-label="Deck">13</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">60 cabins for the old, near the canteen</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Farewell room and mortuary</th>
+                <td data-label="Deck">20</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">The dead return to the soil of the hydroponics</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Food and life support</caption>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Seed and gene bank</th>
+                <td data-label="Deck">7</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Seeds at 255 K, embryos and cell lines at 77 K</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Mushroom and algae rooms</th>
+                <td data-label="Deck">7</td>
+                <td class="num" data-label="Number">6</td>
+                <td data-label="Use">Protein, oxygen and feed</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Dairy, mill and bakery</th>
+                <td data-label="Deck">12</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Beside the canteen</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Dry stores</th>
+                <td data-label="Deck">12, 13</td>
+                <td class="num" data-label="Number">8</td>
+                <td data-label="Use">Grain, beans and salt for two years</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Compost hall</th>
+                <td data-label="Deck">8</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Waste into growing medium</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Veterinary room</th>
+                <td data-label="Deck">8</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Beside the livestock chamber</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Water works</th>
+                <td data-label="Deck">28 to 30</td>
+                <td class="num" data-label="Number">6</td>
+                <td data-label="Use">Filters, distillation and the tanks around decks 28 to 30, which also stop radiation</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Air plants</th>
+                <td data-label="Deck">5, 15, 25</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Scrubbers, oxygen and trace gases, one for each ring</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Waste sorting and melting rooms</th>
+                <td data-label="Deck">27</td>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Use">Sorts metal, glass and plastic for use back to the workshops</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Common life</caption>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Assembly and theater hall</th>
+                <td data-label="Deck">10</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">400 seats; films, plays and concerts</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Sports halls</th>
+                <td data-label="Deck">23</td>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Use">Ball games, at 0.91 g</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Training rooms</th>
+                <td data-label="Deck">3, 13, 23</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Strength and endurance</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Swimming pool</th>
+                <td data-label="Deck">26</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">25 m, part of the reserve of water</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Parks</th>
+                <td data-label="Deck">5, 15, 25</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Trees and grass under lamps that follow the hours of the day</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Music and rehearsal rooms</th>
+                <td data-label="Deck">10</td>
+                <td class="num" data-label="Number">6</td>
+                <td data-label="Use">Practice without noise for the cabins around them</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Studios and hobby workshops</th>
+                <td data-label="Deck">18</td>
+                <td class="num" data-label="Number">8</td>
+                <td data-label="Use">Painting, pottery, wood and sewing</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Room of prayer and silence</th>
+                <td data-label="Deck">18</td>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Use">Shared by all faiths and by those with none</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Viewing gallery</th>
+                <td data-label="Deck">Front section</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Real windows, in weightlessness</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Government and law</caption>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Committee rooms</th>
+                <td data-label="Deck">9</td>
+                <td class="num" data-label="Number">4</td>
+                <td data-label="Use">Committees of the parliament and public hearings</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Offices of the groups</th>
+                <td data-label="Deck">9</td>
+                <td class="num" data-label="Number">7</td>
+                <td data-label="Use">One for each registered group</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Registry</th>
+                <td data-label="Deck">9</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Births, deaths, the roll of voters and contracts</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Courtroom and mediation rooms</th>
+                <td data-label="Deck">10</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Cases under the law of the Union, and disputes settled before they reach it</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Safety post and custody room</th>
+                <td data-label="Deck">10, 20</td>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Use">Two persons at most, for 24 hours at most</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Radio and news studio</th>
+                <td data-label="Deck">9</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">The channel to all decks</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Science</caption>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Telescope control room</th>
+                <td data-label="Deck">4</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Beside command</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Biology laboratories</th>
+                <td data-label="Deck">21</td>
+                <td class="num" data-label="Number">4</td>
+                <td data-label="Use">One sealed, for samples from other worlds</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Geology and sample store</th>
+                <td data-label="Deck">21</td>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Use">Cores and soils, kept apart</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Chemistry and materials laboratories</th>
+                <td data-label="Deck">22</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Tests of alloys, polymers and the samples of the accelerator</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Computer halls</th>
+                <td data-label="Deck">8, 24</td>
+                <td class="num" data-label="Number">2</td>
+                <td data-label="Use">One copies the other</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <caption>Work and maintenance</caption>
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Deck</th>
+                <th>Number</th>
+                <th>Use</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Machine shops</th>
+                <td data-label="Deck">24</td>
+                <td class="num" data-label="Number">3</td>
+                <td data-label="Use">Lathes, presses and metal printers</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Electronics shop</th>
+                <td data-label="Deck">24</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Boards, sensors and handsets</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Suit and tool room</th>
+                <td data-label="Deck">24</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Repair of suits between landings</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Spare parts store</th>
+                <td data-label="Deck">27</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Seventy years of parts, and molds</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Fire and repair posts</th>
+                <td data-label="Deck">1 to 30</td>
+                <td class="num" data-label="Number">30</td>
+                <td data-label="Use">Pressure doors, foam and patches</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Shelters</th>
+                <td data-label="Deck">All rings</td>
+                <td class="num" data-label="Number">12</td>
+                <td data-label="Use">Behind the water tanks, for solar storms</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Backup command</th>
+                <td data-label="Deck">25</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">Takes over if command is lost</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Bank hall</th>
+                <td data-label="Deck">Back section</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">The Casimir bank and its switchgear</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Motor control room</th>
+                <td data-label="Deck">Front section</td>
+                <td class="num" data-label="Number">1</td>
+                <td data-label="Use">The hydrogen motor</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <th>Ring stations</th>
+                <td data-label="Deck">Outer ring</td>
+                <td class="num" data-label="Number">6</td>
+                <td data-label="Use">One for each group of thrusters, reached in weightlessness</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <h2 id="sh-life">Life support, food and livestock</h2>
+      <section aria-labelledby="sh-life">
+        <ul class="cx-conv">
+          <li>Water goes around one loop the whole time, and the water in a cabin cup tastes like recycled water<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+          <li>Hydroponic racks of lettuce, beans and wheat grow under violet lamps on deck 6 and in the canteen, and the fodder for the cows grows there too<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+          <li>The livestock chamber houses twelve cows<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span> and 320 chickens<span class="tag-p"> <span class="tag-b">(<span class="tag tag-a tag-in">added</span>)</span></span> in a copy of their home environment.</li>
+          <li>A cold store contains reserves for set occasions, among them twelve bottles of airag sealed in Ulaanbaatar in 2058<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+          <li>The closed loop contains 66.2 m³ of water per person, enough for 441 days at 150 liters a day without any recycling<span class="tag-p"> <span class="tag-b">(<span class="tag tag-d tag-in">derived</span>)</span></span>.</li>
+        </ul>
+      </section>
+      <h2 id="sh-people">Population, work and law</h2>
+      <section aria-labelledby="sh-people">
+        <ul class="cx-conv">
+          <li>Population: 6,040 in the census used by PARALLAX, of whom 5,212 aged 16 and over are registered to vote<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>. The speakers of chapter 11 round this to six thousand on the rings and four hundred on the frigates<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+          <li>5,790 people were born aboard<span class="tag-p"> <span class="tag-b">(<span class="tag tag-a tag-in">added</span>)</span></span>, of families from the member states of the Union except Cyprus, with their languages, foods and memories of the euro crisis<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+          <li>Work runs in shifts, at the recyclers, the reactor, hydroponics, the cargo frigates, command, the science office and the beam crew of deck 22<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+          <li>Government: for seventy years a council appointed by ESA, speaking for the Union. From chapter 7 a parliament of 45 seats in seven constituencies and seven registered groups, with Korel Yashi as its president from chapter 9<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+          <li>Law: the law of the Union applies aboard, including the measures of the Draghi report. The crew contracts are under Polish law, and the airlock is a Schengen border with three booths<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+          <li>Money: resources were shared by need and by shift, and the accounts with ESA were in euros. In chapter 11 the referendum adopts a common budget and the Picardian euro<span class="tag-p"> <span class="tag-b">(<span class="tag tag-s tag-in">stated</span>)</span></span>.</li>
+        </ul>
+      </section>
+      <h2 id="sh-check">Consistency check</h2>
+      <section aria-labelledby="sh-check">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Check</th>
+                <th>Formula</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Spin gravity</th>
+                <td data-label="Formula">ω = 2 × 2π / 60 = 0.209 rad/s; a = ω²r = 0.0439 × 225</td>
+                <td data-label="Result">9.87 m/s², 1.006 g: consistent with "1 g at 2 rpm"</td>
+              </tr>
+              <tr>
+                <th>Sideways push in a spoke</th>
+                <td data-label="Formula">Coriolis 2ωv = 2 × 0.209 × 2 m/s</td>
+                <td data-label="Result">0.84 m/s², 0.085 g: "gentle", as Marek says</td>
+              </tr>
+              <tr>
+                <th>Ride along a spoke</th>
+                <td data-label="Formula">225 m at 2 m/s</td>
+                <td data-label="Result">112 s. With 60 to 90 s of spin matching the trip is about 3 minutes. The datasheet says about 4, which allows for the run along the rim</td>
+              </tr>
+              <tr>
+                <th>Hydrogen in water</th>
+                <td data-label="Formula">1 L water = 1,000 g × 2.016 / 18.015</td>
+                <td data-label="Result">111.9 g: consistent with 111 g</td>
+              </tr>
+              <tr>
+                <th>Volume as liquid</th>
+                <td data-label="Formula">111.9 g ÷ 70.85 g/L</td>
+                <td data-label="Result">1.58 L: consistent with 1.57 L</td>
+              </tr>
+              <tr>
+                <th>Electrolysis</th>
+                <td data-label="Formula">111.9 g × 39.4 kWh/kg (higher heating value) ÷ efficiency of 0.75 to 0.85</td>
+                <td data-label="Result">5.2 to 5.9 kWh: consistent with 5 to 6 kWh</td>
+              </tr>
+              <tr>
+                <th>Crossing need</th>
+                <td data-label="Formula"><span>100,000 m³ × 70.85 kg/m³; ÷ 1.008 g/mol × N<sub>A</sub>; ÷ 0.1119</span></td>
+                <td data-label="Result">7,085 t, 4.2 × 10³³ atoms, 63,300 m³ of water: consistent with 7,000 t, 4 × 10³³ and 64,000 m³</td>
+              </tr>
+              <tr>
+                <th>Tank at arrival</th>
+                <td data-label="Formula">4% of 150,000 m³</td>
+                <td data-label="Result">6,000 m³: consistent</td>
+              </tr>
+              <tr>
+                <th>Power</th>
+                <td data-label="Formula">2.30 + 2.30 + 0.40</td>
+                <td data-label="Result">5.00 GW: consistent</td>
+              </tr>
+              <tr>
+                <th>Kardashev values</th>
+                <td data-label="Formula">K = (log₁₀ P − 6) / 10 for 5 × 10⁹, 6 × 10¹³, 1.3 × 10¹³ W</td>
+                <td data-label="Result">0.37, 0.78, 0.71: consistent</td>
+              </tr>
+              <tr>
+                <th>Full charge</th>
+                <td data-label="Formula">4.0 × 10¹⁶ J ÷ 5.00 × 10⁹ W</td>
+                <td data-label="Result">92.6 days: consistent with "about a hundred days" and "three months"</td>
+              </tr>
+              <tr>
+                <th>Charge left at 31%</th>
+                <td data-label="Formula">(4.0 − 1.24) × 10¹⁶ J ÷ 5.00 × 10⁹ W</td>
+                <td data-label="Result">63.9 days: consistent with the 64 d on the screen</td>
+              </tr>
+              <tr>
+                <th>Speed of the jump</th>
+                <td data-label="Formula">11.1 ly ÷ 9.25 days</td>
+                <td data-label="Result">1.20 ly a day: consistent</td>
+              </tr>
+              <tr>
+                <th>Distance to the Sun</th>
+                <td data-label="Formula">TOI-9184 at 15.27 pc</td>
+                <td data-label="Result">49.8 ly: consistent with "almost fifty"</td>
+              </tr>
+              <tr>
+                <th>Unit ker</th>
+                <td data-label="Formula">c × 10⁻⁹ × 2.44 s</td>
+                <td data-label="Result">0.731 m: consistent</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Two figures in the story look different but are actually consistent. The datasheet gives the spin matching as 90 seconds, which Marek rounds to about a minute when he explains it. In chapter 5 the lander comes down on the tenth day, 10 December 2128, after 21:50 by the ship's clock. Midnight passes on the ship during the talk on the field, so the suit then shows Saturday 11 December.</p>
+      </section>
+      <h2 id="sh-society">The ship as a society</h2>
+      <section aria-labelledby="sh-society">
+        <p>The Picardie is a closed economy in which the scarce goods are physical: water in a loop, hydrogen in tanks, gigawatts shared between the recyclers, the lights and the bank, hours of work at the recyclers. For seventy years a council appointed by ESA shared them by need and by shift, and the euro existed only in contracts and in the accounts with ESA, as the speakers of chapters 4 and 11 point out.</p>
+        <p>Its politics come from three sources at once. The families brought the memories of their member states, such as the Greek crisis, the Troika in Portugal, Germany as creditor, Bosnia under a High Representative, Åland's autonomy, Greenland's exit. The distance of forty-seven light-years turns every decision of Brussels into weeks of delay, so the parliament forms around the question of how far the ship should stand from the Union. And the contact with Ornesh makes the ship a power in another world's wars, with fighters, tanks and the only known way through the wall.</p>
+        <p>The institutions of the ship follow the order of European democratic societies: a protest, an election set by the council, constituencies by where people live and work, a coalition, rules of procedure, a referendum, a money. The crew inherits this order from the European Union, whose law applies aboard. The parliament copies the one in Strasbourg, with a president, registered groups, an order of the day, points of order and votes with recorded figures. The parliament also calls the referendum, and its speakers refer to earlier ones in the member states, such as Denmark in 2000 and Sweden in 2003, which both voted on the euro.</p>
+        <p>The ship also inherits the bureaucracy of the Union, in which a decision is valid only if it follows the procedure. In chapter 11 a tied vote rejects a proposal, under the same rule as in Strasbourg, and leaves the ballot with one option. The parliament then has to vote on restarting the procedure before it can vote on the proposals again. One member objects that voting again until the answer changes is what critics of Brussels complain about, a <a href="credits.html">criticism known from the second referendums</a> in Denmark and Ireland.</p>
+      </section>
+      <h2 id="sh-voyage">Voyage timeline</h2>
+      <section aria-labelledby="sh-voyage">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>When</th>
+                <th>Event</th>
+                <th class="tag-col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2058</td>
+                <td data-label="Event">Launch from Earth</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <td>2078</td>
+                <td data-label="Event">Proxima Centauri: solar panels launched, a bare planet probed</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <td>2098</td>
+                <td data-label="Event">TRAPPIST-1: a relay buoy left</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-a">added</span></td>
+              </tr>
+              <tr>
+                <td>30 November 2128</td>
+                <td data-label="Event">First landing on Ornesh, in the system of Kepler-18746, 47 ly from Earth</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <td>6 January 2129</td>
+                <td data-label="Event">First election of the parliament</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+              <tr>
+                <td>8 January 2129</td>
+                <td data-label="Event">Missile attack; departure for Iiler</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <td>23 March 2129</td>
+                <td data-label="Event">Bank full; departure from Iiler toward the gap</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <td>13 to 22 April 2129</td>
+                <td data-label="Event">Jump of 11.1 ly to TOI-9184</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <td>10 May 2129</td>
+                <td data-label="Event">Orbit around TOI-9184.01, 900 km up</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-s">stated</span></td>
+              </tr>
+              <tr>
+                <td>5 August 2129</td>
+                <td data-label="Event">Planned end of the stay, 105.2 days after the jump, with the bank refilled at 4.40 GW</td>
+                <td class="tag-col" data-label="Source"><span class="tag tag-d">derived</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <footer class="end">
+        <p>The <a href="maps.html">maps page</a> describes the planets the fleet visits, and the <a href="credits.html">credits page</a> lists the sources of the physical constants used here.</p>
+      </footer>
+
+    </main>
+  </body>
+</html>

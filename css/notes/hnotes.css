@@ -1,0 +1,740 @@
+/* Halin, notes styles: what the notes pages add to Keep the Life's. */
+/* ---- tables: the ship's specs, the parallels, the counts ---- */
+.hn-tw {
+  overflow-x: auto;
+  margin-block: var(--s);
+}
+.hn-t {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.hn-t caption {
+  caption-side: top;
+  text-align: left;
+  font: 600 0.92rem/1.3 var(--sans);
+  color: var(--ink-2);
+  padding-bottom: 0.4rem;
+}
+.hn-t th,
+.hn-t td {
+  padding: 0.45rem 0.6rem;
+  border-bottom: var(--l-1px) solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+.hn-t thead th {
+  vertical-align: bottom;
+  border-bottom-color: var(--ink-2);
+  font: 600 0.92rem/1.3 var(--sans);
+  color: var(--ink-2);
+}
+.hn-t tbody th {
+  font: 600 0.95rem/1.4 var(--sans);
+  color: var(--ink);
+}
+.hn-t td.num {
+  font-family: var(--mono);
+  white-space: nowrap;
+}
+/* the dates of a timeline stay on one line; phones stack the cells */
+@media (min-width: 600px) {
+  .hn-t td:first-child {
+    white-space: nowrap;
+  }
+}
+/* tables with short row names: the names and the headers stay on one line, and the cells avoid a single word on the last line */
+@media (min-width: 600px) {
+  .hn-fit th {
+    white-space: nowrap;
+  }
+  .hn-fit td {
+    text-wrap: balance;
+  }
+}
+.hn-t tr:last-child > * {
+  border-bottom: 0;
+}
+/* the letters of the language guide, large enough to tell the marks apart */
+.la-big {
+  font: 400 1.7rem/1.35 var(--sans);
+  word-spacing: 0.2em;
+}
+.la-marks tbody th {
+  min-width: 9.5rem;
+}
+.la-marks tbody th,
+.la-marks td {
+  vertical-align: middle;
+}
+/* the lines to read in the language guide, each with its answer folded under it */
+.cx-conv details {
+  margin-block: 0.2rem 0.7rem;
+}
+.cx-conv summary {
+  width: fit-content;
+  font: 500 0.88rem/1.5 var(--sans);
+  color: var(--sp-k);
+  cursor: pointer;
+}
+.cx-conv details p {
+  margin: 0.2rem 0 0;
+}
+/* ---- the three tags of a figure: stated in the story, derived, added ---- */
+.tag {
+  display: inline-block;
+  min-width: 4.6em;
+  padding: 0.05rem 0.4rem;
+  border: var(--l-1px) solid currentColor;
+  border-radius: 0.3rem;
+  font: 600 0.75rem/1.4 var(--sans);
+  letter-spacing: 0.02em;
+  text-align: center;
+  white-space: nowrap;
+}
+/* a tag inside a sentence or a heading takes the width of its word */
+.tag-in {
+  min-width: 0;
+}
+/* the brackets stay on the line of their tag, a hair away from it */
+.tag-b {
+  white-space: nowrap;
+}
+.tag-b .tag {
+  margin-inline: 0.12em;
+}
+.tag-s { color: var(--hl-green); }
+.tag-d { color: var(--hl-blue); }
+.tag-a { color: var(--hl-orange); }
+/* with Source tags off, the tags go, and with them their brackets, their column in the tables and the key that explains them */
+.no-tags .tag,
+.no-tags .tag-p,
+.no-tags .tag-col,
+.no-tags .tag-key {
+  display: none !important;
+}
+/* ---- maps: a sphere and a flat projection side by side, with a data panel ---- */
+.mp-planet {
+  margin-block: calc(var(--s) * 1.5);
+}
+.mp-figs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 1rem;
+  align-items: center;
+  margin: 0 0 var(--s);
+}
+.mp-figs figure {
+  margin: 0;
+}
+.mp-figs img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.mp-figs figcaption {
+  margin-top: 0.3rem;
+  font: 0.85rem/1.4 var(--sans);
+  color: var(--ink-2);
+}
+@media (max-width: 40rem) {
+  .mp-figs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mp-figs figure:first-child {
+    max-width: 16rem;
+    margin-inline: auto;
+  }
+}
+.mp-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  margin: 0 0 var(--s);
+  padding: 0;
+  list-style: none;
+  font: 0.85rem/1.4 var(--sans);
+  color: var(--ink-2);
+}
+.mp-key i {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  margin-right: 0.35rem;
+  vertical-align: -0.12rem;
+  border-radius: 0.2rem;
+}
+/* the native spelling beside a glossary term */
+.gl-native {
+  font-weight: 400;
+  color: var(--ink-2);
+}
+/* the screens line under each chapter of the summary */
+.sm-screens {
+  font: 0.88rem/1.45 var(--sans);
+  color: var(--ink-2);
+}
+.sm-screens span {
+  font-weight: 600;
+}
+/* the legend of the tags: room between the tag and its description */
+.cx-conv li > .tag:first-child {
+  margin-right: 0.55rem;
+}
+/* the tag for facts taken from real sources */
+.tag-r { color: var(--hl-yellow); }
+/* ---- the unified map program ---- */
+.mp-app .mp-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.6rem;
+}
+.mp-group {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.mp-app .mp-tools .tool-sep {
+  align-self: stretch;
+}
+.mp-app .mp-tools label {
+  font: 600 0.9rem/1 var(--sans);
+  color: var(--ink-2);
+}
+.mp-app select {
+  margin-left: 0.4rem;
+  padding: 0.3rem 0.4rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--bg-2, #1b1f23);
+  border: var(--l-1px) solid var(--rule);
+  border-radius: 0.3rem;
+}
+.mp-app .tool[aria-pressed="false"] {
+  opacity: 0.6;
+}
+.mp-body {
+  position: relative;
+}
+.mp-stage {
+  position: relative;
+}
+.mp-app.mp-data .mp-stage,
+.mp-app.mp-data .mp-maponly,
+.mp-app.mp-data .mp-hint,
+.mp-app:not(.mp-data) .mp-info {
+  display: none;
+}
+.mp-info {
+  min-height: 9rem;
+  margin-bottom: var(--s);
+  padding: 0.8rem 0.9rem;
+  border: var(--l-1px) solid var(--rule);
+  border-radius: 0.6rem;
+  font: 0.88rem/1.45 var(--sans);
+}
+.mp-info-title {
+  margin: 0 0 0.6rem;
+  font: 700 1.05rem/1.3 var(--sans);
+}
+.mp-facts {
+  margin: 0;
+  columns: 2 22rem;
+  column-gap: 2rem;
+}
+.mp-facts > div {
+  margin: 0 0 0.7rem;
+  break-inside: avoid;
+}
+.mp-facts dt {
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.mp-facts dt .tag {
+  margin-left: 0.4rem;
+}
+.mp-facts dd {
+  margin: 0.1rem 0 0;
+}
+.mp-app:not(.mp-live) .mp-tools,
+.mp-app:not(.mp-live) .mp-body,
+.mp-app:not(.mp-live) .mp-hint {
+  display: none;
+}
+.mp-canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2;
+  border-radius: 0.6rem;
+  touch-action: none;
+  cursor: grab;
+  background: #101316;
+}
+/* the borders and the names, each on its own canvas over the map */
+.mp-over {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.6rem;
+  pointer-events: none;
+}
+.mp-canvas.mp-held {
+  cursor: grabbing;
+}
+.mp-canvas:focus-visible {
+  outline: 2px solid #e0b45a;
+  outline-offset: 2px;
+}
+/* the buttons, the scale bar and the sources, on the map as on other web maps */
+.mp-ctl {
+  position: absolute;
+  top: calc(0.7rem + env(safe-area-inset-top, 0px) * var(--mp-safe, 0));
+  right: calc(0.7rem + env(safe-area-inset-right, 0px) * var(--mp-safe, 0));
+  display: flex;
+  flex-direction: column;
+}
+.mp-pair {
+  display: flex;
+  flex-direction: column;
+}
+/* one joined column, drawn like the buttons above the map */
+.mp-key-btn {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  border: var(--l-1px) solid var(--rule-2);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.mp-ctl > * + *,
+.mp-pair .mp-key-btn + .mp-key-btn {
+  margin-top: calc(-1 * var(--l-1px));
+}
+/* the ends of the column are as round as the corners of the map */
+.mp-ctl > .mp-key-btn:first-child {
+  border-radius: var(--mp-round, 0.6rem) var(--mp-round, 0.6rem) 0 0;
+}
+.mp-res > .mp-key-btn {
+  border-radius: 0 0 var(--mp-round, 0.6rem) var(--mp-round, 0.6rem);
+}
+.mp-key-btn:hover {
+  background: var(--bg-2);
+}
+.mp-key-btn[aria-pressed="true"],
+.mp-res[open] > .mp-key-btn {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+}
+.mp-key-btn:focus-visible {
+  position: relative;
+  outline: 2px solid #e0b45a;
+  outline-offset: 1px;
+}
+.mp-key-btn .ico {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+}
+/* the gear at the end of the column, with the resolution of the map */
+.mp-res {
+  position: relative;
+}
+.mp-res summary {
+  list-style: none;
+}
+.mp-res summary::-webkit-details-marker {
+  display: none;
+}
+.mp-res-menu {
+  position: absolute;
+  right: calc(100% + 0.4rem);
+  bottom: 0;
+  z-index: 1;
+  display: grid;
+  overflow: hidden;
+  border: var(--l-1px) solid var(--rule-2);
+  border-radius: var(--mp-round, 0.6rem);
+  background: var(--bg);
+}
+.mp-res-menu span {
+  padding: 0.5rem 0.7rem;
+  font: 600 var(--l-0-72rem) var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--mute);
+}
+.mp-res-menu button {
+  padding: 0.4rem 0.7rem;
+  border: 0;
+  border-top: var(--l-1px) solid var(--rule);
+  border-radius: 0;
+  background: none;
+  color: var(--ink);
+  font: 500 var(--l-0-78rem) var(--mono);
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.mp-res-menu button:hover {
+  background: var(--bg-2);
+}
+.mp-res-menu button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.mp-res-menu button:focus-visible {
+  outline: 2px solid #e0b45a;
+  outline-offset: -2px;
+}
+/* the notice about WebGL, for browsers that draw without it */
+.mp-gl {
+  margin: 0 0 1.1rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid var(--rule);
+  border-left: 0.3rem solid var(--hl-yellow);
+  border-radius: 0.4rem;
+  background: color-mix(in srgb, var(--hl-yellow) 9%, var(--bg));
+  color: var(--ink);
+  font: 1.05rem/1.5 var(--sans);
+}
+.mp-gl-x {
+  float: right;
+  margin: -0.15rem 0 0.3rem 1rem;
+}
+.mp-gl summary {
+  cursor: pointer;
+}
+.mp-gl-more {
+  text-decoration: underline var(--hl-yellow) 2px;
+  text-underline-offset: 0.2em;
+}
+.mp-gl summary:focus-visible {
+  outline: 2px solid var(--hl-yellow);
+  outline-offset: 0.25rem;
+}
+.mp-gl p {
+  margin: 0.8rem 0 0;
+  max-width: none;
+  font: inherit;
+  color: inherit;
+}
+.mp-gl p:last-child {
+  margin-bottom: 0.3rem;
+}
+.mp-app.mp-full .mp-gl {
+  display: none;
+}
+.mp-shrink,
+.mp-full .mp-grow {
+  display: none;
+}
+.mp-full .mp-shrink {
+  display: inline;
+}
+.cx .mp-scale,
+.cx .mp-credit {
+  position: absolute;
+  bottom: calc(0.6rem + env(safe-area-inset-bottom, 0px) * var(--mp-safe, 0));
+  box-sizing: border-box;
+  margin: 0;
+  font: 500 0.75rem/1.3 var(--sans);
+  color: #e7e3da;
+  text-shadow: 0 0 3px #101316, 0 0 3px #101316;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.cx .mp-scale {
+  left: calc(0.7rem + env(safe-area-inset-left, 0px) * var(--mp-safe, 0));
+  padding: 0 0.2rem 0.1rem;
+  background: rgba(16, 19, 22, 0.55);
+  border: 1.5px solid #e7e3da;
+  border-top: 0;
+  text-align: center;
+  overflow: visible;
+}
+.cx .mp-credit {
+  right: calc(0.7rem + env(safe-area-inset-right, 0px) * var(--mp-safe, 0));
+  opacity: 0.75;
+}
+/* full-page mode */
+.mp-app.mp-full {
+  --mp-safe: 1;
+  --mp-round: 0;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  background: var(--bg);
+}
+.mp-locked,
+.mp-locked body {
+  overflow: hidden;
+  overscroll-behavior: none;
+  scrollbar-gutter: auto;
+}
+.mp-app.mp-full .mp-tools {
+  flex: none;
+  margin: 0;
+  padding: calc(0.5rem + env(safe-area-inset-top, 0px)) calc(0.7rem + env(safe-area-inset-right, 0px)) 0.5rem calc(0.7rem + env(safe-area-inset-left, 0px));
+}
+.mp-app.mp-full .mp-body {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: auto;
+}
+.mp-app.mp-full .mp-stage,
+.mp-app.mp-full .mp-canvas {
+  height: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
+}
+.mp-app.mp-full .mp-over {
+  border-radius: 0;
+}
+.mp-app.mp-full .mp-ctl {
+  top: 0.7rem;
+}
+.mp-app.mp-full .mp-hint {
+  display: none;
+}
+.mp-app.mp-full .mp-info {
+  margin: 0.7rem;
+}
+.mp-app.mp-full .mp-load {
+  border-radius: 0;
+}
+/* the loading phase, over the map or the data */
+.mp-load {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  gap: 0.6rem 0.75rem;
+  padding: 1rem;
+  border-radius: 0.6rem;
+  background: #101316;
+  color: #e7e3da;
+  font: 500 0.95rem/1.4 var(--sans);
+}
+.mp-load .tool {
+  color: inherit;
+  border-color: currentColor;
+}
+.mp-spin {
+  width: 1.3rem;
+  height: 1.3rem;
+  border: 2px solid rgba(231, 227, 218, 0.25);
+  border-top-color: #e7e3da;
+  border-radius: 50%;
+  animation: mp-spin 0.9s linear infinite;
+}
+.mp-failed .mp-spin {
+  display: none;
+}
+@keyframes mp-spin {
+  to { transform: rotate(1turn); }
+}
+.mp-hint {
+  margin: 0.4rem 0 0;
+  font: 0.85rem/1.4 var(--sans);
+  color: var(--ink-2);
+}
+.mp-still {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-block: 0.6rem;
+}
+.mp-info > :first-child,
+.mp-facts > div:first-child {
+  margin-top: 0;
+}
+.mp-info > :last-child,
+.mp-facts > div:last-child,
+.mp-facts dd:last-child {
+  margin-bottom: 0;
+}
+/* ---- phones ---- */
+/* tablets: the controls stay in one row. The buttons of a group join, the letters follow the width, and the list of planets gives way first. */
+@media (min-width: 600px) and (max-width: 1179px) {
+  .mp-app .mp-tools {
+    flex-wrap: nowrap;
+    gap: clamp(0.3rem, 0.9vw, 0.6rem);
+  }
+  .mp-app .mp-tools .tool-sep,
+  .mp-app .mp-pick label {
+    display: none;
+  }
+  .mp-group {
+    flex: none;
+    gap: 0;
+  }
+  .mp-app .mp-pick {
+    flex: 1 1 5rem;
+    min-width: 4.5rem;
+  }
+  .mp-app .mp-pick select {
+    width: 100%;
+    max-width: 16rem;
+    min-width: 0;
+    margin-left: 0;
+    text-overflow: ellipsis;
+    font-size: clamp(0.78rem, 1.75vw, 1rem);
+  }
+  .mp-app .mp-group .tool {
+    padding-inline: clamp(0.26rem, 0.85vw, 0.7rem);
+    font-size: clamp(0.655rem, 1.42vw, 0.85rem);
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+  .mp-group .tool + .tool {
+    margin-left: calc(-1 * var(--l-1px));
+  }
+  .mp-group .tool[aria-pressed="true"] + .tool[aria-pressed="true"] {
+    border-left-color: var(--bg);
+  }
+}
+@media (max-width: 599px) {
+  /* a table becomes a list of cards: the first cell is the heading of the card, and each other cell carries the name of its column */
+  .hn-tw {
+    overflow-x: visible;
+  }
+  .hn-t,
+  .hn-t tbody,
+  .hn-t tr,
+  .hn-t caption {
+    display: block;
+    min-width: 0;
+  }
+  .hn-t thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .hn-t tr {
+    padding-block: 0.7rem;
+    border-bottom: var(--l-1px) solid var(--rule);
+  }
+  .hn-t tbody tr:first-child {
+    border-top: var(--l-1px) solid var(--rule);
+  }
+  .hn-t th,
+  .hn-t td,
+  .hn-t tbody th {
+    display: block;
+    padding: 0;
+    border: 0;
+    overflow-wrap: anywhere;
+  }
+  .hn-t td {
+    display: grid;
+    grid-template-columns: 7.2rem minmax(0, 1fr);
+    gap: 0 0.7rem;
+    margin-top: 0.35rem;
+  }
+  .hn-t td.num {
+    white-space: normal;
+  }
+  .hn-t td::before {
+    content: attr(data-label);
+    font: 600 0.85rem/1.6 var(--sans);
+    color: var(--ink-2);
+  }
+  .hn-t td > .tag {
+    justify-self: start;
+    align-self: center;
+  }
+  .hn-t td:first-child {
+    display: block;
+    margin-top: 0;
+    font: 600 0.95rem/1.4 var(--sans);
+    color: var(--ink);
+  }
+  .hn-t td:first-child::before {
+    content: none;
+  }
+  /* the map: one full row for each group, its buttons of equal width and as low as every other button */
+  .mp-app .mp-tools {
+    gap: 0.5rem;
+  }
+  .mp-app .mp-tools .tool-sep {
+    display: none;
+  }
+  .mp-group {
+    flex: 1 1 100%;
+    gap: 0;
+  }
+  .mp-group .tool {
+    flex: 1 1 0;
+    justify-content: center;
+    padding-inline: 0.4rem;
+    white-space: nowrap;
+  }
+  .mp-group .tool + .tool {
+    margin-left: calc(-1 * var(--l-1px));
+  }
+  .mp-group .tool[aria-pressed="true"] + .tool[aria-pressed="true"] {
+    border-left-color: var(--bg);
+  }
+  .mp-app .mp-pick select {
+    flex: 1;
+    min-width: 0;
+    margin-left: 0.7rem;
+  }
+  .mp-canvas {
+    aspect-ratio: 1;
+  }
+  .mp-flat .mp-canvas {
+    aspect-ratio: 4 / 3;
+  }
+  /* in full-page mode the controls are one row that slides from side to side, so the map keeps the height */
+  .mp-app.mp-full .mp-tools {
+    flex-wrap: nowrap;
+    gap: 0.6rem;
+    overflow-x: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+  }
+  .mp-app.mp-full .mp-group {
+    flex: none;
+  }
+  .mp-app.mp-full .mp-group .tool {
+    flex: none;
+    padding-inline: 0.7rem;
+  }
+  .mp-app.mp-full .mp-pick label {
+    display: none;
+  }
+  .mp-app.mp-full .mp-pick select {
+    margin-left: 0;
+    max-width: 11rem;
+  }
+  .mp-key-btn {
+    width: 2.35rem;
+    height: 2.35rem;
+  }
+  .mp-facts {
+    columns: 1;
+  }
+}

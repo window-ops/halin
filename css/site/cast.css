@@ -1,0 +1,164 @@
+/* Halin, site styles: the cast's line colors, in the dark and light themes.
+   Every speaker has a hue of its own, spread evenly around the color circle;
+   announcements stay gray. */
+:root {
+  --sp-he: #e48b8b;
+  --sp-ko: #e4ac8b;
+  --sp-so: #e4ce8b;
+  --sp-lu: #dae48b;
+  --sp-em: #b8e48b;
+  --sp-or: #97e48b;
+  --sp-ka: #8be4a1;
+  --sp-de: #8be4c2;
+  --sp-mn: #8be4e4;
+  --sp-jo: #8bc3e4;
+  --sp-ma: #8ba1e4;
+  --sp-au: #968be4;
+  --sp-il: #b88be4;
+  --sp-el: #d88be4;
+  --sp-me: #e48bce;
+  --sp-to: #e48bad;
+  --sp-sf: #e56c80;
+  --sp-dc: #e79e55;
+  --sp-r1: #558be7;
+  --sp-r3: #55cfe7;
+  --sp-nb: #a8e755;
+  --sp-hv: #e7c955;
+  --sp-im: #9b55e7;
+  --sp-pz: #55e7b0;
+  --sp-ia: #b0b0e7;
+  --sp-rl: #e755e7;
+  --sp-aw: #5ae755;
+  --sp-tf: #e77755;
+  --sp-jv: #55e7dd;
+  --sp-ev: #e755a8;
+  --sp-cl: #55afe7;
+  --sp-pa: #a7b0ba;
+}
+:root[data-theme="light"] {
+  --sp-he: #811818;
+  --sp-ko: #813f18;
+  --sp-so: #816718;
+  --sp-lu: #748118;
+  --sp-em: #4d8118;
+  --sp-or: #268118;
+  --sp-ka: #188132;
+  --sp-de: #188159;
+  --sp-mn: #188181;
+  --sp-jo: #185a81;
+  --sp-ma: #183281;
+  --sp-au: #251881;
+  --sp-il: #4c1881;
+  --sp-el: #731881;
+  --sp-me: #811867;
+  --sp-to: #811840;
+  --sp-sf: #6c1322;
+  --sp-dc: #9e662e;
+  --sp-r1: #2e579e;
+  --sp-r3: #135d6c;
+  --sp-nb: #375214;
+  --sp-hv: #6c5813;
+  --sp-im: #47136c;
+  --sp-pz: #136c4a;
+  --sp-ia: #2e2e6c;
+  --sp-rl: #6c136c;
+  --sp-aw: #166c13;
+  --sp-tf: #6c2813;
+  --sp-jv: #136c66;
+  --sp-ev: #6c1346;
+  --sp-cl: #134a6c;
+  --sp-pa: #4f5862;
+}
+[data-sp="hv"] {
+  --c: var(--sp-hv);
+}
+[data-sp="pz"] {
+  --c: var(--sp-pz);
+}
+[data-sp="ia"] {
+  --c: var(--sp-ia);
+}
+[data-sp="im"] {
+  --c: var(--sp-im);
+}
+[data-sp="nb"] {
+  --c: var(--sp-nb);
+}
+[data-sp="dc"] {
+  --c: var(--sp-dc);
+}
+[data-sp="r1"] {
+  --c: var(--sp-r1);
+}
+[data-sp="r3"] {
+  --c: var(--sp-r3);
+}
+[data-sp="sf"] {
+  --c: var(--sp-sf);
+}
+[data-sp="he"] {
+  --c: var(--sp-he);
+}
+[data-sp="ko"] {
+  --c: var(--sp-ko);
+}
+[data-sp="so"] {
+  --c: var(--sp-so);
+}
+[data-sp="lu"] {
+  --c: var(--sp-lu);
+}
+[data-sp="em"] {
+  --c: var(--sp-em);
+}
+[data-sp="or"] {
+  --c: var(--sp-or);
+}
+[data-sp="ka"] {
+  --c: var(--sp-ka);
+}
+[data-sp="de"] {
+  --c: var(--sp-de);
+}
+[data-sp="mn"] {
+  --c: var(--sp-mn);
+}
+[data-sp="jo"] {
+  --c: var(--sp-jo);
+}
+[data-sp="ma"] {
+  --c: var(--sp-ma);
+}
+[data-sp="au"] {
+  --c: var(--sp-au);
+}
+[data-sp="il"] {
+  --c: var(--sp-il);
+}
+[data-sp="el"] {
+  --c: var(--sp-el);
+}
+[data-sp="me"] {
+  --c: var(--sp-me);
+}
+[data-sp="to"] {
+  --c: var(--sp-to);
+}
+[data-sp="rl"] {
+  --c: var(--sp-rl);
+}
+[data-sp="aw"] {
+  --c: var(--sp-aw);
+}
+[data-sp="tf"] {
+  --c: var(--sp-tf);
+}
+[data-sp="jv"] {
+  --c: var(--sp-jv);
+}
+[data-sp="ev"] {
+  --c: var(--sp-ev);
+}
+[data-sp="cl"] {
+  --c: var(--sp-cl);
+}

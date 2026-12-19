@@ -1,0 +1,75 @@
+/* Halin, screen styles from Keep the Life: the shared shell of every screen and printed piece. */
+.app {
+  margin-block: var(--s);
+}
+.app-cap {
+  display: flex;
+  align-items: center;
+  gap: var(--l-0-6rem);
+  list-style: none;
+  cursor: pointer;
+  padding-block: 0 var(--l-0-35rem);
+  font: 600 var(--l-0-7rem) / 1.3 var(--mono);
+  letter-spacing: var(--l-0-14em);
+  color: var(--mute);
+}
+.app-cap::-webkit-details-marker {
+  display: none;
+}
+.app-cap::before {
+  content: "";
+  border-left: 5px solid currentColor;
+  border-top: var(--l-4px) solid transparent;
+  border-bottom: var(--l-4px) solid transparent;
+  transition: transform 0.15s;
+}
+.app[open] > .app-cap::before {
+  transform: rotate(90deg);
+}
+/* Screens: always open. The caption stays as a label, with no arrow and
+   nothing to click */
+.open-all .app > .app-cap {
+  cursor: default;
+}
+.open-all .app > .app-cap::before {
+  display: none;
+}
+/* a folded attachment is only its caption, with nothing under it; the space
+   under the caption closes with the drawer, at the same pace */
+.app-cap {
+  transition: padding-bottom 0.28s cubic-bezier(0.3, 0, 0.2, 1);
+}
+.app:not([open]) > .app-cap {
+  padding-bottom: 0;
+}
+.app-cap:hover {
+  color: var(--ink);
+}
+/* the edge is a real border, drawn inside the frame: the drawer of a folded
+   screen clips everything outside it at the top and bottom, which cut a ring
+   of shadow on those two sides */
+.app-frame {
+  overflow-x: auto;
+  border: var(--l-1px) solid rgba(255, 255, 255, 0.09);
+  border-radius: var(--l-6px);
+  box-shadow: 0 var(--l-8px) var(--l-24px) var(--shadow);
+  font-variant-ligatures: none;
+  font-feature-settings:
+    "liga" 0,
+    "calt" 0;
+}
+.ico {
+  width: var(--l-16px);
+  height: var(--l-16px);
+  flex: none;
+  display: inline-block;
+  vertical-align: middle;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+:root[data-theme="light"] .app-frame {
+  border-color: rgba(0, 0, 0, 0.14);
+}

@@ -1,0 +1,17 @@
+/* Halin, site styles from Keep the Life: printing. */
+@media print {
+  .progress,
+  .set-btn,
+  .mast-tools-wrap,
+  .toc,
+  .plink,
+  .toast,
+  .toc-dock,
+  .sec-nav {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: var(--black);
+  }
+}

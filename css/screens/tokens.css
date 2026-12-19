@@ -1,0 +1,36 @@
+/* Halin, screen styles from Keep the Life: repeated values for the simulated screens. */
+/* Breakpoints follow the Material Design window size classes: compact below 600px, medium 600 to 839px, expanded 840 to 1199px, large 1200 to 1599px, extra-large from 1600px. */
+/* repeated values, defined once and used by name below */
+:root {
+  --shadow: rgba(0, 0, 0, 0.35);
+  --l-0-14em: 0.14em;
+  --l-0-15rem: 0.15rem;
+  --l-0-25rem: 0.25rem;
+  --l-0-2em: 0.2em;
+  --l-0-2rem: 0.2rem;
+  --l-0-35rem: 0.35rem;
+  --l-0-45rem: 0.45rem;
+  --l-0-4rem: 0.4rem;
+  --l-0-5rem: 0.5rem;
+  --l-0-6rem: 0.6rem;
+  --l-0-72rem: 0.72rem;
+  --l-0-75rem: 0.75rem;
+  --l-0-78rem: 0.78rem;
+  --l-0-7rem: 0.7rem;
+  --l-0-85rem: 0.85rem;
+  --l-0-8rem: 0.8rem;
+  --l-0-9rem: 0.9rem;
+  --l-1-9rem: 1.9rem;
+  --l-100pct: 100%;
+  --l-12px: 12px;
+  --l-14px: 14px;
+  --l-16px: 16px;
+  --l-1px: 1px;
+  --l-24px: 24px;
+  --l-2px: 2px;
+  --l-3px: 3px;
+  --l-4px: 4px;
+  --l-50pct: 50%;
+  --l-6px: 6px;
+  --l-8px: 8px;
+}

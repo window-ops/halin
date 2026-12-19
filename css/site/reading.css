@@ -1,0 +1,39 @@
+/* Halin, site styles from Keep the Life: hidden stage directions and the phone layout of replies. */
+.no-acts .act {
+  display: none;
+}
+/* a reply made only of stage directions keeps its row and its rules, and
+   says in its place that it was removed, with a button that brings the stage
+   directions back (js/reading/toggles.js) */
+.act-gone {
+  display: none;
+}
+.no-acts .ln-act > p {
+  display: none;
+}
+.no-acts .act-gone {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--xs);
+  color: var(--mute);
+  font-style: italic;
+}
+.act-gone .act-restore {
+  font-style: normal;
+}
+@media (max-width: 599px) {
+  .ln {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--l-0-15rem);
+    padding: var(--l-0-6rem) 0 var(--l-0-6rem) var(--l-0-7rem);
+    border-left: var(--l-2px) solid var(--c);
+  }
+  .sp {
+    text-align: left;
+  }
+  .ln > p,
+  .ln-cont > p {
+    grid-column: 1;
+  }
+}

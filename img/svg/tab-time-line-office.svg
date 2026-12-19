@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 117.00 15.00" width="117.00" height="15.00">
+                        <g opacity="0.36">
+                          <g transform="translate(0.00 0.00)">
+                            <rect x="0.45" y="0.45" width="12.10" height="12.10" rx="1.04" fill="none" stroke="#d46aa8" stroke-width="0.90"/>
+                            <polyline points="2.21,2.21 2.21,10.79 10.79,10.79" fill="none" stroke="#d46aa8" stroke-width="0.77" stroke-linejoin="round"/>
+                            <line x1="3.51" y1="6.50" x2="9.49" y2="6.50" stroke="#d46aa8" stroke-width="0.88" stroke-linecap="round"/>
+                          </g>
+                        </g>
+                        <g opacity="0.46">
+                          <g transform="translate(17.00 0.00)">
+                            <rect x="0.45" y="0.45" width="12.10" height="12.10" rx="1.04" fill="none" stroke="#d46aa8" stroke-width="0.90"/>
+                            <circle cx="6.50" cy="6.50" r="4.29" fill="none" stroke="#d46aa8" stroke-width="0.77"/>
+                            <line x1="6.50" y1="3.51" x2="6.50" y2="9.49" stroke="#d46aa8" stroke-width="0.88" stroke-linecap="round"/>
+                          </g>
+                        </g>
+                        <g opacity="0.57">
+                          <g transform="translate(34.00 0.00)">
+                            <rect x="0.45" y="0.45" width="12.10" height="12.10" rx="1.04" fill="none" stroke="#d46aa8" stroke-width="0.90"/>
+                            <polyline points="2.21,4.78 6.50,9.07 10.79,4.78" fill="none" stroke="#d46aa8" stroke-width="0.77" stroke-linejoin="round"/>
+                            <circle cx="6.50" cy="6.50" r="1.35" fill="#d46aa8"/>
+                          </g>
+                        </g>
+                        <g opacity="0.68">
+                          <g transform="translate(51.00 0.00)">
+                            <rect x="0.45" y="0.45" width="12.10" height="12.10" rx="1.04" fill="none" stroke="#d46aa8" stroke-width="0.90"/>
+                            <rect x="2.21" y="6.50" width="8.58" height="4.29" fill="#d46aa8" fill-opacity="0.55"/>
+                            <path d="M3.51 3.51L9.49 9.49M9.49 3.51L3.51 9.49" stroke="#d46aa8" stroke-width="0.68" stroke-linecap="round"/>
+                            <polygon points="6.50,4.81 8.19,6.50 6.50,8.19 4.81,6.50" fill="none" stroke="#d46aa8" stroke-width="0.58"/>
+                          </g>
+                        </g>
+                        <g opacity="0.79">
+                          <g transform="translate(68.00 0.00)">
+                            <rect x="0.45" y="0.45" width="12.10" height="12.10" rx="1.04" fill="none" stroke="#d46aa8" stroke-width="0.90"/>
+                            <line x1="6.50" y1="2.21" x2="6.50" y2="10.79" stroke="#d46aa8" stroke-width="0.99" stroke-linecap="round"/>
+                            <line x1="6.50" y1="3.51" x2="6.50" y2="9.49" stroke="#d46aa8" stroke-width="0.88" stroke-linecap="round"/>
+                            <polyline points="4.81,4.81 4.81,8.19 8.19,8.19" fill="none" stroke="#d46aa8" stroke-width="0.58" stroke-linejoin="round"/>
+                          </g>
+                        </g>
+                        <g opacity="0.89">
+                          <g transform="translate(85.00 0.00)">
+                            <rect x="0.45" y="0.45" width="12.10" height="12.10" rx="1.04" fill="none" stroke="#d46aa8" stroke-width="0.90"/>
+                            <circle cx="6.50" cy="6.50" r="1.93" fill="#d46aa8"/>
+                            <polyline points="3.51,5.30 6.50,8.29 9.49,5.30" fill="none" stroke="#d46aa8" stroke-width="0.68" stroke-linejoin="round"/>
+                            <circle cx="6.50" cy="6.50" r="0.76" fill="#d46aa8"/>
+                          </g>
+                        </g>
+                        <g opacity="1.00">
+                          <g transform="translate(102.00 0.00)">
+                            <rect x="0.45" y="0.45" width="12.10" height="12.10" rx="1.04" fill="none" stroke="#d46aa8" stroke-width="0.90"/>
+                            <circle cx="6.50" cy="6.50" r="4.29" fill="none" stroke="#d46aa8" stroke-width="0.77"/>
+                            <polygon points="6.50,3.51 9.49,6.50 6.50,9.49 3.51,6.50" fill="none" stroke="#d46aa8" stroke-width="0.68"/>
+                            <polyline points="4.81,5.82 6.50,7.51 8.19,5.82" fill="none" stroke="#d46aa8" stroke-width="0.58" stroke-linejoin="round"/>
+                          </g>
+                        </g>
+                      </svg>

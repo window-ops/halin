@@ -1,0 +1,81 @@
+/* Halin, site styles from Keep the Life: repeated values, the dark and light themes, and the gutter. */
+/* Breakpoints follow the Material Design window size classes: compact below 600px, medium 600 to 839px, expanded 840 to 1199px, large 1200 to 1599px, extra-large from 1600px. */
+/* repeated values, defined once and used by name below */
+:root {
+  --black: #000;
+  --c-000: #000;
+  --shadow: rgba(0, 0, 0, 0.35);
+  --l-0-14em: 0.14em;
+  --l-0-15rem: 0.15rem;
+  --l-0-25rem: 0.25rem;
+  --l-0-2em: 0.2em;
+  --l-0-2rem: 0.2rem;
+  --l-0-35rem: 0.35rem;
+  --l-0-45rem: 0.45rem;
+  --l-0-4rem: 0.4rem;
+  --l-0-5rem: 0.5rem;
+  --l-0-6rem: 0.6rem;
+  --l-0-72rem: 0.72rem;
+  --l-0-75rem: 0.75rem;
+  --l-0-78rem: 0.78rem;
+  --l-0-7rem: 0.7rem;
+  --l-0-82rem: 0.82rem;
+  --l-0-85rem: 0.85rem;
+  --l-0-8rem: 0.8rem;
+  --l-0-9rem: 0.9rem;
+  --l-0px: 0px;
+  --l-1-9rem: 1.9rem;
+  --l-100pct: 100%;
+  --l-12px: 12px;
+  --l-14px: 14px;
+  --l-1px: 1px;
+  --l-2-6rem: 2.6rem;
+  --l-2px: 2px;
+  --l-3px: 3px;
+  --l-4px: 4px;
+  --l-50pct: 50%;
+  --l-6px: 6px;
+  --t-0-15s: 0.15s;
+}
+:root {
+  --bg: #111214;
+  --bg-2: #17191c;
+  --panel: #1c1f23;
+  --ink: #e7e3da;
+  --ink-2: #b9b4a9;
+  --mute: #8a867d;
+  --rule: #2b2f34;
+  --rule-2: #3a3f45;
+  --focus: var(--sp-k);
+  --sp-k: #d46aa8;
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  /* one spacing step, used above and below every block */
+  --s: 1rem;
+  /* a smaller step, for narration that falls between replies */
+  --xs: 0.5rem;
+  /* a doubled step, for the space around chapter headers */
+  --m: 2rem;
+  --gutter: 16px;
+  --page-max: 76rem;
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --bg: #efebe3;
+  --bg-2: #e6e1d6;
+  --panel: #f7f4ee;
+  --ink: #1d1c1a;
+  --ink-2: #3c3a36;
+  --mute: #666359;
+  --rule: #d3ccbe;
+  --rule-2: #bfb7a7;
+  --focus: var(--sp-k);
+  --sp-k: #8c2a66;
+  color-scheme: light;
+}
+@media (min-width: 840px) {
+  :root {
+    --gutter: 2rem;
+  }
+}

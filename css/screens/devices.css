@@ -1,0 +1,2086 @@
+/* Halin, screen styles: each screen in its own look. */
+
+/* Matias's suit, the chest display: a dark panel with amber warning groups,
+   each one line of title and its data in rows underneath */
+.suit {
+  padding: 0.9rem 1rem;
+  background: #0c1215;
+  color: #cfdde2;
+  font: 400 0.82rem/1.45 var(--mono);
+}
+.suit-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 0.7rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid #22313a;
+  color: #7d949d;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+.sw + .sw {
+  margin-top: 0.8rem;
+}
+.sw-h {
+  margin: 0 0 0.3rem;
+  padding: 0.15rem 0.45rem;
+  border-left: 3px solid #f0b44c;
+  background: rgba(240, 180, 76, 0.12);
+  color: #f6c46b;
+  font: 600 0.82rem/1.4 var(--mono);
+  letter-spacing: 0.04em;
+}
+.sw-kv {
+  margin: 0;
+  padding-left: 0.6rem;
+}
+.sw-kv > div {
+  display: grid;
+  grid-template-columns: minmax(12rem, 16rem) 1fr;
+  gap: 0 1rem;
+}
+.sw-kv dt,
+.sw-kv dd {
+  margin: 0;
+}
+.sw-kv dt {
+  color: #8ea6ae;
+}
+.sw-act dd {
+  color: #f6c46b;
+}
+@media (max-width: 599px) {
+  .sw-kv > div {
+    grid-template-columns: 1fr;
+  }
+  .sw-kv dd {
+    padding-left: 0.8rem;
+  }
+}
+
+/* frames: a piece that brings its own body (the printed slip, the sign on the
+   platform, Korel's slate) stands in the column with no window shadow round it */
+.app-slip > .app-frame,
+.app-note > .app-frame,
+.app-sign > .app-frame,
+.app-slate > .app-frame,
+.app-comm > .app-frame,
+.app-board > .app-frame,
+.app-cards > .app-frame,
+.app-cons > .app-frame {
+  display: flex;
+  justify-content: center;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+/* the torn edge of the slip hangs below the paper, so the frame keeps the
+   same room above and below it */
+.app-slip > .app-frame {
+  padding-block: 0.5rem;
+}
+/* the last child of every block in a screen has no bottom margin */
+.app-frame :is(p, ul, ol, dl, h4):last-child {
+  margin-bottom: 0;
+}
+
+/* the chest printer's slip: thermal paper, 58 mm wide, the same in both
+   themes, with a torn edge at the bottom */
+.slip {
+  position: relative;
+  width: min(100%, 21rem);
+  padding: 1.1rem;
+  background: #f4f3ee;
+  color: #222;
+  font: 400 0.8rem/1.5 var(--mono);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+.slip::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.5rem;
+  height: 0.5rem;
+  background:
+    linear-gradient(-45deg, transparent 0.35rem, #f4f3ee 0) 0 0 / 0.7rem 0.5rem repeat-x,
+    linear-gradient(45deg, transparent 0.35rem, #f4f3ee 0) 0 0 / 0.7rem 0.5rem repeat-x;
+}
+.slip-h {
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px dashed #888;
+  font: 600 0.82rem/1.4 var(--mono);
+  text-align: center;
+  letter-spacing: 0.06em;
+}
+.slip-kv {
+  margin: 0;
+}
+.slip-kv > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+.slip-kv dt,
+.slip-kv dd {
+  margin: 0;
+}
+.slip-kv dd {
+  text-align: right;
+}
+.slip-last {
+  margin-top: 0.35rem;
+  padding-top: 0.35rem;
+  border-top: 1px dashed #888;
+  font-weight: 600;
+}
+
+/* neutral groups on the suit display: data and messages, set in steel blue */
+.sw-h.sw-n {
+  border-left-color: #6f9fc0;
+  background: rgba(111, 159, 192, 0.12);
+  color: #a9cbe2;
+}
+
+/* the sign at the end of the platform: painted wood, carved cubes at the top,
+   a knotted cord in a frame under them and two painted lines */
+.sign {
+  width: min(100%, 26rem);
+  padding: 1.1rem 1.2rem;
+  border: 6px solid #4a3524;
+  border-radius: 4px;
+  background: #6b4c33;
+  color: #f2ede4;
+  text-align: center;
+  font: 600 1rem/1.5 var(--sans);
+}
+/* the two vertical scripts, the carved cubes and the framed cord, stand side
+   by side above the painted lines */
+.sign-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.4rem;
+  margin-bottom: 0.8rem;
+}
+.sign-cubes {
+  margin: 0;
+  line-height: 0;
+}
+.sign-cubes img {
+  display: block;
+  height: 3.6rem;
+  width: auto;
+}
+.sign-cord {
+  height: 2.6rem;
+  width: 0.5rem;
+  margin: 0;
+  border-radius: 3px;
+  background:
+    radial-gradient(circle at 50% 20%, #d8c9a8 0 0.28rem, transparent 0.3rem),
+    radial-gradient(circle at 50% 55%, #d8c9a8 0 0.28rem, transparent 0.3rem),
+    radial-gradient(circle at 50% 80%, #d8c9a8 0 0.28rem, transparent 0.3rem),
+    linear-gradient(#bfae8a, #bfae8a) center / 2px 100% no-repeat;
+  outline: 2px solid rgba(255, 255, 255, 0.25);
+  outline-offset: 4px;
+}
+.sign-line {
+  margin: 0.2rem 0;
+  letter-spacing: 0.02em;
+}
+.sign .tr {
+  display: block;
+  color: #d9cbb8;
+  font: 400 0.82rem/1.4 var(--sans);
+}
+
+/* the thirty million euro note, front above back, each side at the size of
+   a real note scaled to the column */
+.note {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  width: 100%;
+  max-width: 34rem;
+}
+.note-side {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+/* on a desktop screen the two faces sit side by side */
+@media (min-width: 64rem) {
+  .note {
+    flex-direction: row;
+    max-width: none;
+  }
+  .note-side {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+/* Korel's slate as the device it is: a rugged bezel of dark resin around a
+   stone-gray screen, a status bar at the top with the time script running,
+   the open application and the battery, and the content under it */
+.slate {
+  width: min(100%, 34rem);
+  padding: 0.55rem;
+  border-radius: 16px;
+  background: #17191b;
+  box-shadow:
+    inset 0 0 0 1px #2c3034,
+    0 6px 18px rgba(0, 0, 0, 0.35);
+  color: #e6e8ea;
+  font: 400 0.92rem/1.5 var(--sans);
+}
+.tab-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0.3rem 0.75rem;
+  border-radius: 9px 9px 0 0;
+  background: #24272a;
+  border-bottom: 1px solid #383d41;
+  color: #a9afb5;
+  font: 600 0.7rem/1.2 var(--mono);
+  letter-spacing: 0.06em;
+}
+.tab-run {
+  display: inline-flex;
+  align-items: center;
+}
+.tab-strip {
+  display: block;
+  height: 0.75rem;
+  width: auto;
+}
+/* a message arriving in the time script, above its reading in Latin letters */
+.tab-line {
+  margin: 0 0 0.6rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: 4px;
+  background: #1d2023;
+}
+.tab-time {
+  display: block;
+  height: 1.1rem;
+  width: auto;
+}
+.tab-app {
+  flex: 1;
+  text-align: center;
+}
+.tab-clock {
+  color: #d8dcdf;
+  letter-spacing: 0.04em;
+}
+/* the charge of the slate's sodium battery, drawn as the Yeirane write it:
+   a cube built in four layers, filled from the bottom */
+.tab-bat {
+  display: inline-flex;
+  align-items: center;
+}
+.tab-cube {
+  display: block;
+  width: 1rem;
+  height: 1.15rem;
+}
+.tab-screen {
+  padding: 0.85rem 1.1rem 0.95rem;
+  border-radius: 0 0 9px 9px;
+  background: #2b2e31;
+}
+.tab-screen > :last-child,
+.tab-screen p:last-child {
+  margin-bottom: 0;
+}
+.slate .tr {
+  color: #a9afb5;
+}
+
+/* Korel's slate, a translated document: the same stone-gray screen, wider,
+   with a title, a source line, labeled paragraphs, numbered law paragraphs
+   and tables, and the time-script run at the top */
+.slate.doc {
+  width: min(100%, 44rem);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.doc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid #454b50;
+}
+.doc-src {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9aa1a7;
+}
+.doc-cubes {
+  display: block;
+  height: 3rem;
+  width: auto;
+}
+.doc-t {
+  margin: 0 0 0.15rem;
+  font: 700 1rem/1.3 var(--sans);
+  letter-spacing: 0.02em;
+}
+.doc-sub {
+  margin: 0;
+  color: #a9afb5;
+  font-size: 0.82rem;
+  font-style: italic;
+}
+.doc-h {
+  margin: 0.9rem 0 0.35rem;
+  font: 600 0.9rem/1.3 var(--sans);
+  color: #d8dcdf;
+}
+.slate.doc p:not(.tab-bar) {
+  margin: 0 0 0.55rem;
+}
+.slate.doc .tab-screen > :last-child {
+  margin-bottom: 0;
+}
+.doc-l {
+  color: #f0a8cf;
+  font-weight: 600;
+}
+.doc-ol,
+.doc-ul {
+  margin: 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+.doc-ol li {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr;
+  margin-bottom: 0.35rem;
+}
+.doc-n {
+  color: #a9afb5;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+}
+.doc-ul li {
+  position: relative;
+  padding-left: 1rem;
+  margin-bottom: 0.3rem;
+}
+.doc-ul li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.62em;
+  width: 0.32rem;
+  height: 0.32rem;
+  border-radius: 50%;
+  background: #d46aa8;
+}
+.doc-tw {
+  overflow-x: auto;
+  margin: 0 0 0.8rem;
+}
+.doc-tab {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+.doc-tab th,
+.doc-tab td {
+  padding: 0.3rem 0.6rem;
+  border-bottom: 1px solid #454b50;
+  text-align: left;
+  white-space: nowrap;
+}
+.doc-tab th {
+  color: #a9afb5;
+  font-weight: 600;
+}
+.doc-tab td:first-child,
+.doc-tab td:last-child,
+.doc-tab th:first-child,
+.doc-tab th:last-child {
+  text-align: right;
+}
+
+/* the suit's main screen: the date lines, then a menu of rows with a chevron */
+.sm-date {
+  margin: 0 0 0.25rem;
+  color: #e6eef1;
+  font-size: 0.95rem;
+}
+.sm-menu {
+  margin: 0.7rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #22313a;
+}
+.sm-menu li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.45rem 0.2rem;
+  border-bottom: 1px solid #22313a;
+}
+.sm-go {
+  color: #6f9fc0;
+}
+
+/* the suit's forms: a question line, a saved summary, groups of options with
+   radio buttons drawn as rings, nested options indented under their parent,
+   and the navigation buttons at the bottom right */
+.sq-q {
+  margin: 0 0 0.4rem;
+  color: #e6eef1;
+  font-weight: 600;
+}
+.sq-note,
+.sq-saved {
+  margin: 0 0 0.6rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 3px;
+  background: rgba(111, 159, 192, 0.1);
+  color: #a9cbe2;
+  font-size: 0.78rem;
+}
+.sq-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sq-g {
+  margin-bottom: 0.6rem;
+}
+.sq-gl {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: #8ea6ae;
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sq-opts {
+  margin: 0;
+  padding: 0 0 0 0.3rem;
+  list-style: none;
+}
+.sq-opts.sq-sub {
+  margin-top: 0.25rem;
+  padding-left: 1.5rem;
+}
+.sq-opts li {
+  position: relative;
+  padding: 0.1rem 0 0.1rem 1.5rem;
+}
+.sq-opts li.rb::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.38em;
+  width: 0.72rem;
+  height: 0.72rem;
+  box-sizing: border-box;
+  border: 1.5px solid #6f8790;
+  border-radius: 50%;
+}
+.sq-opts li.rb.on::before {
+  border-color: #f6c46b;
+  background: radial-gradient(circle, #f6c46b 0 0.18rem, transparent 0.2rem);
+}
+.sq-opts li.rb.on {
+  color: #f2f6f7;
+}
+.sq-opts li.ri {
+  padding-left: 1.5rem;
+  color: #cfdde2;
+}
+.sq-opts li.ri::before {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 0.75em;
+  width: 0.35rem;
+  height: 1px;
+  background: #6f8790;
+}
+.sq-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0.7rem -1rem -0.9rem;
+  padding: 0.45rem 1rem;
+  border-top: 1px solid #22313a;
+  background: #101a1e;
+}
+.sq-nav .sq-btn:only-child {
+  margin-right: auto;
+}
+.sq-btn {
+  padding: 0.2rem 0.75rem;
+  border: 1px solid #3a4c55;
+  border-radius: 3px;
+  color: #cfdde2;
+  font-size: 0.78rem;
+}
+.sq-btn-p {
+  border-color: #f0b44c;
+  background: rgba(240, 180, 76, 0.14);
+  color: #f6c46b;
+}
+
+/* the footer bar must reach the bottom edge of the panel; the general rule
+   that clears the last margin in a screen would otherwise leave a strip */
+.app-frame .sq > p.sq-nav:last-child {
+  margin: 0.7rem -1rem -0.9rem;
+}
+
+/* Matias's communicator, a handheld human device: the status bar on top,
+   then the caller, the call details and the two answer buttons, each with
+   its options under it */
+.comm {
+  width: 100%;
+  max-width: 20rem;
+  padding: 0.55rem 0.55rem 0.8rem;
+  background: #141619;
+  border-radius: 22px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  font-family: var(--sans);
+  color: #e3e7ea;
+}
+.cm-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.2rem 0.6rem 0.45rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: #c9d0d6;
+}
+.cm-dim {
+  opacity: 0.7;
+}
+.cm-ic {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.cm-ic .cm-dim {
+  font-size: 0.6rem;
+}
+.cm-sig {
+  width: 0.8rem;
+  height: 0.6rem;
+}
+.cm-bat {
+  width: 1.15rem;
+  height: 0.63rem;
+}
+.cm-screen {
+  padding: 0.85rem 0.95rem 1rem;
+  background: linear-gradient(#262b30, #1d2125);
+  border-radius: 16px;
+}
+.cm-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 1rem;
+  font-size: 0.7rem;
+}
+.cm-kind {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9fc98a;
+}
+.cm-enc {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(159, 201, 138, 0.12);
+  color: #b9d9a9;
+}
+.cm-lock {
+  width: 0.55rem;
+  height: 0.65rem;
+}
+.cm-who {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.cm-av {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 0.55rem;
+  border-radius: 50%;
+  background: #33393f;
+  box-shadow: 0 0 0 4px rgba(159, 201, 138, 0.16), 0 0 0 9px rgba(159, 201, 138, 0.07);
+}
+.cm-tag {
+  display: block;
+  width: auto;
+  height: 2.5rem;
+}
+.cm-name {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+.cm-alt {
+  margin: 0.15rem 0 0;
+  font-size: 0.75rem;
+  color: #a9b1b8;
+}
+.cm-kv {
+  margin: 0 0 1rem;
+  font-size: 0.78rem;
+}
+.cm-kv > div {
+  display: grid;
+  grid-template-columns: 3.6rem 1fr;
+  gap: 0.5rem;
+  padding: 0.32rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.cm-kv > div:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.cm-kv dt {
+  color: #a9b1b8;
+}
+.cm-kv dd {
+  margin: 0;
+}
+.cm-quick {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.7rem;
+  color: #c9d0d6;
+  text-align: center;
+}
+.cm-quick li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+.cm-qb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: #353b41;
+}
+.cm-qi {
+  display: block;
+  width: 1.05rem;
+  height: 1.05rem;
+}
+.cm-route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin: 0 0 1.1rem;
+  font-size: 0.74rem;
+}
+.cm-rl {
+  color: #a9b1b8;
+}
+.cm-seg {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: 999px;
+  background: #33393f;
+}
+.cm-seg > span {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  color: #c9d0d6;
+}
+.cm-seg > .on {
+  background: #e3e7ea;
+  color: #1d2125;
+}
+.cm-acts {
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cm-acts li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cm-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.3rem;
+  height: 3.3rem;
+  border-radius: 50%;
+}
+.cm-yes .cm-btn {
+  background: #2f8a45;
+}
+.cm-no .cm-btn {
+  background: #c23b45;
+}
+.cm-ico {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.cm-lbl {
+  margin-top: 0.35rem;
+  font-size: 0.76rem;
+}
+.app-frame .comm p:last-child {
+  margin-bottom: 0;
+}
+
+/* the consoles in the command room of the Picardie: a title bar with the
+   station and the ship clock, a row of tabs, the working area and a footer
+   with the operator and the link, in the dark colors of a bridge display */
+.cmd {
+  width: 100%;
+  background: #0a1216;
+  border: 1px solid #22404a;
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: #cfe0e6;
+}
+/* the desktop panel of the console: menu, workspaces, the task list with
+   the open window, the tray and the clock, flat colors only, as a light
+   desktop on a ship's computer draws them */
+.cmd .ico {
+  display: block;
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
+}
+.dk-panel {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  height: 1.7rem;
+  margin: 0;
+  padding: 0 0.6rem;
+  background: #05090b;
+  border-bottom: 1px solid #1a3038;
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  line-height: 1;
+  color: #a9c3cb;
+}
+.dk-panel > span {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+}
+.dk-menu {
+  gap: 0.4rem;
+  padding-right: 0.6rem;
+  border-right: 1px solid #1a3038;
+  font-weight: 600;
+  color: #e7f3f6;
+}
+.dk-ws {
+  gap: 0.2rem;
+}
+.dk-ws > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 2px;
+  color: #5f8794;
+  background: #0d1a20;
+}
+.dk-ws > span.on {
+  color: #e7f3f6;
+  background: #2b5966;
+}
+.dk-task {
+  gap: 0.35rem;
+  height: 1.2rem !important;
+  padding: 0 0.5rem;
+  border-radius: 2px;
+  background: #142a31;
+  color: #e7f3f6;
+}
+.dk-tray {
+  gap: 0.5rem;
+  margin-left: auto;
+}
+.dk-clock {
+  white-space: pre;
+  font-variant-numeric: tabular-nums;
+  color: #e7f3f6;
+}
+/* one application window inside the console */
+.win {
+  margin: 0.55rem;
+  border: 1px solid #2a4c57;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.win-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 1.75rem;
+  margin: 0;
+  padding: 0 0.3rem 0 0.55rem;
+  background: #15292f;
+  border-bottom: 1px solid #22404a;
+  font-family: var(--sans);
+  font-size: 0.74rem;
+  line-height: 1;
+  color: #e7f3f6;
+}
+.win-title > .ico {
+  color: #8fc7d6;
+}
+.win-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.win-btns {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  color: #a9c3cb;
+}
+.cmd .ico.wb {
+  width: 1.25rem;
+  height: 1.25rem;
+  padding: 0.2rem;
+  border-radius: 2px;
+}
+.cd-tabs {
+  display: flex;
+  margin: 0;
+  border-bottom: 1px solid #22404a;
+}
+.cd-tab {
+  padding: 0.3rem 0.8rem;
+  border-right: 1px solid #1a3038;
+  color: #5f8794;
+}
+.cd-tab.on {
+  background: #163039;
+  color: #e7f3f6;
+  box-shadow: inset 0 -2px 0 #8fc7d6;
+}
+.cd-body {
+  padding: 0.7rem 0.8rem 0.8rem;
+}
+.cd-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0;
+  margin: 0;
+  padding: 0.35rem 0.8rem;
+  border-top: 1px solid #22404a;
+  background: #0d1a20;
+  font-size: 0.64rem;
+  color: #6d93a0;
+}
+.cd-ok {
+  color: #7fe0a0;
+}
+.cd-foot > span {
+  padding: 0 0.8rem;
+  border-left: 1px solid #22404a;
+}
+.cd-foot > span:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+.cd-foot .cd-ok {
+  margin-left: auto;
+  padding-right: 0;
+  border-left: 0;
+}
+/* on a phone the status items stack on the left, and the state (OK, closed)
+   keeps its place on the right of the bar */
+@media (max-width: 40rem) {
+  .cd-foot {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-auto-flow: dense;
+    gap: 0.1rem 0.8rem;
+  }
+  .cd-foot > span {
+    grid-column: 1;
+    padding: 0;
+    border-left: 0;
+  }
+  .cd-foot > span.cd-ok {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+    margin: 0;
+  }
+}
+.cd-h {
+  margin: 0.6rem 0 0.3rem;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  color: #6d93a0;
+}
+.cd-body > .cd-h:first-child,
+.cd-split > div > .cd-h:first-child,
+.cd-msg > div > .cd-h:first-child {
+  margin-top: 0;
+}
+.cd-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.9rem;
+}
+@media (min-width: 52rem) {
+  .cd-split {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+  .cd-split-even {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.cd-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #1a3038;
+}
+.cd-t {
+  width: 100%;
+  border-collapse: collapse;
+}
+.cd-t th,
+.cd-t td {
+  padding: 0.22rem 0.4rem;
+  border-bottom: 1px solid #142a31;
+  text-align: left;
+  vertical-align: top;
+  font-weight: 400;
+}
+.cd-t tr:first-child > th,
+.cd-t tr:first-child > td {
+  border-top: 1px solid #142a31;
+}
+/* a table right under the charge line uses that line as its top rule */
+.cd-spark + .cd-t tr:first-child > th,
+.cd-spark + .cd-t tr:first-child > td {
+  border-top: 0;
+}
+/* the first label of a timeline starts at its tick, so it never leaves the window */
+.cd-tl > span:first-child {
+  transform: none;
+}
+.cd-tl > span:first-child::after {
+  left: 0;
+}
+.cd-t th {
+  width: 1%;
+  white-space: nowrap;
+  color: #8aa7b1;
+}
+@media (max-width: 40rem) {
+  .cd-t th {
+    width: 30%;
+    white-space: normal;
+  }
+  /* a table with archive column names: on a narrow screen each row shows the
+     column name and the label on one line and the value under them */
+  .cd-t:has(.cd-code),
+  .cd-t:has(.cd-code) tbody {
+    display: block;
+  }
+  .cd-t:has(.cd-code) tr {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0 0.6rem;
+    padding: 0.25rem 0.4rem;
+    border-bottom: 1px solid #142a31;
+  }
+  .cd-t:has(.cd-code) tr:first-child {
+    border-top: 1px solid #142a31;
+  }
+  .cd-t:has(.cd-code) tr > :is(th, td) {
+    width: auto;
+    padding: 0;
+    border: 0;
+  }
+  .cd-t:has(.cd-code) td:last-child {
+    grid-column: 1 / -1;
+  }
+  /* the board tables: tighter cells, and the first column may wrap */
+  .bd-table th,
+  .bd-table td {
+    padding: 0.3rem 0.3rem;
+  }
+  /* key figures on a phone: the name above its value */
+  .board .bd-kv {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .board .bd-kv dd {
+    margin-bottom: 0.35rem;
+  }
+  .board .bd-kv dd:last-child {
+    margin-bottom: 0;
+  }
+  /* the series on a phone: one block per note, each value with its label, the
+     same labels as the column headings on a wide screen */
+  .bd-series thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .bd-series,
+  .bd-series tbody {
+    display: block;
+  }
+  .bd-series tr {
+    display: block;
+    padding: 0.45rem 0;
+    border-bottom: 1px solid #172f48;
+  }
+  /* lines only between the notes: none above the first and none under the last */
+  .bd-series tr:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+  .bd-table.bd-series td {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 0 0.6rem;
+    padding: 0.05rem 0;
+    border: 0;
+    text-align: left;
+    white-space: normal;
+  }
+  .bd-table.bd-series td::before {
+    content: attr(data-label);
+    color: #93acc6;
+  }
+  .bd-series td:first-child {
+    font-weight: 600;
+  }
+  .bd-series td:first-child::before {
+    font-weight: 400;
+  }
+}
+.cd-code {
+  width: 1%;
+  white-space: nowrap;
+  color: #4f7480;
+}
+.cd-tl {
+  position: relative;
+  height: 1.6rem;
+  margin: 0.2rem 0.4rem 0 0;
+  border-bottom: 1px solid #2c4e59;
+}
+.cd-tl > span {
+  position: absolute;
+  bottom: 0.2rem;
+  transform: translateX(-50%);
+  font-size: 0.6rem;
+  white-space: nowrap;
+}
+.cd-tl > span::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -0.45rem;
+  width: 1px;
+  height: 0.4rem;
+  background: currentColor;
+}
+.cd-tl-past {
+  color: #5f8794;
+}
+.cd-tl-now {
+  color: #e7f3f6;
+}
+.cd-tl-next {
+  transform: translateX(-100%) !important;
+  color: #ffae5a;
+}
+.cd-big {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+.cd-big > span:first-child {
+  font-size: 2rem;
+  line-height: 1;
+  color: #e7f3f6;
+}
+.cd-big > span:last-child {
+  font-size: 0.66rem;
+  line-height: 1.5;
+  color: #8aa7b1;
+}
+.cd-segs {
+  display: grid;
+  grid-template-columns: repeat(100, 1fr);
+  gap: 1px;
+  margin: 0 0 0.8rem;
+}
+.cd-segs > span {
+  height: 0.45rem;
+  background: #142a31;
+}
+.cd-segs > span.on {
+  background: #6cb9cf;
+}
+.cd-spark {
+  display: block;
+  width: 100%;
+  height: 2.5rem;
+  margin-bottom: 0.4rem;
+}
+.cd-q {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0.8rem;
+}
+.cd-q th,
+.cd-q td {
+  padding: 0.25rem 0.4rem;
+  border-bottom: 1px solid #142a31;
+  text-align: left;
+  font-weight: 400;
+}
+.cd-q thead th {
+  font-size: 0.62rem;
+  color: #6d93a0;
+  border-bottom-color: #22404a;
+}
+.cd-q tr.sel td {
+  background: #143039;
+  color: #e7f3f6;
+}
+.cd-msg {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.cd-msg > div {
+  flex: 1;
+  min-width: 0;
+}
+.cd-cubes {
+  flex: none;
+  display: block;
+  width: auto;
+  height: 12rem;
+}
+.app-frame .cmd p:last-child {
+  margin-bottom: 0;
+}
+.dk-panel {
+  overflow: hidden;
+  white-space: nowrap;
+}
+/* on a narrow screen the panel keeps its icons, the workspaces and the clock */
+@media (max-width: 40rem) {
+  .dk-menu > span,
+  .dk-task > span,
+  .dk-tray {
+    display: none !important;
+  }
+  .dk-clock {
+    margin-left: auto;
+  }
+}
+/* the console's rounded corners clip the panel and the status bar inside them */
+.cmd {
+  overflow: hidden;
+}
+/* a long window title wraps onto a second line, so no word of it is cut */
+.win-title {
+  height: auto;
+  min-height: 1.75rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.win-name {
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  line-height: 1.3;
+}
+/* on a narrow screen the document tables wrap their cells and fit the slate */
+@media (max-width: 40rem) {
+  .doc-tab {
+    font-size: 0.74rem;
+  }
+  .doc-tab th,
+  .doc-tab td {
+    padding: 0.25rem 0.3rem;
+    white-space: normal;
+  }
+}
+@media (max-width: 40rem) {
+  .cd-q {
+    font-size: 0.6rem;
+  }
+  .cd-q th,
+  .cd-q td {
+    padding: 0.2rem 0.25rem;
+    word-break: break-word;
+  }
+  .cd-msg {
+    gap: 0.6rem;
+  }
+}
+
+/* PARALLAX, the council's political test on the communicator. The phone keeps
+   a phone's height, and the app scrolls inside its screen. */
+.app-comm .comm:has(.px) {
+  max-width: 22rem;
+}
+.cm-screen.px {
+  height: 34rem;
+  overflow-y: auto;
+  font-size: 0.76rem;
+  scrollbar-width: thin;
+  scrollbar-color: #4a5158 transparent;
+}
+.px-app {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #9fc98a;
+}
+.px-sub {
+  margin: 0.1rem 0 0.7rem;
+  color: #a9b1b8;
+}
+.px-p {
+  margin: 0 0 0.6rem;
+  line-height: 1.45;
+}
+.px-h {
+  margin: 0.4rem 0 0.35rem;
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #a9b1b8;
+}
+.px-dims,
+.px-res,
+.px-sim,
+.px-set {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.px-dims li,
+.px-set li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.8rem;
+  padding: 0.3rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+.px-dn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+.px-dn b {
+  font-weight: 600;
+}
+.px-dn > span,
+.px-poles,
+.px-set li span:last-child {
+  color: #a9b1b8;
+}
+.px-poles {
+  flex: none;
+  font-size: 0.68rem;
+  text-align: right;
+}
+.px-res li {
+  padding: 0.45rem 0 0.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+.px-res p {
+  margin: 0;
+}
+.px-rh {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.35rem !important;
+}
+.px-rh b {
+  flex: none;
+  font-weight: 600;
+}
+.px-rh span {
+  font-size: 0.66rem;
+  text-align: right;
+  color: #a9b1b8;
+}
+.px-scale {
+  display: grid;
+  grid-template-columns: 5.2rem 1fr 5.2rem;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.64rem;
+  color: #c9d0d6;
+}
+.px-pl {
+  text-align: right;
+}
+.px-pr {
+  text-align: left;
+}
+.px-track {
+  position: relative;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: #33393f;
+}
+.px-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: #5f8f52;
+}
+.px-mid {
+  position: absolute;
+  left: 50%;
+  top: -0.15rem;
+  width: 1px;
+  height: 0.7rem;
+  background: #8a939a;
+}
+.px-dot {
+  position: absolute;
+  top: 50%;
+  width: 0.65rem;
+  height: 0.65rem;
+  border: 2px solid #1d2125;
+  border-radius: 50%;
+  background: #9fc98a;
+  transform: translate(-50%, -50%);
+}
+.px-v {
+  margin-top: 0.25rem !important;
+  font-size: 0.66rem;
+  text-align: center;
+  color: #9fc98a;
+}
+.px-sim li {
+  display: grid;
+  grid-template-columns: 1fr 4rem 2.4rem;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+.px-sim li > span:last-child {
+  text-align: right;
+}
+.px-meter {
+  height: 0.4rem;
+  border-radius: 999px;
+  background: #33393f;
+  overflow: hidden;
+}
+.px-meter > span {
+  display: block;
+  height: 100%;
+  background: #9fc98a;
+}
+.px-note {
+  margin: 0.7rem 0;
+  font-size: 0.68rem;
+  line-height: 1.45;
+  color: #a9b1b8;
+}
+.px-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.6rem 0 0;
+}
+.px-b {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+}
+.px-b.on {
+  border-color: #2f8a45;
+  background: #2f8a45;
+  color: #ffffff;
+}
+/* the results in five theme cards */
+.px-card {
+  margin: 0 0 0.6rem;
+  padding: 0.55rem 0.7rem 0.3rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: #2a2f35;
+}
+.px-ct {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9fc98a;
+}
+.px-card .px-res li {
+  padding: 0.45rem 0 0.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.px-card .px-res li:first-child {
+  border-top: 0;
+}
+.px-rh {
+  align-items: baseline;
+  margin-bottom: 0.05rem !important;
+}
+.px-r {
+  font-size: 0.68rem !important;
+  font-weight: 600;
+}
+.px-r.px-balanced {
+  color: #a9b1b8 !important;
+}
+.px-r.px-mild {
+  color: #b9d6a6 !important;
+}
+.px-r.px-clear {
+  color: #9fc98a !important;
+}
+.px-r.px-strong {
+  color: #7fdc84 !important;
+}
+.px-q {
+  margin: 0 0 0.35rem !important;
+  font-size: 0.64rem;
+  color: #a9b1b8;
+}
+.px-card .px-scale {
+  grid-template-columns: 4.6rem 1fr 4.6rem;
+}
+/* the app title on the left and the page title on the right, on one line */
+.px-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0;
+}
+.px-page {
+  font-weight: 600;
+  color: #e3e7ea;
+}
+.px-dims li:first-child,
+.px-set li:first-child,
+.px-sim li:first-child,
+.px-res li:first-child {
+  border-top: 0;
+}
+
+/* Chapter 10: new elements in the decay tally are marked in yellow, and a relay
+   message shows its text under the header table. */
+.cd-q tr.cd-new td {
+  background: #3a3210;
+  color: #ffe08a;
+}
+.cd-tally td:nth-child(n+4),
+.cd-tally th:nth-child(n+4) {
+  text-align: right;
+  white-space: nowrap;
+}
+.cd-letter {
+  margin: 0.6rem 0 0;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #22404a;
+  background: #0d1a20;
+  line-height: 1.55;
+  color: #cfe3e9;
+}
+.cd-inbox td:nth-child(-n+2),
+.cd-inbox td:last-child {
+  white-space: nowrap;
+  word-break: normal;
+}
+/* on a phone the inbox keeps the id, time, party and status */
+@media (max-width: 40rem) {
+  .cd-inbox th:nth-child(3),
+  .cd-inbox td:nth-child(3),
+  .cd-inbox th:nth-child(5),
+  .cd-inbox td:nth-child(5) {
+    display: none;
+  }
+}
+
+/* Chapter 11. A letter on the relay console can have several paragraphs. */
+.cd-letter p {
+  margin: 0 0 0.6rem;
+}
+.cd-letter p:last-child {
+  margin: 0;
+}
+/* reply and vote tables: long replies wrap, numbers stay right aligned on one line */
+.cd-replies th,
+.cd-replies td {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+.cd-replies th {
+  white-space: nowrap;
+}
+.cd-replies td:first-child {
+  white-space: nowrap;
+}
+.cd-replies td:last-child {
+  white-space: normal;
+  min-width: 14rem;
+}
+.cd-votes td:not(:first-child),
+.cd-votes th:not(:first-child) {
+  text-align: right;
+  white-space: nowrap;
+}
+.cd-votes tr.cd-total td {
+  border-top: 1px solid #3c6a78;
+  font-weight: 600;
+}
+@media (max-width: 40rem) {
+  /* on a phone each reply is a short block: time, member and constituency on one
+     line, the reply under them at the full width; the column headings stay for
+     screen readers only */
+  .cd-replies thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .cd-replies,
+  .cd-replies tbody {
+    display: block;
+  }
+  .cd-replies tbody tr:first-child {
+    border-top: 1px solid #142a31;
+  }
+  .cd-replies tr {
+    display: grid;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    gap: 0.15rem 0.6rem;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #142a31;
+  }
+  .cd-replies td {
+    display: block;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+  }
+  .cd-replies td:nth-child(3) {
+    color: #6d93a0;
+  }
+  .cd-replies td:last-child {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+}
+
+/* the canteen board over the counter: a public wall display, unrelated to the
+   consoles of the crew. Large sans type, a plain top line for the place and the
+   clock, key figures as a list and results as tables with right-aligned numbers;
+   adopted answers are set brighter */
+.board {
+  width: min(100%, 46rem);
+  overflow: hidden;
+  border: 6px solid #1b1d1f;
+  border-radius: 4px;
+  background: #0b1a2b;
+  color: #dfe8f2;
+  font: 400 0.95rem/1.45 var(--sans);
+}
+.board-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+  padding: 0.45rem 0.9rem;
+  background: #12273f;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.board-top {
+  align-items: center;
+}
+.board-date {
+  font-size: 1rem;
+}
+.board-time {
+  font-size: 1.15rem;
+  font-variant-numeric: tabular-nums;
+}
+.board-body {
+  padding: 0.8rem 0.9rem 1rem;
+  overflow-x: auto;
+}
+.board-title {
+  margin: 0 0 0.6rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.bd-kv {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.15rem 1rem;
+  margin: 0 0 0.4rem;
+}
+.bd-kv dt {
+  color: #93acc6;
+}
+.bd-kv dd {
+  margin: 0;
+}
+.bd-h {
+  margin: 0.9rem 0 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #93acc6;
+}
+.bd-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.bd-table th {
+  padding: 0.3rem 0.5rem;
+  border-bottom: 1px solid #2d4a68;
+  color: #93acc6;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: left;
+}
+/* numbers are centered vertically in their rows, which reads better from across the room */
+.bd-table td {
+  padding: 0.35rem 0.5rem;
+  border-bottom: 1px solid #172f48;
+  vertical-align: middle;
+}
+.bd-table .n {
+  text-align: right;
+  white-space: nowrap;
+}
+.bd-table td:first-child {
+  white-space: nowrap;
+}
+/* the adopted answer: a green band across the row, bold text and a green bar */
+.bd-table tr.bd-adopted td {
+  background: #1c4a33;
+  color: #ffffff;
+  font-weight: 600;
+}
+.bd-table tr.bd-adopted td:first-child {
+  box-shadow: inset 4px 0 0 #6fdc9a;
+}
+/* the share of each answer as a bar under its text */
+.bd-opt {
+  display: block;
+}
+.bd-bar {
+  display: block;
+  height: 0.4rem;
+  margin-top: 0.3rem;
+  border-radius: 2px;
+  background: #172f48;
+}
+.bd-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: #5b8fc4;
+}
+.bd-adopted .bd-bar > span {
+  background: #6fdc9a;
+}
+.bd-table td:first-child:has(.bd-bar) {
+  width: 70%;
+  white-space: normal;
+}
+.board-res {
+  margin: 0.8rem 0 0;
+  padding-top: 0.6rem;
+  border-top: 1px solid #2d4a68;
+}
+/* on a phone the long answers of the results wrap */
+@media (max-width: 40rem) {
+  .bd-table td:first-child {
+    white-space: normal;
+  }
+}
+
+/* the campaign and debt notes, side by side where the column allows, all at one
+   common scale so each keeps its real size relative to the others (--mm is the real
+   width of the note); the value and picture of each note are read by screen readers */
+.note-set {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+}
+.note-fig {
+  width: calc(var(--mm) / 290 * 100%);
+  margin: 0;
+}
+.note-fig .note-sz {
+  width: 100%;
+  aspect-ratio: auto;
+}
+@media (min-width: 64rem) {
+  .note-fig {
+    width: calc(var(--mm) * 0.12rem);
+    max-width: 100%;
+  }
+}
+
+/* the last element of a body, a column, a card or a letter keeps no margin under
+   it, so the space at the bottom matches the space at the top */
+.cd-body > :last-child,
+.cd-body > div:last-child > :last-child,
+.cd-split > div > :last-child,
+.cd-msg > div > :last-child,
+.board-body > :last-child,
+.px-card > :last-child,
+.px-page > :last-child {
+  margin-bottom: 0;
+}
+/* member and constituency stay on one line on a wide screen */
+@media (min-width: 40.01rem) {
+  .cd-replies td:nth-child(2),
+  .cd-replies td:nth-child(3) {
+    white-space: nowrap;
+  }
+}
+
+/* message queues: ids, times and states stay whole; on a phone the content
+   column of the relay queue is dropped */
+.cd-queue th,
+.cd-queue td {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+.cd-queue th,
+.cd-queue td:nth-child(-n+2),
+.cd-queue td:last-child {
+  white-space: nowrap;
+}
+@media (max-width: 40rem) {
+  .cd-queue th:nth-child(4),
+  .cd-queue td:nth-child(4) {
+    display: none;
+  }
+}
+
+/* Chapter 12. The cards on the canteen trays, each written by the families who
+   made the dish, on their own card stock, with their own pen and hand: a folded
+   tent card, a ruled index card, squared paper, a sticky note or a plain card. The fonts are the reader's own handwriting faces (hand.css). */
+.tray-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 1.1rem 0.9rem;
+  width: 100%;
+  max-width: 50rem;
+  margin: 0;
+  padding: 0.4rem;
+  list-style: none;
+}
+.tray-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 5.2rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 2px;
+  background: var(--paper);
+  box-shadow: 0 1px 1px rgb(0 0 0 / 0.25), 0 4px 10px rgb(0 0 0 / 0.35);
+  color: var(--ink);
+  font-family: var(--hand), cursive;
+  text-align: center;
+  transform: rotate(var(--rot));
+}
+.tc-dish {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.tc-by {
+  /* hands with a small x-height or short capitals (Caveat, Gochi Hand) set
+     --by-scale on the card so the family names read at the size of the rest */
+  font-size: calc(1.05rem * var(--by-scale, 1));
+  line-height: 1.25;
+  opacity: 0.85;
+}
+/* on a phone two cards share a row, in a smaller hand */
+@media (max-width: 40rem) {
+  .tray-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem 0.6rem;
+  }
+  .tray-card {
+    min-height: 4.4rem;
+    padding: 0.55rem 0.5rem;
+  }
+  .tc-dish {
+    font-size: 1.15rem;
+  }
+  .tc-by {
+    font-size: calc(0.9rem * var(--by-scale, 1));
+  }
+}
+/* a folded tent card: the fold shows as a darker band along the top */
+.tc-tent {
+  padding-top: 1.1rem;
+  background: linear-gradient(var(--paper), var(--paper)) padding-box;
+  border-top: 0.45rem solid rgb(0 0 0 / 0.12);
+}
+/* a ruled index card: a red margin line on the left and blue lines across */
+.tc-ruled {
+  background:
+    linear-gradient(90deg, transparent 1.4rem, #e07a7a 1.4rem, #e07a7a calc(1.4rem + 1px), transparent calc(1.4rem + 1px)),
+    repeating-linear-gradient(transparent 0 1.25rem, #b9cbe6 1.25rem calc(1.25rem + 1px)),
+    var(--paper);
+}
+/* squared paper torn from a notebook */
+.tc-grid {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 0.6rem, #b9cde3 0.6rem calc(0.6rem + 1px)),
+    repeating-linear-gradient(transparent 0 0.6rem, #b9cde3 0.6rem calc(0.6rem + 1px)),
+    var(--paper);
+}
+/* a sticky note: square corners and a slightly darker strip of glue at the top */
+.tc-note {
+  border-radius: 0;
+  box-shadow: inset 0 0.6rem 0 rgb(0 0 0 / 0.05), 0 4px 10px rgb(0 0 0 / 0.35);
+}
+
+/* the wall console of a cabin: an embedded panel with the date and the ship
+   time on top, the state of the jump in large type, and the belt indicator */
+.panel {
+  width: min(100%, 26rem);
+  overflow: hidden;
+  border: 6px solid #1b1d1f;
+  border-radius: 6px;
+  background: #0d1417;
+  color: #dbe6ea;
+  font: 400 0.92rem/1.45 var(--sans);
+}
+.panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.4rem 0.8rem;
+  background: #172227;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.panel-time {
+  font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
+}
+.panel-body {
+  padding: 0.8rem;
+}
+.panel-state {
+  margin: 0 0 0.6rem;
+  color: #9fd8ff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.panel-kv {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.15rem 1rem;
+  margin: 0;
+}
+.panel-kv dt {
+  color: #8fa7b0;
+}
+.panel-kv dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.panel-route {
+  margin-top: 0.8rem;
+}
+.pr-bar {
+  height: 0.45rem;
+  border-radius: 3px;
+  background: #22323a;
+}
+.pr-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: #9fd8ff;
+}
+.pr-ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.25rem;
+  color: #8fa7b0;
+  font-size: 0.8rem;
+}
+.panel-belt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.8rem 0 0;
+  color: #f2b34c;
+  font-weight: 600;
+}
+.pb-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: #f2b34c;
+}
+
+/* the header of a slate document: the title block and the cube column are
+   centered against each other, and the subtitle adds no space under the block */
+.doc-head {
+  align-items: center;
+}
+.slate.doc .doc-head p.doc-sub {
+  margin-bottom: 0;
+}
+
+/* Chapter 13. The window of the front section: the curved pane seen straight on,
+   with the labels of map mode drawn by the window's display. */
+.window-pan {
+  width: 100%;
+  overflow-x: auto;
+  border: 6px solid #1b1d1f;
+  border-radius: 18px;
+  background: #03060b;
+}
+.window-view {
+  display: block;
+  width: 100%;
+  min-width: 60rem;
+  height: auto;
+}
+
+/* Chapter 14. The orbit frame fills the working area with the operator marks
+   drawn over it; telemetry and chemistry columns keep numbers right aligned;
+   a lost signal shows in red; a letter can hold a numbered list. */
+.orb-pan {
+  margin: 0 0 0.6rem;
+  overflow-x: auto;
+}
+.orb-view {
+  position: relative;
+  min-width: 36rem;
+  border: 1px solid #22404a;
+  background: #03060b;
+}
+.orb-view img,
+.orb-marks {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.orb-marks {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.cd-q.cd-num td:not(:first-child),
+.cd-q.cd-num th:not(:first-child) {
+  text-align: right;
+  white-space: nowrap;
+}
+.cd-q.cd-chem td:nth-child(2),
+.cd-q.cd-chem th:nth-child(2) {
+  text-align: left;
+}
+.cd-q tr.cd-alarm td {
+  background: #3a1410;
+  color: #ff9a8a;
+}
+.cd-foot .cd-ok.cd-lost {
+  color: #ff8a7a;
+}
+.cd-letter ol {
+  margin: 0 0 0.6rem;
+  padding-left: 1.4rem;
+}
+.cd-letter li + li {
+  margin-top: 0.2rem;
+}
+/* on a phone the chemistry table drops the formula column */
+@media (max-width: 40rem) {
+  .cd-chem th:nth-child(2),
+  .cd-chem td:nth-child(2) {
+    display: none;
+  }
+}

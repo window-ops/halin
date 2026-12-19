@@ -1,0 +1,13 @@
+/* Halin, notes styles from Keep the Life: printing. */
+@media print {
+  .set-btn,
+  .mast-tools-wrap,
+  .toc,
+  .toast {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: var(--black);
+  }
+}

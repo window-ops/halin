@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halin: Language</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/notes/tokens.css">
+    <link rel="stylesheet" href="../css/notes/base.css">
+    <link rel="stylesheet" href="../css/notes/masthead.css">
+    <link rel="stylesheet" href="../css/notes/dock.css">
+    <link rel="stylesheet" href="../css/notes/tabs.css">
+    <link rel="stylesheet" href="../css/notes/end.css">
+    <link rel="stylesheet" href="../css/notes/motion.css">
+    <link rel="stylesheet" href="../css/notes/pages.css">
+    <link rel="stylesheet" href="../css/notes/glossary.css">
+    <link rel="stylesheet" href="../css/notes/print.css">
+    <link rel="stylesheet" href="../css/notes/hnotes.css">
+    <script src="../js/notes/base/core.js" defer></script>
+    <script src="../js/notes/base/theme.js" defer></script>
+    <script src="../js/notes/base/motion.js" defer></script>
+    <script src="../js/notes/text/pretty.js" defer></script>
+    <script src="../js/notes/text/width.js" defer></script>
+    <script src="../js/notes/pages/concept.js" defer></script>
+    <script src="../js/notes/reading/settings.js" defer></script>
+    <script src="../js/notes/reading/tocmenu.js" defer></script>
+    <script src="../js/notes/pages/settings.js" defer></script>
+    <script src="../js/notes/base/scrollfocus.js" defer></script>
+  </head>
+  <body class="cx-page pretty">
+    <header class="mast cx-mast">
+      <div class="mast-title">
+        <h1>Hǟlĭn</h1>
+        <p class="mast-sub">A guide to extended Latin</p>
+      </div>
+      <button type="button" class="tool set-btn" aria-expanded="false" aria-controls="settings">Settings<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L8 10l3.5-3.5"/></svg></button>
+      <div class="mast-tools-wrap" id="settings" role="group" aria-label="Settings" data-open-key="notes-settings-open" data-start="closed" hidden>
+        <div class="mast-tools">
+          <span class="set-close-part"><button type="button" class="tool set-close">Close</button></span>
+          <button type="button" class="tool" data-toggle="pretty" data-default="1" aria-pressed="true">Pretty wrap: on</button>
+          <button type="button" class="tool" id="t-store" aria-pressed="false">Remember settings: this tab</button>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="th-label">
+            <span class="tg-label" id="th-label">Theme</span>
+            <button type="button" class="tool" data-theme-set="dark" aria-pressed="true">Dark</button>
+            <button type="button" class="tool" data-theme-set="light" aria-pressed="false">Light</button>
+            <button type="button" class="tool" data-theme-set="system" aria-pressed="false">System</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="mo-label">
+            <span class="tg-label" id="mo-label">Motion</span>
+            <button type="button" class="tool" data-motion-set="system" aria-pressed="true">System</button>
+            <button type="button" class="tool" data-motion-set="reduced" aria-pressed="false">Reduced</button>
+            <button type="button" class="tool" data-motion-set="full" aria-pressed="false">Full</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="sp-label">
+            <span class="tg-label" id="sp-label">Scroll speed</span>
+            <button type="button" class="tool" data-speed-set="slow" aria-pressed="false">Slow</button>
+            <button type="button" class="tool" data-speed-set="normal" aria-pressed="true">Normal</button>
+            <button type="button" class="tool" data-speed-set="fast" aria-pressed="false">Fast</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="pw-label">
+            <span class="tg-label" id="pw-label">Page width</span>
+            <button type="button" class="tool" data-step="-4" aria-label="Narrower">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8h10"/>
+              </svg>
+            </button>
+            <output class="tg-out" id="t-width-out" aria-live="polite">76 rem</output>
+            <button type="button" class="tool" data-step="4" aria-label="Wider">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3v10M3 8h10"/>
+              </svg>
+            </button>
+            <button type="button" class="tool" data-width="full" aria-pressed="false">Full</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="toc-dock">
+      <button type="button" class="toc-tuck" aria-pressed="false" aria-label="Hide the settings button" title="Hide the settings button"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="toc-set" aria-expanded="false" aria-controls="settings">Settings</button>
+    </div>
+    <main class="cx">
+      <nav class="cx-tabs" aria-label="Pages">
+        <a class="tab" href="../index.html">Story</a>
+        <a class="tab" href="concept.html">Concept</a>
+        <a class="tab" href="summary.html">Summary</a>
+        <a class="tab" href="glossary.html">Glossary</a>
+        <a class="tab" href="yeirane.html">Yeirane</a>
+        <a class="tab" href="language.html" aria-current="page">Language</a>
+        <a class="tab" href="ship.html">Ship</a>
+        <a class="tab" href="maps.html">Maps</a>
+        <a class="tab" href="self-analysis.html">Self-analysis</a>
+        <a class="tab" href="making.html">Making</a>
+        <a class="tab" href="critics.html">Critics</a>
+        <a class="tab" href="credits.html">Credits</a>
+      </nav>
+      <p class="cx-title">A guide to the extended Latin of Halin. Every example is taken from the story.</p>
+      <h2 id="la-what">What extended Latin is</h2>
+      <section aria-labelledby="la-what">
+        <p>Extended Latin is a script, the Latin alphabet with marks above and below the letters. It represents sounds, and the story uses it in two ways.</p>
+        <ul class="cx-conv">
+          <li>To show an accent: in the first scenes Korel tries to pronounce English without lips. The words and the grammar are English, and the spelling follows the sounds that Korel makes.</li>
+          <li>To spell the languages of the Yeirane: the auxiliary language and Tali have their own words, grammar and writing, and extended Latin gives humans their sound. After the landing, the academy of the auxiliary language orders it on every public sign, as a fourth script after the cubes, the time script and the local one.</li>
+        </ul>
+      </section>
+      <h2 id="la-marks">The marks</h2>
+      <section aria-labelledby="la-marks">
+        <p>There are many marks because the Yeirane make many sounds that differ only slightly, and each sound has its own letter. Humans cannot pronounce most of these differences and often cannot hear them.</p>
+        <p>The shapes of the marks were chosen almost by chance. The laboratories took them from the Unicode table so that every sound would look different, so a mark has no fixed meaning. For example, the caron changes an a in one way and an s in another. Each letter is learned whole. Matias says that the marks are not rigorously chosen, Korel agrees, and a committee of the academy is rewriting the signs with as few marks as possible.</p>
+        <h3>What each mark looks like</h3>
+        <div class="hn-tw">
+          <table class="hn-t la-marks">
+            <thead>
+              <tr>
+                <th>Letters</th>
+                <th>Mark</th>
+                <th>Shape</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ă ĕ ĭ ŏ ŭ</span></th>
+                <td data-label="Mark">Breve</td>
+                <td data-label="Shape">A round bowl above the letter</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ǎ ǒ ň č š ž ǩ</span></th>
+                <td data-label="Mark">Caron</td>
+                <td data-label="Shape"><span>A pointed v above the letter. On the d it is a small stroke at the side: <span lang="en-x-plnt">ďȩĭ</span> (day)</span></td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ī ū ē ō</span></th>
+                <td data-label="Mark">Macron</td>
+                <td data-label="Shape">A flat bar above the letter</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ȩ</span></th>
+                <td data-label="Mark">Cedilla</td>
+                <td data-label="Shape">A small hook below the e, turned to the left</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ǫ</span></th>
+                <td data-label="Mark">Ogonek</td>
+                <td data-label="Shape">A small hook below the o, turned to the right</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ȩ̈ ǫ̈</span></th>
+                <td data-label="Mark">Two dots</td>
+                <td data-label="Shape">Two dots above, added to the hook below</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ǟ ȩ̄</span></th>
+                <td data-label="Mark">Macron with another mark</td>
+                <td data-label="Shape">A bar over two dots, or a bar above and a hook below</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ŕ ǵ ḱ</span></th>
+                <td data-label="Mark">Acute</td>
+                <td data-label="Shape">A short stroke above, leaning to the right</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ŝ ŷ ẑ</span></th>
+                <td data-label="Mark">Circumflex</td>
+                <td data-label="Shape">A small roof above the letter</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ṡ</span></th>
+                <td data-label="Mark">Dot above</td>
+                <td data-label="Shape">One dot above the s</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ṭ</span></th>
+                <td data-label="Mark">Dot below</td>
+                <td data-label="Shape">One dot below the t</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="mis">ȏ</span></th>
+                <td data-label="Mark">Inverted breve</td>
+                <td data-label="Shape"><span>A round arch above the o, in Tali only: <span lang="mis">Ăĭ-ȏ</span> (welcome)</span></td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ŋ</span></th>
+                <td data-label="Mark">No mark</td>
+                <td data-label="Shape">A letter of its own, an n with a tail</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Sounds that humans confuse</h3>
+        <p>A Yeirane shapes the voice with the petals, so two sounds can differ by how far the petals open, how long the sound is held, how strongly it buzzes or how far back it is made.</p>
+        <div class="hn-tw">
+          <table class="hn-t la-marks">
+            <thead>
+              <tr>
+                <th>Letters</th>
+                <th>Examples</th>
+                <th>What a Yeirane hears</th>
+                <th>What a human hears</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ă ǎ</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">ăs</span> (us), <span lang="en-x-plnt">ŷǎŋ</span> (young)</span></td>
+                <td data-label="What a Yeirane hears">Petals open for the first, almost shut for the second</td>
+                <td data-label="What a human hears">Almost the same u. The first can also be the a of "that"</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ŏ ǒ ō</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">sŏ</span> (so), <span lang="en-x-plnt">gǒ</span> (go), <span lang="en-x-plnt">Hȩlō</span> (hello)</span></td>
+                <td data-label="What a Yeirane hears">The first is cut short, the second falls in pitch, the third is held</td>
+                <td data-label="What a human hears">The o in "no", three times</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ŏ ǫ̈</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">ṡŏŕ</span> (for), <span lang="en-x-plnt">ṡǫ̈ŕ</span> (for)</span></td>
+                <td data-label="What a Yeirane hears">The first is clear, the second has a strong buzz</td>
+                <td data-label="What a human hears">The same word, "for"</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ǫ ǫ̈</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">lǫŋ</span> (long), <span lang="en-x-plnt">nǫ̈t</span> (not)</span></td>
+                <td data-label="What a Yeirane hears">The first is clear, the second has a strong buzz</td>
+                <td data-label="What a human hears">Almost the same o</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ȩ ȩ̈ ȩ̄</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">ŷȩs</span> (yes), <span lang="en-x-plnt">Ŕīsȩ̈ŕčȩŕ</span> (researcher), <span lang="en-x-plnt">ŭȩ̄ŕď</span> (word)</span></td>
+                <td data-label="What a Yeirane hears">The first is short and clear, the second has a strong buzz, the third is held</td>
+                <td data-label="What a human hears">The e in "yes", then two vowels that sound alike</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">ĭ ī</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">ĭt</span> (it), <span lang="en-x-plnt">ŭī</span> (we)</span></td>
+                <td data-label="What a Yeirane hears">The first is short, the second is held</td>
+                <td data-label="What a human hears">Two different vowels, easy to hear</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">s š ŝ ṡ</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">sĭks</span> (six), <span lang="en-x-plnt">šĭḱ</span> (ship), <span lang="en-x-plnt">ŝīl</span> (a unit of time), <span lang="en-x-plnt">ṡȩ̄ŕst</span> (first)</span></td>
+                <td data-label="What a Yeirane hears">Each of the first three is made further back than the one before. The last passes through petals that are almost shut</td>
+                <td data-label="What a human hears">s, sh, a sound between s and sh, and f</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">k ḱ ǩ</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">skūl</span> (school), <span lang="en-x-plnt">lĭḱs</span> (lips), <span lang="en-x-plnt">ǩȩ̈ŕ</span> (a unit of length)</span></td>
+                <td data-label="What a Yeirane hears">The first is made at the front, the second with a push of the petals, the third deep inside the head</td>
+                <td data-label="What a human hears">k, a k in the place of p, and k</td>
+              </tr>
+              <tr>
+                <th><span class="la-big" lang="en-x-plnt">n ň ŋ</span></th>
+                <td data-label="Examples"><span><span lang="en-x-plnt">nĭŕ</span> (near), <span lang="en-x-plnt">nȩĭň</span> (name), <span lang="en-x-plnt">lǫŋ</span> (long)</span></td>
+                <td data-label="What a Yeirane hears">Each is made further back than the one before</td>
+                <td data-label="What a human hears">n, the nearest sound to m, and ng</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The story tells where the <span lang="en-x-plnt">ŝ</span> and the sounds of <span lang="en-x-plnt">ň</span> and <span lang="en-x-plnt">ŋ</span> are made. The other differences are set for this page.</p>
+      </section>
+      <h2 id="la-english">How Korel pronounces English</h2>
+      <section aria-labelledby="la-english">
+        <p>Korel learned English from the texts of the ship. Every line of the first scenes is ordinary English, spelled the way Korel says it. A Yeirane has no lips, so Korel makes the lip sounds in another place inside the head, and tells Matias which letter stands for which: ň for m, ǵ for b, ḱ for p and ŭ for w. The tables show the nearest English sound, because the sound that Korel makes is slightly different from it.</p>
+        <h3>Consonants</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Korel says</th>
+                <th>English sound</th>
+                <th>Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span lang="en-x-plnt">ň</span></th>
+                <td data-label="English sound">m</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">nȩĭň</span> (name)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ǵ</span></th>
+                <td data-label="English sound">b</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ǵăk</span> (back)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ḱ</span></th>
+                <td data-label="English sound">p</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">lĭḱs</span> (lips)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ŭ</span></th>
+                <td data-label="English sound">w, before a vowel</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ŭȩ̄ŕď</span> (word)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ṡ</span></th>
+                <td data-label="English sound">f</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ṡȩ̄ŕst</span> (first)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ẑ</span></th>
+                <td data-label="English sound">v</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">hăẑ</span> (have)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ṭ</span></th>
+                <td data-label="English sound">th</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ṭĭŋk</span> (think)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ď</span></th>
+                <td data-label="English sound">d</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ŕȩ̄ď</span> (read, in the past)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ŕ</span></th>
+                <td data-label="English sound">r, one quick tap</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">stăŕ</span> (star)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ŋ</span></th>
+                <td data-label="English sound">ng</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">lǫŋ</span> (long)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">č</span></th>
+                <td data-label="English sound">ch</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">čȩk</span> (check)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">š</span></th>
+                <td data-label="English sound">sh</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">šĭḱ</span> (ship)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ž</span></th>
+                <td data-label="English sound">s in "usually"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">Yužuali</span> (usually)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">j</span></th>
+                <td data-label="English sound">j</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">hăĭďŕŏjȩn</span> (hydrogen)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ŷ</span></th>
+                <td data-label="English sound">y</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ŷȩs</span> (yes)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">s</span></th>
+                <td data-label="English sound">s or z</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">sĭks</span> (six) and <span lang="en-x-plnt">ĭs</span> (is)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The letters g, h, k, l, n and t are read as in English. The letter x becomes <span lang="en-x-plnt">ks</span>.</p>
+        <h3>Vowels</h3>
+        <p>The breve is round and the caron is pointed. A human hears little difference between them: <span lang="en-x-plnt">ăs</span> (us) and <span lang="en-x-plnt">ŷǎŋ</span> (young) have almost the same vowel, and <span lang="en-x-plnt">sŏ</span> (so) and <span lang="en-x-plnt">gǒ</span> (go) have the same one.</p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Korel says</th>
+                <th>English sound</th>
+                <th>Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span lang="en-x-plnt">ă</span></th>
+                <td data-label="English sound">a in "that", or u in "us"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ṭăt</span> (that) and <span lang="en-x-plnt">ăs</span> (us)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ǎ</span></th>
+                <td data-label="English sound">u in "young"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ŷǎŋ</span> (young)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ȩ</span></th>
+                <td data-label="English sound">e in "yes"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">tȩksts</span> (texts)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ȩ̄</span></th>
+                <td data-label="English sound">the vowel in "word", or a longer e</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">Ȩ̄ŕṭ</span> (Earth) and <span lang="en-x-plnt">kȩ̄ḱt</span> (kept)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ĭ</span></th>
+                <td data-label="English sound">i in "is"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">lĭst</span> (list)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ī</span></th>
+                <td data-label="English sound">ee in "see"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ŭī</span> (we)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ŏ</span>, <span lang="en-x-plnt">ǒ</span>, <span lang="en-x-plnt">ō</span></th>
+                <td data-label="English sound">o in "no"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">sŏ</span> (so), <span lang="en-x-plnt">gǒ</span> (go), and <span lang="en-x-plnt">Hȩlō</span> (hello)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ǫ</span></th>
+                <td data-label="English sound">o in "long"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">kŕǫst</span> (crossed)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ǫ̈</span></th>
+                <td data-label="English sound">a in "fall", or o in "not"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ŭǫ̈l</span> (wall) and <span lang="en-x-plnt">nǫ̈t</span> (not)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ū</span></th>
+                <td data-label="English sound">oo in "moon"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ňūn</span> (moon)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ăĭ</span>, <span lang="en-x-plnt">ǎĭ</span></th>
+                <td data-label="English sound">i in "light"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">lăĭt</span> (light) and <span lang="en-x-plnt">sǎĭn</span> (sign)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ȩĭ</span>, <span lang="en-x-plnt">ĕĭ</span>, <span lang="en-x-plnt">ē</span></th>
+                <td data-label="English sound">ay in "day"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">ďȩĭ</span> (day), <span lang="en-x-plnt">sĕĭ</span> (say), and <span lang="en-x-plnt">ŕēďĭō</span> (radio)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ǎŭ</span>, <span lang="en-x-plnt">ăŭ</span></th>
+                <td data-label="English sound">ow in "town"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">tǎŭns</span> (towns) and <span lang="en-x-plnt">klăŭď</span> (cloud)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ǫĭ</span></th>
+                <td data-label="English sound">oi in "soil"</td>
+                <td data-label="Example"><span><span lang="en-x-plnt">sǫĭl</span> (soil)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>A line, word by word</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Korel says</th>
+                <th>English</th>
+                <th>Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span lang="en-x-plnt">Hȩlō</span></th>
+                <td data-label="English">Hello</td>
+                <td data-label="Why"><span><span lang="en-x-plnt">ȩ</span> is e, <span lang="en-x-plnt">ō</span> is o</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">Ăĭ ăň</span></th>
+                <td data-label="English">I am</td>
+                <td data-label="Why"><span><span lang="en-x-plnt">ăĭ</span> is the i of "light", <span lang="en-x-plnt">ň</span> is m</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">Ǩǫ̈rȩ̄l Ŷǟšĭ</span></th>
+                <td data-label="English">Korel Yashi</td>
+                <td data-label="Why">a name, in its native spelling</td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">Ŕīsȩ̈ŕčȩŕ</span></th>
+                <td data-label="English">Researcher</td>
+                <td data-label="Why"><span><span lang="en-x-plnt">ī</span> is ee, <span lang="en-x-plnt">č</span> is ch</span></td>
+              </tr>
+              <tr>
+                <th><span lang="en-x-plnt">ŷǎŋ</span></th>
+                <td data-label="English">young</td>
+                <td data-label="Why"><span><span lang="en-x-plnt">ŷ</span> is y, <span lang="en-x-plnt">ŋ</span> is ng</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Try it</h3>
+        <ol class="cx-conv">
+          <li><span lang="en-x-plnt">Ăĭ hăẑ nŏ lĭḱs</span>
+            <details>
+              <summary>Show the answer</summary>
+              <p>I have no lips.</p>
+            </details>
+          </li>
+          <li><span lang="en-x-plnt">Ṭĭs kǒst ĭs ǒlď lăẑă</span>
+            <details>
+              <summary>Show the answer</summary>
+              <p>This coast is old lava.</p>
+            </details>
+          </li>
+          <li><span lang="en-x-plnt">ŷūŕ skănȩŕs lūk ṡǫ̈ŕ ṭĭŋs tū tȩĭk?</span>
+            <details>
+              <summary>Show the answer</summary>
+              <p>Your scanners look for things to take?</p>
+            </details>
+          </li>
+          <li><span lang="en-x-plnt">Tač ŭĭṭ hȩďs ĭs ṡǫ̈ŕ ṭǒz klǒs</span>
+            <details>
+              <summary>Show the answer</summary>
+              <p>Touch with heads is for those close.</p>
+            </details>
+          </li>
+        </ol>
+        <h3>How the accent fades</h3>
+        <ul class="cx-conv">
+          <li>On the landing field the accent is strong, with a mark on almost every letter, as in <span lang="en-x-plnt">Kŭȩsčĭǫn: ŷūŕ nȩĭň?</span> (Question: your name?)</li>
+          <li>In the laboratory the vowels are plain and only consonants have marks, as in <span lang="en-x-plnt">Ŭi nou.</span> (We know) and <span lang="en-x-plnt">It sez yur neiň ǵeter ṭan ňi</span> (It says your name better than me).</li>
+          <li>Then the speaking machine adds the lip sounds from recordings, and from that scene on Korel's English is written as plain English.</li>
+        </ul>
+      </section>
+      <h2 id="la-names">Names and native words</h2>
+      <section aria-labelledby="la-names">
+        <p>Names and native words belong to the languages of the Yeirane, where the marked letters write the native sounds. The notes and the narration write them in plain letters, and in the story a button on each name switches between the two.</p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Plain</th>
+                <th>Extended Latin</th>
+                <th>Note</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Korel</th>
+                <td data-label="Extended Latin"><span><span lang="mis">Ǩǫ̈rȩ̄l</span></span></td>
+                <td data-label="Note">A personal name</td>
+              </tr>
+              <tr>
+                <th>Orai Kautash</th>
+                <td data-label="Extended Latin"><span><span lang="mis">Ŏŕăĭ Kăŏtăŝ</span></span></td>
+                <td data-label="Note">A Tali name. Kautash is "the one who ties"</td>
+              </tr>
+              <tr>
+                <th>Shainora</th>
+                <td data-label="Extended Latin"><span><span lang="mis">Ŝȩ̄ĭnȩ̈ŕ</span> and <span lang="mis">Ŝăĭnŏŕă</span></span></td>
+                <td data-label="Note">The auxiliary name and the Tali name on the same sign</td>
+              </tr>
+              <tr>
+                <th>Tali</th>
+                <td data-label="Extended Latin"><span><span lang="mis">Tǟlĭ</span> and <span lang="mis">Tălĭ</span></span></td>
+                <td data-label="Note">The same pair</td>
+              </tr>
+              <tr>
+                <th>Raisala</th>
+                <td data-label="Extended Latin"><span><span lang="mis">Ŕȩ̄ĭŝǟlȩ̈</span> and <span lang="mis">Ŕăĭŝălă</span></span></td>
+                <td data-label="Note">The same pair</td>
+              </tr>
+              <tr>
+                <th>Uusti</th>
+                <td data-label="Extended Latin"><span><span lang="mis">Ŏŏstĭ</span></span></td>
+                <td data-label="Note">As Orai says it</td>
+              </tr>
+              <tr>
+                <th>Ornesh</th>
+                <td data-label="Extended Latin"><span><span lang="mis">Ŏŕnȩ̈ŝ</span></span></td>
+                <td data-label="Note">The planet, "the soil"</td>
+              </tr>
+              <tr>
+                <th>Halin</th>
+                <td data-label="Extended Latin"><span><span lang="mis">Hǟlĭn</span></span></td>
+                <td data-label="Note">The friend whose head you touched</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="cx-conv">
+          <li><span lang="mis">ŕ</span>: one quick tap. Korel says that Matias will be understood even if his r comes out human.</li>
+          <li><span lang="mis">ŝ</span>: between s and sh, a little further back than the human sound. The plain spelling has sh in Shainora and s in Raisala.</li>
+          <li><span lang="mis">ǩ</span>: k, made deep inside the head.</li>
+          <li><span lang="mis">ǟ</span>, <span lang="mis">ȩ̈</span>, <span lang="mis">ȩ̄</span> and <span lang="mis">ǫ̈</span>: the long vowels a, e, e and o of the auxiliary language.</li>
+          <li><span lang="mis">ă</span>, <span lang="mis">ĕ</span>, <span lang="mis">ĭ</span> and <span lang="mis">ŏ</span>: the short vowels of Tali. The auxiliary language uses <span lang="mis">ĭ</span> too.</li>
+          <li>Neither language has m, b, p, w, f or v. A child of the light beds calls Matias Ňatias, then Ŋatias, each time from further back.</li>
+        </ul>
+        <p>The tap of the r and the place of the sh are explained in the story. The other values are set for this page, from the plain spelling of the names.</p>
+      </section>
+      <h2 id="la-aux">The auxiliary language</h2>
+      <section aria-labelledby="la-aux">
+        <p>The auxiliary language is the common spoken language of the east. Its real writing is the cube, one sign for each concept, and extended Latin records only the sound.</p>
+        <h3>How words change</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Form</th>
+                <th>Use</th>
+                <th>Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span lang="mis">-ŝȩ̈</span></th>
+                <td data-label="Use">in, at</td>
+                <td data-label="Example"><span><span lang="mis">ŕȩ̄ĭl-ŝȩ̈</span> (in the light)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-ŝȩ̈ŕ</span></th>
+                <td data-label="Use">to</td>
+                <td data-label="Example"><span><span lang="mis">Tǟlĭ-ŝȩ̈ŕ</span> (to Tali)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-ǩȩ̈ŝ</span></th>
+                <td data-label="Use">from</td>
+                <td data-label="Example"><span><span lang="mis">Tǟlĭ-ǩȩ̈ŝ</span> (from Tali)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-ǩǟ</span></th>
+                <td data-label="Use">under</td>
+                <td data-label="Example"><span><span lang="mis">Tǟĭŕ-ǩǟ</span> (under a roof)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-tă</span></th>
+                <td data-label="Use">wanting</td>
+                <td data-label="Example"><span><span lang="mis">ŝȩ̄ĭ-tă</span> (wants)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ǟkȩ̈</span></th>
+                <td data-label="Use">not, without. It follows the word it denies</td>
+                <td data-label="Example"><span><span lang="mis">ŕȩ̈ŝǩǟ ǟkȩ̈</span> (without a permit)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ĭl</span></th>
+                <td data-label="Use">opens a question, or means "if"</td>
+                <td data-label="Example"><span><span lang="mis">ĭl ŝȩ̄ĭ-tă</span> (if it wants)</span></td>
+              </tr>
+              <tr>
+                <th>A word said twice</th>
+                <td data-label="Use">manner</td>
+                <td data-label="Example"><span><span lang="mis">Ǩȩ̈ĭ-ǩȩ̈ĭ</span> (slowly)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="cx-conv">
+          <li>There is no word for "is": <span lang="mis">Ĭǫ̈ sūt</span> is "this, suit", so "this is a suit".</li>
+          <li>Words join with a hyphen to name new things. The children ask about a part of the suit, and Korel answers <span lang="mis">ǩȩ̈ĭŕǟ-ŝĭĭŕ-ǟlĭ</span>, "guest, breath, door".</li>
+          <li>In cubes every sentence also marks the attitude of the speaker and how the speaker knows it: saw, read or guessed. Speech can leave it to the situation, and extended Latin does not show it.</li>
+        </ul>
+        <h3>First words</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Extended Latin</th>
+                <th>Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span lang="mis">Ŝǟĭ</span></th>
+                <td data-label="Meaning">yes</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">Ǟkȩ̈</span></th>
+                <td data-label="Meaning">no</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ĭĭ</span></th>
+                <td data-label="Meaning">please</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ǩȩ̈ĭŕǟ</span></th>
+                <td data-label="Meaning">guest</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">Ȩ̄ĭlǟ</span></th>
+                <td data-label="Meaning">warm</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ŕȩ̄ĭl</span></th>
+                <td data-label="Meaning">light</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ŝĭŕ</span></th>
+                <td data-label="Meaning">soil</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">Ǩȩ̄ŕnĭ ǟlȩ̈</span></th>
+                <td data-label="Meaning">rest well</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">Tȩ̄ŕnĭ ǟlȩ̈</span></th>
+                <td data-label="Meaning">go well</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <h2 id="la-tali">Tali</h2>
+      <section aria-labelledby="la-tali">
+        <p>Tali is the old language of the north coast of Uusti, with about four thousand speakers. Its own writing is the knot cord. Korel understands about a third of its words, so the translations Korel gives are careful guesses, while the brackets in the story give the full meaning.</p>
+        <h3>How words change</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Form</th>
+                <th>Use</th>
+                <th>Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span lang="mis">-ŏ</span></th>
+                <td data-label="Use">of</td>
+                <td data-label="Example"><span><span lang="mis">Tălĭ-ŏ ŏlĭ</span> (the people of Tali)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-ĭ</span></th>
+                <td data-label="Use">to, in, at</td>
+                <td data-label="Example"><span><span lang="mis">ŏŕ-ĭ</span> (to the home)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-kă</span></th>
+                <td data-label="Use">with, like, too</td>
+                <td data-label="Example"><span><span lang="mis">ŝănăĭ-kă</span> (with us, or like us)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-kŏ</span></th>
+                <td data-label="Use">from, of</td>
+                <td data-label="Example"><span><span lang="mis">Ĭŝĕlĭ-kŏ</span> (from Ishelli)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-nĕ</span></th>
+                <td data-label="Use">makes a question</td>
+                <td data-label="Example"><span><span lang="mis">ŝĭkĭ ŝŏŕĭ-nĕ?</span> (wants fish?)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">-ŝĭ</span></th>
+                <td data-label="Use">if</td>
+                <td data-label="Example"><span><span lang="mis">kăŏ-ŝĭ</span> (if they come)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ăkă</span></th>
+                <td data-label="Use">not. It comes before the word it denies</td>
+                <td data-label="Example"><span><span lang="mis">ăkă ŝŏŕĭ</span> (does not want)</span></td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ŝĕ</span></th>
+                <td data-label="Use">only. It follows the word it limits</td>
+                <td data-label="Example"><span><span lang="mis">ŏŕ-ĭ ŝĕ</span> (only at home)</span></td>
+              </tr>
+              <tr>
+                <th>A word said twice</th>
+                <td data-label="Use">many, or more</td>
+                <td data-label="Example"><span><span lang="mis">ŏĭ</span> (few) and <span lang="mis">ŏĭŏĭ</span> (many)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="cx-conv">
+          <li>The verb usually comes last: <span lang="mis">Kĭnă kĕŕŏ-ĭŝŏ kŏlă</span> is "children, sign language, learn".</li>
+          <li>New words are coined using old words: <span lang="mis">ĭlă-năŕĭ</span> is the sky boat, the Picardie, and <span lang="mis">ĭlŏ-tĭkă</span> is the looking machine, a camera.</li>
+        </ul>
+        <h3>A line, word by word</h3>
+        <p>Korel teaches Matias one line for accepting food, <span lang="mis">Ŏŕ-ĭ ŝăn-kă ĭŕŏ</span>, and writes it again without marks: Or-i shan-ka iro. "Or-i" is short, with one tap for the r, and the weight of the last word falls on "i-ro".</p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Extended Latin</th>
+                <th>Part by part</th>
+                <th>Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span lang="mis">Ŏŕ-ĭ</span></th>
+                <td data-label="Part by part">home, to</td>
+                <td data-label="Meaning">to my home</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ŝăn-kă</span></th>
+                <td data-label="Part by part">I, with</td>
+                <td data-label="Meaning">with me</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ĭŕŏ</span></th>
+                <td data-label="Part by part">goes</td>
+                <td data-label="Meaning">it goes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>First words</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Extended Latin</th>
+                <th>Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th><span lang="mis">Ăĭ-ȏ</span></th>
+                <td data-label="Meaning">welcome</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">kăŏnă</span></th>
+                <td data-label="Meaning">guest</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ŝănăĭ</span></th>
+                <td data-label="Meaning">we</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ŝĭkă</span></th>
+                <td data-label="Meaning">sea</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ŝĭkĭ</span></th>
+                <td data-label="Meaning">fish</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">kŏĭ</span></th>
+                <td data-label="Meaning">knot</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">tŏŕ</span></th>
+                <td data-label="Meaning">cord</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">ŝĕnŏ</span></th>
+                <td data-label="Meaning">sleep</td>
+              </tr>
+              <tr>
+                <th><span lang="mis">Ŝĭkă ăn tăŏ</span></th>
+                <td data-label="Meaning">the sea knows it</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <h2 id="la-apart">Telling them apart</h2>
+      <section aria-labelledby="la-apart">
+        <ul class="cx-conv">
+          <li>Two dots, a bar or both on most vowels, as in <span lang="mis">Ǩȩ̄ŕnĭ ǟlȩ̈, ǩȩ̈ĭŕǟ</span> (Rest well, guest): the auxiliary language.</li>
+          <li>A small bowl (a breve) on every vowel, as in <span lang="mis">Ăĭ-ȏ. Ŝĭkĭ kăŏnă-ŏ ŏŕ-ĭ ĭŕŏ.</span> (Welcome. The fish goes to the guest's home): Tali. The only other vowel is the <span lang="mis">ȏ</span> of the welcome.</li>
+          <li>Marks on the consonants <span lang="en-x-plnt">ň</span>, <span lang="en-x-plnt">ǵ</span>, <span lang="en-x-plnt">ḱ</span>, <span lang="en-x-plnt">ṡ</span> or <span lang="en-x-plnt">ẑ</span>: English, in the accent of Korel.</li>
+        </ul>
+      </section>
+      <footer class="end">
+        <p>The <a href="yeirane.html">Yeirane page</a> describes the species and its scripts, and the <a href="glossary.html">glossary</a> explains the words of the story.</p>
+      </footer>
+
+    </main>
+  </body>
+</html>

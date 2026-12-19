@@ -1,0 +1,1434 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halin: Yeirane</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/notes/tokens.css">
+    <link rel="stylesheet" href="../css/notes/base.css">
+    <link rel="stylesheet" href="../css/notes/masthead.css">
+    <link rel="stylesheet" href="../css/notes/dock.css">
+    <link rel="stylesheet" href="../css/notes/tabs.css">
+    <link rel="stylesheet" href="../css/notes/end.css">
+    <link rel="stylesheet" href="../css/notes/motion.css">
+    <link rel="stylesheet" href="../css/notes/pages.css">
+    <link rel="stylesheet" href="../css/notes/glossary.css">
+    <link rel="stylesheet" href="../css/notes/print.css">
+    <link rel="stylesheet" href="../css/notes/hnotes.css">
+    <script src="../js/notes/base/core.js" defer></script>
+    <script src="../js/notes/base/theme.js" defer></script>
+    <script src="../js/notes/base/motion.js" defer></script>
+    <script src="../js/notes/text/pretty.js" defer></script>
+    <script src="../js/notes/text/width.js" defer></script>
+    <script src="../js/notes/pages/concept.js" defer></script>
+    <script src="../js/notes/reading/settings.js" defer></script>
+    <script src="../js/notes/reading/tocmenu.js" defer></script>
+    <script src="../js/notes/pages/settings.js" defer></script>
+    <script src="../js/notes/base/scrollfocus.js" defer></script>
+  </head>
+  <body class="cx-page pretty">
+    <header class="mast cx-mast">
+      <div class="mast-title">
+        <h1>Hǟlĭn</h1>
+        <p class="mast-sub">The species of Ornesh</p>
+      </div>
+      <button type="button" class="tool set-btn" aria-expanded="false" aria-controls="settings">Settings<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L8 10l3.5-3.5"/></svg></button>
+      <div class="mast-tools-wrap" id="settings" role="group" aria-label="Settings" data-open-key="notes-settings-open" data-start="closed" hidden>
+        <div class="mast-tools">
+          <span class="set-close-part"><button type="button" class="tool set-close">Close</button></span>
+          <button type="button" class="tool" data-toggle="pretty" data-default="1" aria-pressed="true">Pretty wrap: on</button>
+          <button type="button" class="tool" id="t-store" aria-pressed="false">Remember settings: this tab</button>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="th-label">
+            <span class="tg-label" id="th-label">Theme</span>
+            <button type="button" class="tool" data-theme-set="dark" aria-pressed="true">Dark</button>
+            <button type="button" class="tool" data-theme-set="light" aria-pressed="false">Light</button>
+            <button type="button" class="tool" data-theme-set="system" aria-pressed="false">System</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="mo-label">
+            <span class="tg-label" id="mo-label">Motion</span>
+            <button type="button" class="tool" data-motion-set="system" aria-pressed="true">System</button>
+            <button type="button" class="tool" data-motion-set="reduced" aria-pressed="false">Reduced</button>
+            <button type="button" class="tool" data-motion-set="full" aria-pressed="false">Full</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="sp-label">
+            <span class="tg-label" id="sp-label">Scroll speed</span>
+            <button type="button" class="tool" data-speed-set="slow" aria-pressed="false">Slow</button>
+            <button type="button" class="tool" data-speed-set="normal" aria-pressed="true">Normal</button>
+            <button type="button" class="tool" data-speed-set="fast" aria-pressed="false">Fast</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="pw-label">
+            <span class="tg-label" id="pw-label">Page width</span>
+            <button type="button" class="tool" data-step="-4" aria-label="Narrower">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8h10"/>
+              </svg>
+            </button>
+            <output class="tg-out" id="t-width-out" aria-live="polite">76 rem</output>
+            <button type="button" class="tool" data-step="4" aria-label="Wider">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3v10M3 8h10"/>
+              </svg>
+            </button>
+            <button type="button" class="tool" data-width="full" aria-pressed="false">Full</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="toc-dock">
+      <button type="button" class="toc-tuck" aria-pressed="false" aria-label="Hide the settings button" title="Hide the settings button"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="toc-set" aria-expanded="false" aria-controls="settings">Settings</button>
+    </div>
+    <main class="cx">
+      <nav class="cx-tabs" aria-label="Pages">
+        <a class="tab" href="../index.html">Story</a>
+        <a class="tab" href="concept.html">Concept</a>
+        <a class="tab" href="summary.html">Summary</a>
+        <a class="tab" href="glossary.html">Glossary</a>
+        <a class="tab" href="yeirane.html" aria-current="page">Yeirane</a>
+        <a class="tab" href="language.html">Language</a>
+        <a class="tab" href="ship.html">Ship</a>
+        <a class="tab" href="maps.html">Maps</a>
+        <a class="tab" href="self-analysis.html">Self-analysis</a>
+        <a class="tab" href="making.html">Making</a>
+        <a class="tab" href="critics.html">Critics</a>
+        <a class="tab" href="credits.html">Credits</a>
+      </nav>
+      <p class="cx-title">The species of Ornesh as the story describes it. Figures come from the text, and the conversions to human units are worked out from the story's own definitions.</p>
+      <h2 id="ye-name">Name and overview</h2>
+      <section aria-labelledby="ye-name">
+        <p>The Yeirane (Ŷȩ̄ĭŕǟnȩ̈, "the rooted ones") are a species half plant and half animal on Ornesh, the third planet of the star Elas, Kepler-18746 in the human catalog. Their ancestors stood rooted on the coasts of the eastern sea and drew food from light and soil. Over a long time the outer legs freed themselves and the first walking communities formed along the shore. The humans of the Picardie first called them Plantoids and floral beings, and Korel notes that "floral beings" is a human word read in human texts.</p>
+        <p>The Yeirane live on Ornesh and in towns under the ground of the moons of the gas giant Heroina. None of their ships had crossed the plasma wall of their star when the Picardie arrived, and they knew Earth as a point in their catalog that sent radio.</p>
+      </section>
+      <h2 id="ye-body">Body and senses</h2>
+      <section aria-labelledby="ye-body">
+        <ul class="cx-conv">
+          <li>Size: about 85 centimeters, half the height of a human. Korel says the Yeirane reach the top of a human's legs. A short body loses less water, breaks less in storms and needs no long vessels to lift fluid to the head.</li>
+          <li>Build: a thick ribbed trunk on six legs. Four stand while the outer pair is lifted and works as hands, each tip opening into three digits. The head is a closed bud of overlapping petals, hard and glossy, with a soft center under them.</li>
+          <li>Organs: almost everything is double, two of each organ pressed together and two copies of each instruction. The two brains are in the trunk under the head, where a hard press cannot crush them.</li>
+          <li>Sight: the eyes are pits in the petals, each a pinhole with a few hundred cells. Together they see almost all the way around, blurry at a distance, further into the violet than human eyes, and they see the polarization of light. The eyes have no water, so the Yeirane cannot cry.</li>
+          <li>Voice: thin and high, made by a voicebox inside the head and shaped by the petals. None of their languages has a lip sound.</li>
+          <li>Smell: emotion travels by smell. Fear smells sharp, like cut stems. Sickness smells sweet, and old age smells like dry grass.</li>
+          <li>Breath and food: in light the petals take in carbon dioxide and give out oxygen, and at night the exchange reverses a little. Half of the food comes from light and half through the feet, such as water and minerals from soil, the sap of tubers and fish softened in beds of wet soil.</li>
+          <li>Patterns: in ultraviolet every adult shows a shape at the top of the head given by the XNA, Korel's a star with six arms. Children have bright stripes so parents find them across a beach, and the elder Orai has one ring for every long winter.</li>
+        </ul>
+        <h3>How the voice works</h3>
+        <ul class="cx-conv">
+          <li>Voicebox: it is inside the head, under the petals. Like almost every organ it is double, with two thin membranes side by side over a small pocket of air. The pressure of the sap pushes the air past the membranes and draws it back, so a Yeirane can speak without stopping for breath. The pocket is small, which makes the voice high.</li>
+          <li>Buzz: the two membranes vibrate at almost the same pitch. The small difference between them is heard as a faint buzz under each vowel. A stronger push gives the short buzz that marks a joke.</li>
+          <li>Petals: they do the work that the tongue and the lips do for a human. They part a few millimeters for speech, and some sounds are made with the petals almost shut. Hard petals with few folds give a deep voice, and hard petals with many folds give a high one.</li>
+          <li>Clicking: when the membranes rest they tap softly against each other. The clicking is quiet, and a microphone close to the head picks it up, as in the call of chapter 6. It goes faster when a Yeirane is upset, and Sofija compares it to her own heart.</li>
+          <li>Lip sounds: a Yeirane makes them further back, behind the petals. The <a href="language.html">language guide</a> shows how this changes Korel's English.</li>
+        </ul>
+        <p>The story gives the voicebox, the petals, the buzz and the clicking. The two membranes, the pocket of air, the sap that moves it and the causes of the buzz and the clicking are set for this page.</p>
+        <h3>Between plant and animal</h3>
+        <p>Korel says that half of the food comes from light and half through the feet, which is enough for a small body. The figures below show what such a body needs to walk and think.</p>
+        <ul class="cx-conv">
+          <li>Energy: sunlight at noon brings about 1,000 watts to a square meter, and plants on Earth can store about 5% of it at best. Petals spread into a circle half a meter across cover 0.2 square meters. They store up to 10 watts at noon and about 3 watts on average over a day and a night. With as much again through the feet, a Yeirane lives on about 6 watts, while a human at rest uses about 100. This is why the Yeirane are small, walk slowly and stand in the light for most of the day.</li>
+          <li>Brain: a human brain alone uses about 20 watts. The two brains of a Yeirane share about 2 watts, so they send fewer signals and need long rests in the light beds.</li>
+          <li>Nerves: plants send electrical signals too. In a Venus flytrap they travel 2 to 80 centimeters a second, and in the nerves of mammals up to 80 meters a second. Thought needs the fast kind, so the nerve cells of a Yeirane are soft like those of an animal, without the stiff wall of a plant cell. The brains are right under the head, close to the eyes and the voicebox, which keeps the paths short.</li>
+          <li>Movement: plants move by pumping water between cells, which is slow. The Yeirane use it to open the petals and to keep the trunk upright. The legs and the digits have fibers that shorten like muscle.</li>
+          <li>Origin: a brain costs energy and helps most when a body can choose where to go. The ancestors stood rooted on the coast, some began to move toward light and water, and the brain grew after the legs. Each child repeats this order, rooted first and walking later. A sea squirt on Earth does the reverse, as its larva swims, then settles on a rock, where the nervous system of the larva breaks down.</li>
+          <li>Relatives on Earth: some animals already live partly on light. Corals house algae in their bodies, and the sea slug <i>Elysia chlorotica</i> keeps the chloroplasts of the algae it eats.</li>
+        </ul>
+        <p>The half from light, the two brains and their place come from the story. The figures for Earth have their sources on the <a href="credits.html">credits page</a>. The figures for the Yeirane are worked out from them, with the light of Elas as strong as sunlight on Earth, and the nerves and fibers are set for this page.</p>
+        <h3>Star, planet and body</h3>
+        <p>The story calls Elas a little whiter than the Sun and describes Ornesh as having a year of 400 days, each day having 30 hours. Together these fit a star of type F9, with Ornesh at 1.29 times the distance of Earth from the Sun. There the planet receives 1,360 W/m², the same as Earth.</p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>Elas and Ornesh</th>
+                <th>The Sun and Earth</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Type of star</th>
+                <td data-label="Elas and Ornesh">F9</td>
+                <td data-label="The Sun and Earth">G2</td>
+              </tr>
+              <tr>
+                <th>Surface temperature</th>
+                <td data-label="Elas and Ornesh">6,050 K</td>
+                <td data-label="The Sun and Earth">5,772 K</td>
+              </tr>
+              <tr>
+                <th>Mass of the star</th>
+                <td data-label="Elas and Ornesh"><span>2.27 &times; 10<sup>30</sup> kg</span></td>
+                <td data-label="The Sun and Earth"><span>1.99 &times; 10<sup>30</sup> kg</span></td>
+              </tr>
+              <tr>
+                <th>Luminosity of the star</th>
+                <td data-label="Elas and Ornesh"><span>6.35 &times; 10<sup>26</sup> W</span></td>
+                <td data-label="The Sun and Earth"><span>3.83 &times; 10<sup>26</sup> W</span></td>
+              </tr>
+              <tr>
+                <th>Lifetime of the star</th>
+                <td data-label="Elas and Ornesh">About 7 billion years</td>
+                <td data-label="The Sun and Earth">About 10 billion years</td>
+              </tr>
+              <tr>
+                <th>Distance of the planet</th>
+                <td data-label="Elas and Ornesh">193 million km (1.29 AU)</td>
+                <td data-label="The Sun and Earth">150 million km (1 AU)</td>
+              </tr>
+              <tr>
+                <th>Light above the air, all wavelengths</th>
+                <td data-label="Elas and Ornesh">1,360 W/m²</td>
+                <td data-label="The Sun and Earth">1,360 W/m²</td>
+              </tr>
+              <tr>
+                <th>Visible light above the air</th>
+                <td data-label="Elas and Ornesh">136,000 lumens/m² (lux)</td>
+                <td data-label="The Sun and Earth">133,000 lumens/m² (lux)</td>
+              </tr>
+              <tr>
+                <th>Ultraviolet above the air, 320 to 400 nm</th>
+                <td data-label="Elas and Ornesh">93 W/m²</td>
+                <td data-label="The Sun and Earth">82 W/m²</td>
+              </tr>
+              <tr>
+                <th>Year</th>
+                <td data-label="Elas and Ornesh">12,000 hours (400 days)</td>
+                <td data-label="The Sun and Earth">8,766 hours (365.25 days)</td>
+              </tr>
+              <tr>
+                <th>Day</th>
+                <td data-label="Elas and Ornesh">30 hours</td>
+                <td data-label="The Sun and Earth">24 hours</td>
+              </tr>
+              <tr>
+                <th>Gravity</th>
+                <td data-label="Elas and Ornesh">10.1 m/s²</td>
+                <td data-label="The Sun and Earth">9.8 m/s²</td>
+              </tr>
+              <tr>
+                <th>Air pressure</th>
+                <td data-label="Elas and Ornesh">1.07 bar</td>
+                <td data-label="The Sun and Earth">1.01 bar</td>
+              </tr>
+              <tr>
+                <th>Oxygen</th>
+                <td data-label="Elas and Ornesh">22.6%</td>
+                <td data-label="The Sun and Earth">20.9%</td>
+              </tr>
+              <tr>
+                <th>Carbon dioxide</th>
+                <td data-label="Elas and Ornesh">0.081%</td>
+                <td data-label="The Sun and Earth">0.043%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="cx-conv">
+          <li>Ultraviolet: a hotter star sends more of it, and it damages XNA. The hard, glossy petals reflect a part of this radiation and cover the soft center of the head, and every cell has two copies of its XNA to compare. The eyes see into the violet, where this light is strong, and the patterns on the petals are drawn in it.</li>
+          <li>Carbon dioxide: the air has twice as much as on Earth. Photosynthesis results in less energy loss in such air, which helps the petals come close to the limit of 5%.</li>
+          <li>Day: in spring and autumn 15 hours of light are followed by 15 hours of darkness. The body stores sugar by day and spends it throughout a long night, standing in the soil.</li>
+          <li>Year: each season lasts 100 days of Ornesh, 125 days of Earth. The winters are long enough to leave a ring in the petals, and Orai has one for each of them. The base of a petal keeps the record, so a new petal grows with all the rings. The light beds have clear roofs, so children can keep growing.</li>
+          <li>Gravity and storms: the stronger pull and the storms favor a short body with a low center of gravity on four standing legs.</li>
+          <li>Rock and sea: fresh basalt took the oxygen out of the air for a very long time, and the sea still has almost none at depth. Large, active life came late in the lifetime of Elas, which is about 3 billion years shorter than that of the Sun.</li>
+          <li>The other planets: Iiler, at 2.3 AU, receives about 430 W/m², a third of the light of Ornesh, and its thick hydrogen air retains the heat. Heroina is about 40 light-minutes away, where the light is about 100 W/m². The towns on its moons are under the ground, so their light beds depend on lamps.</li>
+        </ul>
+        <p>The color of the star, the day, the year, the gravity, the air, the basalt, the 2.3 AU of Iiler and the 40 minutes to Heroina come from the story. The type, mass, luminosity and lifetime of the star, the distance of Ornesh and the figures for light are worked out from them, and the effects on the body are set for this page.</p>
+        <h3>Why the Yeirane live long</h3>
+        <p>A Yeirane lives for about 700 Earth years. Low use of energy explains a part of this, and the rest comes from careful repair and from parts that can be replaced.</p>
+        <ul class="cx-conv">
+          <li>Cool body: the first thing Korel says about a human hand is that it is warm. The body of a Yeirane stays close to the temperature of the air, 17 °C on the day of the first landing, while a human body stays at 37 °C. Chemical reactions in the body run at half the speed or less for every 10 °C of cooling, so cells wear out about four times more slowly. In the cold months the sugar in the sap keeps it from freezing.</li>
+          <li>Slow metabolism: a body that lives on about 6 watts makes less of the waste that damages cells. The metabolism slows a little more every year.</li>
+          <li>Repair: XNA has more checks along the chain than DNA, and each cell compares its two copies. When one copy breaks, the other shows how to restore it.</li>
+          <li>Reserve cells: at the base of each petal and in the feet there is a small group of cells that divide only a few times in a century. They supply new tissue, and since they rarely copy their XNA, they collect few errors. Old trees on Earth protect their growing tips in the same way.</li>
+          <li>Replaceable parts: petals take most of the ultraviolet, then fall and grow back. Organs come in pairs, so one can work while the other is rebuilt.</li>
+          <li>Brains: nerve cells are hard to replace without losing memories, so they must last a whole life. The two brains take turns to rest, and the one at rest clears its waste and repairs its cells.</li>
+          <li>Cancer: almost all cells have hard walls and cannot travel through the body. The nerve cells are soft, and the walls around them keep them in place. The immune cells find a wrong tag early. Incurable cancers affect a few in every ten thousand Yeirane.</li>
+          <li>Origin: long life is useful to a species whose adults are rarely killed. The ancestors stood in groups, with hard petals and resin to close their wounds, and those who lived longer had more children.</li>
+        </ul>
+        <p>The same slowing sets the limit. Damaged cells are sealed with resin and stay in the trunk, like the dead wood inside a tree. Each year the body has more sealed tissue to carry and puts more food into its stores, so an old Yeirane eats more than a young one while fewer cells do the work. The very old stand in deep soil, speak less and move little, until the metabolism stops.</p>
+        <p>On Earth, the oldest Greenland shark studied was about 390 years old, with an uncertainty of 120 years, and it lived in cold water with a slow metabolism. Bowhead whales pass 200 years and repair their DNA better than other mammals. Some bristlecone pines live for thousands of years.</p>
+        <p>The length of life, the warm hand, the checks and the two copies of XNA, the double organs, the petals that grow back, the hard cell walls, the rare cancers and the slowing metabolism come from the story. The temperature of the body, the sugar in the cold months, the reserve cells, the brains that rest in turn, the sealed tissue in the trunk and the origin are set for this page.</p>
+      </section>
+      <h2 id="ye-xna">XNA</h2>
+      <section aria-labelledby="ye-xna">
+        <p>XNA means xeno nucleic acid, where "xeno" is Greek for foreign. Humans use the name for any molecule that does the work of DNA in life from another world. The Yeirane call theirs <span lang="mis">Ŝǟĭŕȩ̄-tǫ̈n</span>, the kept reading. Like DNA, it is a long chain of small units called letters, and their order contains the instructions for building and running the body.</p>
+        <h3>How it differs from DNA</h3>
+        <ul class="cx-conv">
+          <li>Letters: human DNA has four, A, C, G and T, which form two kinds of pairs. The XNA of the Yeirane has eight, which form four kinds of pairs.</li>
+          <li>Information: one letter out of four contains 2 bits, and one out of eight contains 3 bits. A chain of XNA can therefore contain 50% more information than a typical human DNA of the same length.</li>
+          <li>Checks: a part of the added space is used for control. After every eight letters comes a ninth, which depends on the eight before it. If one letter changes, the ninth no longer matches, and the cell finds the error.</li>
+          <li>Two copies: the check shows which group has the error, and the second copy shows the correct letter. The animals of Ornesh have one of each organ, and their chromosomes come in pairs that do not match everywhere, so one copy cannot always check the other.</li>
+          <li>Backbone: the letters are attached to a chain built from a different sugar than the one in DNA. Human cells cannot read XNA, and the cells of the Yeirane cannot read DNA, so the two species cannot have children together.</li>
+        </ul>
+        <h3>The eight letters</h3>
+        <p>The Yeirane name the eight letters with everyday words, two for each pair. Human researchers write them as E, F, J, L, P, Q, X and Z, because the scientific notation of DNA already uses A, C, G and T, and gives other letters to uncertain positions. The numbers from 0 to 7 serve to calculate the check.</p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Pair</th>
+                <th>Names of the Yeirane</th>
+                <th>Human letters</th>
+                <th>Numbers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>1</th>
+                <td data-label="Names of the Yeirane"><span><span lang="mis">ŝĭŕ</span>, soil, and <span lang="mis">ŕȩ̄ĭl</span>, light</span></td>
+                <td data-label="Human letters">E and F</td>
+                <td data-label="Numbers">0 and 1</td>
+              </tr>
+              <tr>
+                <th>2</th>
+                <td data-label="Names of the Yeirane"><span><span lang="mis">ŝȩ̈ĭl</span>, sky, and <span lang="mis">ǟlnȩ̈</span>, land</span></td>
+                <td data-label="Human letters">J and L</td>
+                <td data-label="Numbers">2 and 3</td>
+              </tr>
+              <tr>
+                <th>3</th>
+                <td data-label="Names of the Yeirane"><span><span lang="mis">ǟlĭ</span>, door, and <span lang="mis">tǟĭŕ</span>, roof</span></td>
+                <td data-label="Human letters">P and Q</td>
+                <td data-label="Numbers">4 and 5</td>
+              </tr>
+              <tr>
+                <th>4</th>
+                <td data-label="Names of the Yeirane"><span><span lang="mis">ŕǟĭĭ</span>, touch, and <span lang="mis">ŝȩ̈kǟ</span>, skin</span></td>
+                <td data-label="Human letters">X and Z</td>
+                <td data-label="Numbers">6 and 7</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>How a strand is written</h3>
+        <p>To write down a strand, a researcher follows these steps:</p>
+        <ol class="cx-conv">
+          <li>Take a sample: a scrape from the inside of a petal contains enough cells.</li>
+          <li>Read the strand: it is pulled through a pore a few nanometers wide, and each letter changes the electric current through the pore in its own way. The lab of Uusti supplies strands with a known order, so the researcher can match each change to a letter.</li>
+          <li>Write the letters in groups of nine, from the start of the chain to its end. The first eight are capitals, and the ninth, the check, is a small letter. N marks a letter that could not be read.</li>
+          <li>Calculate the check: add the numbers of the eight letters and divide by 8. The remainder is the number of the ninth letter.</li>
+          <li>Write the second strand under the first, with the complement of each letter: E with F, J with L, P with Q, and X with Z.</li>
+          <li>Compare the two copies of the instruction, group by group.</li>
+        </ol>
+        <p>The result is marked Or-XNA, where "Or" stands for Ornesh, which tells this notation apart from others.</p>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Or-XNA, example</th>
+                <th>Group 1</th>
+                <th>Group 2</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Copy 1</th>
+                <td data-label="Group 1"><code>LPEXJZFQp</code></td>
+                <td data-label="Group 2"><code>QQJEZLXPe</code></td>
+              </tr>
+              <tr>
+                <th>Copy 1, second strand</th>
+                <td data-label="Group 1"><code>JQFZLXEPq</code></td>
+                <td data-label="Group 2"><code>PPLFXJZQf</code></td>
+              </tr>
+              <tr>
+                <th>Copy 2, with an error</th>
+                <td data-label="Group 1"><code>LPEXLZFQp</code></td>
+                <td data-label="Group 2"><code>QQJEZLXPe</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>How an error is found</h3>
+        <p>In group 1 of copy 1, the numbers are 3, 4, 0, 6, 2, 7, 1 and 5. Their sum is 28, the remainder is 4, and the check is p. In copy 2 the fifth letter is L, the sum is 29 and the remainder is 5, which would need the check q. The check is p, so this group has an error, and copy 1 shows that the correct letter is J.</p>
+        <p>The name, the kept reading, the checks, the two copies, the scrape from a petal and the words used for the letters come from the story. The eight letters, their names and human symbols, the ninth letter for control, the sugar and the steps for reading a strand are set for this page. Scientists on Earth have built DNA with eight letters, XNA with other sugars and strands with up to 12 letters that can be read, and the studies are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-genetic">Genetic reproduction</h2>
+      <section aria-labelledby="ye-genetic">
+        <h3>What the head press transfers</h3>
+        <p>A press for a child does the work of pollination. On Earth, wind or animals carry the pollen of many plants from one flower to another. The Yeirane need no carrier, because two adults bring their soft centers together and pollinate each other directly. Both give and both receive, which is why a seed can start in one head or in both. The press transfers these substances:</p>
+        <ul class="cx-conv">
+          <li>Grains: small cells with a hard wall, like pollen. Each one carries one copy of the XNA of the adult that made it.</li>
+          <li>Fluid: a clear liquid from the soft center wets the grains. A wet grain opens and grows a thin tube into the center, where the seed starts.</li>
+          <li>Signal substances: they tell the head that receives the grains to close, to grow the stalk and to send sap to the seed.</li>
+          <li>Food: sugar and oil for the first days of the seed, before the stalk is ready.</li>
+        </ul>
+        <p>The soft center also recognizes the grains of its own body by marks on their wall, and stops them. Many flowering plants reject their own pollen in a similar way. A child of the Yeirane therefore always has two parents. In a light press between friends the petals stay closed, and only smell passes from one to the other.</p>
+        <h3>How accidental reproduction is prevented</h3>
+        <p>The press is short and nothing enters the body deeply. The inner edges of the petals have few nerves, so the split feels like strong pressure and causes little pain. The cost comes later, with the closed and heavy head. A child must therefore start only when both adults want it, and several barriers make sure of this:</p>
+        <ul class="cx-conv">
+          <li>Force: a light touch, a fall or a crowd is too weak to split the petals. Both adults have to push hard at the same time, with the standing feet fixed in the soil.</li>
+          <li>Petals: small fibers lock them from the inside, and only their owner can relax them. Fear and surprise make them lock harder, so a blow or a press against the will of one adult leaves the center closed.</li>
+          <li>Smell: the fluid that opens the grains flows only when each adult smells that the other is ready. Without it the center stays dry and the grains stay closed.</li>
+          <li>Season: the grains ripen once a year, in the season of the press. The heavy-head month follows it.</li>
+          <li>Compatibility: many pairs do not fit, and a gene in some adults lowers the chance further. Many check for it before a press.</li>
+          <li>First days: the seed needs the stalk to continue. If the adult is ill, hungry or unwilling, the stalk does not grow, the seed dries, and the head reabsorbs the nutrients stored in it.</li>
+        </ul>
+        <p>Some pairs want the press and no child. They cover the soft center with a thin film of resin, which stops the grains and falls off after a few days.</p>
+        <h3>Where the two copies come from</h3>
+        <p>A child receives XNA from two parents, and their versions of an instruction can be different. The seed chooses one version of each instruction and writes it twice. The two copies therefore match before the body starts to grow, and the immune cells accept the tag. The child is a mix of both parents, because some instructions come from one and some from the other. Two adults fit when the chosen instructions work together, and only then does the seed grow.</p>
+        <h3>Inside the seed</h3>
+        <p>The seed grows for about a season in the soft center of one head. Like the seeds of flowering plants on Earth, it has a shell, a store of food and a young body. It also has a layer that those seeds lack, where the choice is made.</p>
+        <ul class="cx-conv">
+          <li>Shell: the parent that carries the seed grows it from hard tissue and resin. It protects the seed when it drops from the head and softens in wet soil.</li>
+          <li>Stalk: it connects the seed to the soft center and brings sap from the parent. It dries when the seed is ready, and the head opens.</li>
+          <li>Store: sugar and oil for the first weeks in the soil, until the feet can drink and the head reaches the light.</li>
+          <li>Reading layer: a thin sheet of cells between the store and the core. It is the only place where the XNA of both parents lies side by side.</li>
+          <li>Core: the young body, in two halves pressed together. Each half grows one organ of every pair.</li>
+        </ul>
+        <h3>How the seed chooses</h3>
+        <p>The choice takes about ten days, one week of the common calendar, and the core starts to grow only after it.</p>
+        <ol class="cx-conv">
+          <li>Alignment: the reading layer places the two versions of each instruction next to each other.</li>
+          <li>Check: it reads the ninth letter of every group. A version with an error is rejected.</li>
+          <li>Trial: some cells of the layer use the version of one parent, and others use the version of the other. Cells with instructions that work well together grow, and the rest dry out.</li>
+          <li>Chance: when both versions work equally well, either of them can be taken. This is why two children of the same parents are different, even when a seed starts in both heads after one press.</li>
+          <li>Writing: the chosen version is written twice and passed to the core. Cells on Earth can do a small part of this. In gene conversion, one version of a gene is copied over the other, and the two become identical.</li>
+          <li>End: the reading layer dries and becomes part of the shell. If no choice works, the two adults do not fit, the seed stops growing, and the head reabsorbs the nutrients stored in it.</li>
+        </ol>
+        <h3>Why paired organs are almost clones</h3>
+        <p>The two organs of a pair grow from the two halves of the same core, so they start with the same XNA, as the two kidneys of a human start with the same DNA. Over a life of about 700 Earth years, small differences appear:</p>
+        <ul class="cx-conv">
+          <li>Copying errors: the cells of the two organs divide separately, and each division can add a change. A human cell gathers about 20 to 50 changes a year. Mammals that live longer gather fewer each year, and by the same rule a Yeirane cell would gather about 2 to 6.</li>
+          <li>Damage: ultraviolet and the waste of the metabolism affect each organ in different places.</li>
+          <li>Use of the instructions: cells with the same XNA can use different parts of it, depending on their position, food and age.</li>
+          <li>Growth: the exact number and place of the cells depends partly on chance. Human identical twins have different fingerprints for the same reason.</li>
+        </ul>
+        <p>These differences are useful. The same fault rarely appears in the same place in both organs, so the healthy one shows how to repair the other.</p>
+        <p>The hard press that splits the petals, the exchange of XNA, the season of the press, the gene that lowers compatibility, the season that the seed spends in the head, the seed that starts in one or both heads and the double organs come from the story. The grains and the other substances, the small pain of the press, the lock of the petals, the other barriers, the film of resin, the parts of the seed, the way it chooses and the differences between paired organs are set for this page. The sources for Earth are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-life">Life cycle and ageing</h2>
+      <section aria-labelledby="ye-life">
+        <p>Two compatible adults make a child by pressing heads hard enough to split the outer petals for a moment and exchange XNA between their soft centers. If the two fit, a seed starts in one head, sometimes in both, and grows there for about a season while the head stays closed and heavy. Then the head opens and drops the seed, and the parent takes it to the light beds and pushes it into the soil. The child grows there as a small Yeirane rooted in place, the feet drinking from the soil and the closed head drinking the light. At this stage it neither moves nor speaks, and a parent comes every day to stand beside it. Its closed head has broad bright stripes, which let the parents find it across a beach and fade as it grows. When the feet come out of the soil, the child falls for many days and leans on a small frame of sticks made by a parent while the outer legs learn to be hands. The petals open for the first sound, and after a year the child goes to school.</p>
+        <p>The Yeirane live five hundred of their years and more. A year of Ornesh has 400 days of 30 hours, about 1.37 Earth years, so the span is near 700 Earth years. Korel, at thirty-one, describes a life as several small lives, where most change work three or four times and move town each time, and the very old speak less and stand in deep soil most of the day.</p>
+        <p>Sickness is handled by the double body. Each cell shows a tag made from both copies of its instructions. A cell whose copies mismatch shows a wrong tag, and the immune cells close it off with resin and dry it. An infected petal falls and grows back in a season.</p>
+      </section>
+      <h2 id="ye-support">Support and movement</h2>
+      <section aria-labelledby="ye-support">
+        <p>The Yeirane have no bones. Their body is hard on the outside and soft on the inside, the reverse of a human hand. On the first day Korel notes that the hand of Matias is soft outside and hard inside.</p>
+        <h3>What supports the body</h3>
+        <ul class="cx-conv">
+          <li>Skin: the outer cells have thick, stiff walls, like the bark and wood of a young tree.</li>
+          <li>Ribs: the ridges along the trunk work as columns. They carry the weight of the head and stop the trunk from bending.</li>
+          <li>Pressure: the soft cells inside are full of water and press against their walls, as in a fresh stem. A body with enough water is firm, and a thirsty one begins to droop.</li>
+          <li>Joints: the legs have rings of soft, folded skin between the hard parts, where they bend.</li>
+          <li>Growth: hard skin cannot stretch. It opens slowly in the grooves between the ribs, and new skin fills them.</li>
+        </ul>
+        <h3>How a leg moves</h3>
+        <p>Fibers inside the leg shorten and bend it. To straighten it, the body pushes sap into the leg, as spiders on Earth do with their own fluid. The fibers are much stronger than the pressure, so a leg closes with more force than it opens. This is why an electric current makes the legs cramp around a wire and stay closed.</p>
+        <h3>Walking</h3>
+        <ul class="cx-conv">
+          <li>Steps: in a slow walk one foot moves at a time, and the other three stay on the ground. Three points are always enough for balance.</li>
+          <li>Stairs: the feet go in pairs, two on each step.</li>
+          <li>Speed: the steps are short and even. A Yeirane can make a few quick steps when surprised, and then the legs need more sap than the waves can bring.</li>
+          <li>Climbing: the hooked digits of the outer legs hold, and the body pulls itself up. Children use this more than adults.</li>
+          <li>Learning: a child falls for many days, until the knots of nerves in the legs find the rhythm.</li>
+        </ul>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>Yeirane</th>
+                <th>Human</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Height</th>
+                <td data-label="Yeirane">About 85 cm</td>
+                <td data-label="Human">About 170 cm</td>
+              </tr>
+              <tr>
+                <th>Mass</th>
+                <td data-label="Yeirane">About 15 kg</td>
+                <td data-label="Human">About 70 kg</td>
+              </tr>
+              <tr>
+                <th>Support</th>
+                <td data-label="Yeirane">Hard skin, ribs and pressure</td>
+                <td data-label="Human">Bones and muscles</td>
+              </tr>
+              <tr>
+                <th>Walking speed</th>
+                <td data-label="Yeirane">About 1.8 km/h</td>
+                <td data-label="Human">About 5 km/h</td>
+              </tr>
+              <tr>
+                <th>Energy for 1 km</th>
+                <td data-label="Yeirane">About 70 kJ</td>
+                <td data-label="Human">About 200 kJ</td>
+              </tr>
+              <tr>
+                <th>Load in the hands</th>
+                <td data-label="Yeirane">About 2 kg in each outer leg</td>
+                <td data-label="Human">About 10 kg in each hand</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A walk of 1 km uses as much energy as the whole body receives in about three hours. Longer distances are for the train.</p>
+        <h3>The outer legs as hands</h3>
+        <p>Each outer leg ends in three short, hooked digits that close around an object. The two can write, type, tie knots and turn a lever. They reach the front and the sides, and the back of the trunk stays out of reach, so another person has to close a suit there.</p>
+        <h3>Why they never lie down</h3>
+        <ul class="cx-conv">
+          <li>Standing is free: when the legs are straight and full of sap, the joints lock, and no fiber has to work. The body can sleep in this position.</li>
+          <li>Food: the feet drink from the soil only while they stand in it, and their push moves the sap at night.</li>
+          <li>Petals: on the ground the weight of the trunk would press on the head and break them.</li>
+          <li>Getting up: without arms that reach behind, a Yeirane on its side needs help or a long time.</li>
+          <li>Rest: the closest they come to sitting is to fold the four legs and lower the trunk. The very old do it to rest. Korel learned it on the ship, among humans, to be level with them at a table.</li>
+        </ul>
+        <p>The height, the ribbed trunk, the hard skin, the hooked digits, the stairs, the cramp, the falls of the children and the sleep in a standing position come from the story. The mass is worked out from the size, and the energy of walking from animals on Earth. The pressure, the joints, the way a leg straightens, the speed, the load and the origin of the habit of Korel are set for this page. The sources for Earth are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-digestion">Digestion</h2>
+      <section aria-labelledby="ye-digestion">
+        <p>A Yeirane has no mouth and no stomach. Food is broken down in the soil, outside the body, and the feet drink what is left. Korel compares this with humans, who do the breaking inside, with acids. Plants on Earth that catch insects also digest outside, in a trap of leaves, and drink the result.</p>
+        <h3>The foot</h3>
+        <ul class="cx-conv">
+          <li>Sole: soft, folded skin, the only large soft surface of the body besides the center of the head.</li>
+          <li>Hairs: thousands of fine hairs grow from the folds, as on a root. In soil they spread out, and the four feet together then have the surface of two sheets of paper. Before a step they lie flat, and the folds close over them.</li>
+          <li>Taste: cells in the sole recognize sugar, salt, acid and the remains of living things. A Yeirane knows the soil of a place as soon as it stands there.</li>
+          <li>Gate: a ring of cells inside the foot chooses what may enter the sap. It lets in sugar, minerals and water, and stops most poisons and a part of the salt.</li>
+        </ul>
+        <h3>From the soil to the sap</h3>
+        <ol class="cx-conv">
+          <li>Softening: decomposers in the soil, such as microbes, and the fluid of the feet glands break the food into small pieces. The time depends on the surface. On the ship a spiral of stems and bran needs two days because it is hollow, and it would need ten as one solid piece. Soft fish needs less.</li>
+          <li>Drinking: the hairs take in the pieces with the water. Drinking from a fresh tuber is faster, because the foot presses into it and drinks the juice.</li>
+          <li>Transport: the rising tubes bring the food to the trunk.</li>
+          <li>Storage: the trunk keeps sugar as starch for the night, for the winter and for long walks.</li>
+        </ol>
+        <h3>What the body needs</h3>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Need</th>
+                <th>Amount in a day of 30 hours</th>
+                <th>Where it comes from</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Energy from light</th>
+                <td data-label="Amount in a day of 30 hours">About 320 kJ</td>
+                <td data-label="Where it comes from">The petals</td>
+              </tr>
+              <tr>
+                <th>Energy from food</th>
+                <td data-label="Amount in a day of 30 hours">About 320 kJ, as in 100 g of tuber or 65 g of fish</td>
+                <td data-label="Where it comes from">The feet</td>
+              </tr>
+              <tr>
+                <th>Water</th>
+                <td data-label="Amount in a day of 30 hours">About 4 liters</td>
+                <td data-label="Where it comes from">Wet soil. Almost all of it evaporates from the petals.</td>
+              </tr>
+              <tr>
+                <th>Minerals</th>
+                <td data-label="Amount in a day of 30 hours">A few grams</td>
+                <td data-label="Where it comes from">Soil made from basalt</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Water is the largest need, as in every green plant. Trains have trays of wet soil for the passengers, and in the dry south the towns stand where water exists in sufficient quantities.</p>
+        <h3>Salt, hunger and poor soil</h3>
+        <ul class="cx-conv">
+          <li>Salt: it draws water out of the hairs. The soils with the least salt, such as those of the Naiir Islands, are the best for children and for food. Salt in the soil is a subject of daily talk, like the weather.</li>
+          <li>Hunger: the body uses its starch first, then moves less and stands in the light for longer. Light alone keeps an adult alive for a long time, at half of the energy.</li>
+          <li>Children: a rooted child cannot walk to better soil. If it grows up in poor soil, it stays thin, and the hard skin keeps that shape for life. This is why poverty can be seen on the bodies of adults.</li>
+          <li>Human food: on the ship Korel eats a spiral of bean stems, wheat bran and lettuce roots, rolled in ground eggshell, which crumbles in a tray of soil. The feet cannot drink airag, the fermented milk of a horse, because its fat closes the folds of the sole.</li>
+        </ul>
+        <p>The feet that drink, the food softened in soil, the tubers, the fish beds, the salt, the thin children, the night in the soil of home, the trays in the trains, the spiral and the airag come from the story. The amounts are worked out from the 6 watts of the body and from plants on Earth. The parts of the foot, the fungi, the storage and the reason why airag fails are set for this page. The sources for Earth are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-circulatory">Circulatory system</h2>
+      <section aria-labelledby="ye-circulatory">
+        <p>The Yeirane have tubes filled with sap and no heart. In most plants on Earth the sap has no pump either. That is enough for a body that stays in one place with its roots in wet soil. A body that walks and thinks needs sap that returns, so the two kinds of tubes found in plants became one loop.</p>
+        <h3>The tubes</h3>
+        <ul class="cx-conv">
+          <li>Rising tubes: they bring water and minerals from the feet through the trunk to the brains and the petals.</li>
+          <li>Falling tubes: they bring sugar from the petals down to the trunk and the legs. At the feet they join the rising tubes, and most of the water goes around the body again.</li>
+          <li>Two loops: like the organs, the whole system is double. If one loop is cut, small bridges between the two open, and the other one serves the whole body.</li>
+          <li>Valves: small flaps in the legs let the sap pass in one direction, so it does not leak back into the soil when a foot leaves the ground.</li>
+        </ul>
+        <h3>How the sap moves without a heart</h3>
+        <ol class="cx-conv">
+          <li>Pull: in the light, water evaporates from the petals and draws the sap up, as in a tree.</li>
+          <li>Push: in the soil, the cells of the feet take in minerals, and water follows them. This pushes the sap up at night, while the body sleeps standing.</li>
+          <li>Waves: fibers around the tubes of the trunk shorten one after another, from the bottom to the top. Many small waves run at the same time, each with its own rhythm. They do most of the work when the Yeirane walks and the feet are out of the soil.</li>
+          <li>Steps: each step presses the tubes of the leg and moves the sap through the valves, as the muscles of the human leg do with blood.</li>
+        </ol>
+        <p>A short body helps. Lifting sap 85 centimeters requires a pressure of about 0.09 bar, while a tree of 100 meters needs about 10 bar.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>Most plants</th>
+                <th>Yeirane</th>
+                <th>Human</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Driving force</th>
+                <td data-label="Most plants">Water that evaporates from the leaves pulls it up</td>
+                <td data-label="Yeirane">Waves in the trunk, push from the feet and pull from the petals</td>
+                <td data-label="Human">The heart</td>
+              </tr>
+              <tr>
+                <th>Path</th>
+                <td data-label="Most plants">Water goes up and sugar goes where it is needed, in separate tubes</td>
+                <td data-label="Yeirane">A closed loop, up and down</td>
+                <td data-label="Human">A closed loop</td>
+              </tr>
+              <tr>
+                <th>Speed</th>
+                <td data-label="Most plants">Up to a few meters an hour in many trees, 44 in a fast oak</td>
+                <td data-label="Yeirane">About 36 meters an hour, 1 centimeter a second</td>
+                <td data-label="Human">Up to about 1 meter a second near the heart</td>
+              </tr>
+              <tr>
+                <th>One full round</th>
+                <td data-label="Most plants">None</td>
+                <td data-label="Yeirane">About three minutes</td>
+                <td data-label="Human">About one minute at rest</td>
+              </tr>
+              <tr>
+                <th>Oxygen</th>
+                <td data-label="Most plants">Spreads through air spaces between the cells</td>
+                <td data-label="Yeirane">Carried by the sap</td>
+                <td data-label="Human">Carried by the blood</td>
+              </tr>
+              <tr>
+                <th>Spare system</th>
+                <td data-label="Most plants">Many separate tubes</td>
+                <td data-label="Yeirane">Two complete loops</td>
+                <td data-label="Human">None</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>What the sap carries</h3>
+        <ul class="cx-conv">
+          <li>Water, minerals and sugar, as in plants.</li>
+          <li>Oxygen: a substance with iron binds it in the petals and releases it in the brains and the fibers. Beans on Earth have a similar substance in their roots. A body of 6 watts needs about 0.3 liters of sap a minute, while the human heart moves about 5 liters of blood.</li>
+          <li>Messages from the message glands, and immune cells that read the tags of the other cells.</li>
+        </ul>
+        <h3>Strengths and weak points</h3>
+        <ul class="cx-conv">
+          <li>Electricity: there is no heart that can lose its rhythm, so a Yeirane survives currents that would kill a human. Above about 0.66 A the water in the tubes boils, and the trunk splits.</li>
+          <li>Wounds: the sap is under light pressure, so a cut leaks until resin closes it. In a tree the sap is often under tension, and a cut attracts air, which can block the tube.</li>
+          <li>Hard turns: the tubes are soft and the waves are weak, so in a fast aircraft the sap runs to one side of the trunk.</li>
+          <li>Salt: the water of the sea draws water out of the feet, and a day in it dries the body.</li>
+          <li>Old age: the waves become slower every year. The very old stand in deep soil, where the push from the feet does most of the work.</li>
+        </ul>
+        <p>The tubes, the absence of a heart, the effects of electricity, hard turns and salt, and the place of the very old come from the story. The loops, the valves, the waves, the speed of the sap and the substance that carries oxygen are set for this page. The sources for plants are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-brains">Brains</h2>
+      <section aria-labelledby="ye-brains">
+        <p>A Yeirane has two brains pressed together in the thickest part of the trunk, just under the head.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>Yeirane</th>
+                <th>Human</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Number</th>
+                <td data-label="Yeirane">2</td>
+                <td data-label="Human">1</td>
+              </tr>
+              <tr>
+                <th>Place</th>
+                <td data-label="Yeirane">In the trunk, under the head</td>
+                <td data-label="Human">In the head</td>
+              </tr>
+              <tr>
+                <th>Nerve cells</th>
+                <td data-label="Yeirane">About 17 billion in each</td>
+                <td data-label="Human">About 86 billion, 16 billion of them in the cortex</td>
+              </tr>
+              <tr>
+                <th>Mass</th>
+                <td data-label="Yeirane">About 110 g each</td>
+                <td data-label="Human">About 1,400 g</td>
+              </tr>
+              <tr>
+                <th>Energy</th>
+                <td data-label="Yeirane">About 1 W each</td>
+                <td data-label="Human">About 20 W</td>
+              </tr>
+              <tr>
+                <th>Temperature</th>
+                <td data-label="Yeirane">Close to the air</td>
+                <td data-label="Human">37 °C</td>
+              </tr>
+              <tr>
+                <th>Quick reaction</th>
+                <td data-label="Yeirane">About half a second</td>
+                <td data-label="Human">About a quarter of a second</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A cool nerve cell uses about a quarter of the energy of a warm one, so 2 watts are enough for about 34 billion cells in the two brains. The cells are small and packed closely, as in parrots and crows, which think well with very small brains. However, signals are slower at 17 °C, and a Yeirane would need more time to react than a mammal.</p>
+        <h3>How two brains work as one</h3>
+        <ul class="cx-conv">
+          <li>Bridge: where the brains touch, a thick band of nerves connects them. Both receive everything that the eyes, the smell and the feet report.</li>
+          <li>Comparison: each brain works out its own answer, and the bridge compares the two. When they agree, the Yeirane acts at once. When they differ, it stops and looks again.</li>
+          <li>Certainty: the degree of agreement is felt directly, as a human feels warm or cold. A Yeirane knows how sure it is of a thing, and the auxiliary language requires mentioning this in each sentence.</li>
+          <li>Copies: the two brains have the same parts, do the same work and store the same memories.</li>
+          <li>Damage: if one brain is damaged, the other still has every skill and memory. The person can speak, work and recognize friends, but they become slower and less certain, because there is no second answer to compare. A human has a single brain, and large damage to it, from a stroke or a disease such as Alzheimer's, can cause severe dementia.</li>
+        </ul>
+        <h3>Nerves outside the brains</h3>
+        <p>Each of the six legs has a small knot of nerves at its base. The knots keep the rhythm of the steps and the balance, and the brains only choose the direction. The outer legs, which work as hands, have the largest knots.</p>
+        <h3>Memory</h3>
+        <ul class="cx-conv">
+          <li>Two copies: each memory is written in both brains. During sleep the copies are compared, and a damaged one is repaired from the other, as with XNA.</li>
+          <li>Size: the auxiliary language has about a hundred thousand signs. A Yeirane learns the six hundred or so parts they are built from and works out most of the others.</li>
+          <li>Forgetting: 700 Earth years contain more than the brains can store. Memories that are not used grow weaker, such as the smell of a friend who lives far away, and the space goes to new ones. This is one reason why Korel describes a life as several small lives.</li>
+        </ul>
+        <h3>Sleep</h3>
+        <p>The Yeirane sleep standing, in one piece, from dark to light. Through the night the brains take turns. One sleeps deeply while the other sleeps lightly, keeps the balance and listens for danger. Dolphins and some birds on Earth also sleep with one half of the brain at a time. In this time the resting brain clears its waste and orders the memories of the day.</p>
+        <h3>Growth and old age</h3>
+        <p>The brains are small while the child stands rooted, and they grow quickly when the feet come out of the soil and there is something to decide. In the very old the signals slow down with the metabolism. Such a person still hears and understands, and an answer can take hours or days.</p>
+        <p>The two brains, their place, the hundred thousand signs and their six hundred parts, the sleep standing from dark to light, the smell that fades and the silence of the very old come from the story. The number of cells, the mass and the energy are worked out from figures for Earth. The time of a reaction, the comparison, the feeling of certainty, the two copies, the knots in the legs, the turns during sleep and the growth are set for this page. The sources for Earth are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-hearing">Hearing, touch and balance</h2>
+      <section aria-labelledby="ye-hearing">
+        <p>The Yeirane have no ears on the head that a human could recognize. They hear with the petals and with the legs, and they have eight senses in all.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Sense</th>
+                <th>Organ</th>
+                <th>What it tells</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Sight</th>
+                <td data-label="Organ">Pits in the petals</td>
+                <td data-label="What it tells">Light all around, violet, the direction in which light is polarized</td>
+              </tr>
+              <tr>
+                <th>Smell</th>
+                <td data-label="Organ">Cells on the inner side of the petals</td>
+                <td data-label="What it tells">Who is near and what they feel</td>
+              </tr>
+              <tr>
+                <th>Hearing</th>
+                <td data-label="Organ">The outer petals</td>
+                <td data-label="What it tells">Voices, music, the direction of a sound</td>
+              </tr>
+              <tr>
+                <th>Vibration</th>
+                <td data-label="Organ">The four standing legs</td>
+                <td data-label="What it tells">Steps, trains, waves on the shore, the hum of machines</td>
+              </tr>
+              <tr>
+                <th>Touch</th>
+                <td data-label="Organ">The digits, the soles and the joints</td>
+                <td data-label="What it tells">Shape, knots, the surface of things</td>
+              </tr>
+              <tr>
+                <th>Warmth</th>
+                <td data-label="Organ">The digits and the petals</td>
+                <td data-label="What it tells">Sun, a warm hand, a fire</td>
+              </tr>
+              <tr>
+                <th>Taste</th>
+                <td data-label="Organ">The soles</td>
+                <td data-label="What it tells">Sugar, salt and acid in the soil</td>
+              </tr>
+              <tr>
+                <th>Balance</th>
+                <td data-label="Organ">Grains of starch in the trunk and the legs</td>
+                <td data-label="What it tells">Which way is down</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Hearing with the petals</h3>
+        <ul class="cx-conv">
+          <li>Drum: a hard petal is thin and stiff, so sound makes it vibrate like the skin of a drum. A row of cells at its base measures the movement.</li>
+          <li>Direction: the petals stand all around the head, and the one that faces the sound moves first and most. A Yeirane turns the head toward a sound to see it and smell it as well.</li>
+          <li>Range: petals are small, so they are best at high sounds, from about 300 to 25,000 Hz. Human hearing goes from about 20 to 20,000 Hz. The high, thin voices of the Yeirane fit this range.</li>
+          <li>Opening: open petals hear better than closed ones. During sleep they are shut, and the legs do most of the listening.</li>
+        </ul>
+        <h3>Hearing with the legs</h3>
+        <p>Deep sounds arrive through the ground. Each standing leg has a small organ below its upper joint that feels vibrations in soil and stone. Many insects on Earth have such an organ in the legs, and crickets have ears there too. In soil a Yeirane feels a person who walks nearby and a train long before it can be seen. This is also why the music of Shainora is played with the feet on stones that ring, as the players and the people in the beds feel the rhythm through the ground.</p>
+        <h3>Touch</h3>
+        <ul class="cx-conv">
+          <li>Skin: the hard skin feels only a strong push. Fine touch exists where the skin is soft.</li>
+          <li>Digits: the tips are the most sensitive part. Orai reads a cord by pulling it through two digits, and the children at Shainora know a hand by its warmth.</li>
+          <li>Meaning: a touch with the legs is for work, even between enemies. A touch with the heads is for those who are close.</li>
+          <li>Pain: the body feels a sting from a current of a little more than one milliampere, about the same as a human. A cut in the hard skin hurts little, and a tear in a joint or a sole hurts a lot.</li>
+        </ul>
+        <h3>Balance</h3>
+        <p>Special cells in the trunk and the legs contain heavy grains of starch. The grains sink to the lowest side of the cell, and this shows the body which way is down. Plants on Earth use the same kind of grains to grow upright. With four feet on the ground the knots of nerves correct a small tilt before the brains notice it.</p>
+        <p>Without weight the grains float, and the sense of balance is lost. In orbit a Yeirane keeps the feet pressed into a tray of soil under a net and uses the eyes to know where the floor is.</p>
+        <p>The head that turns toward a sound, the music played with the feet, the cord read with two digits, the warm hand, the meaning of touch, the sting and the soil under a net come from the story. The petals as drums, the range of hearing, the organ in the legs, the places of pain and the grains of starch are set for this page. The sources for Earth are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-sapience">Sapience</h2>
+      <section aria-labelledby="ye-sapience">
+        <p>Sapience is the ability to reason, to use language and to think about one's own thoughts. A plant on Earth cannot do this, because it has no nerve cells. The Yeirane are half animal, and each of their brains has about as many nerve cells as the human cortex. The shape of the body matters less than it seems, as on Earth crows and apes solve similar problems with very different brains.</p>
+        <h3>How it developed</h3>
+        <ol class="cx-conv">
+          <li>Choice: a rooted body has nothing to decide. The first ones who walked had to remember where the good soil, the water and the light were.</li>
+          <li>Company: they stood in groups and read the feelings of their neighbors by smell. To live well in a group, each one had to know many others and expect what they would do.</li>
+          <li>Hands: when the outer legs became free, they could tie, dig and build, and plans of many steps became useful.</li>
+          <li>Words: a smell tells what someone feels now. It cannot tell what happened last winter or what lies behind the hill. Sounds, and later knots and letters, filled this gap.</li>
+          <li>Teaching: a child stays close to its parent for years, and an elder can teach for centuries. On Earth too, the birds that learn most are those with a long childhood beside their parents.</li>
+          <li>Two answers: when the two brains disagree, the Yeirane notices its own doubt. To notice one's own thought is the first step to thinking about it.</li>
+        </ol>
+        <h3>Writing that trains the mind</h3>
+        <p>Most scripts of the Yeirane are larger than the Latin one, and the cubes are the largest. Each sign is a small object with four properties, which are shape, depth, turn and time. A Latin letter has two.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Script</th>
+                <th>Signs</th>
+                <th>What one sign represents</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>First alphabets of the coast</th>
+                <td data-label="Signs">19 letters</td>
+                <td data-label="What one sign represents">A sound</td>
+              </tr>
+              <tr>
+                <th>Old script of the south</th>
+                <td data-label="Signs">31 letters</td>
+                <td data-label="What one sign represents">A sound</td>
+              </tr>
+              <tr>
+                <th>Flat scripts of the old languages</th>
+                <td data-label="Signs">30 to 40 letters</td>
+                <td data-label="What one sign represents">A sound</td>
+              </tr>
+              <tr>
+                <th>Knot cords of Tali</th>
+                <td data-label="Signs">A few kinds of knots</td>
+                <td data-label="What one sign represents">An event. The color of the thread and the space between knots add the family and the time.</td>
+              </tr>
+              <tr>
+                <th>Cubes of the auxiliary language</th>
+                <td data-label="Signs">About 100,000, from about 600 parts</td>
+                <td data-label="What one sign represents">A concept. The sentence adds the attitude of the speaker.</td>
+              </tr>
+              <tr>
+                <th>Latin letters of English</th>
+                <td data-label="Signs">26 letters</td>
+                <td data-label="What one sign represents">A sound, and often several</td>
+              </tr>
+              <tr>
+                <th>Chinese characters</th>
+                <td data-label="Signs">About 50,000, of which 3,500 are taught at school</td>
+                <td data-label="What one sign represents">A part of a word, with a meaning</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="cx-conv">
+          <li>Why the body can read it: the many small eyes see a cube from several sides at once, so depth is as easy to read as a line is for a human.</li>
+          <li>Parts: a child learns about six hundred basic parts first. After that it can work out most new cubes, even ones it has never seen.</li>
+          <li>Exactness: a sentence must say what the speaker means, how the speaker knows it and how sure the speaker is. A child who learns to write also learns to check its own thoughts.</li>
+          <li>Origin: the old languages join many small parts into one long word. A law became a chain of letters that only a scholar could read, and the need for something clearer produced the cubes.</li>
+          <li>Cost: some linguists say the system is becoming too heavy for a child. Songs, stories and jokes live on meanings that are not written down, and they lose them in cubes.</li>
+        </ul>
+        <h3>How they learned English</h3>
+        <p>Two species that share no word still share numbers, matter, stars and some history. The Picardie used this, and Korel describes the order of the messages:</p>
+        <ol class="cx-conv">
+          <li>Counting, then the primes. Numbers are the same everywhere.</li>
+          <li>The hydrogen line, which the Yeirane also use to measure time. Their physicists knew at once that the sender measured the world in the same way.</li>
+          <li>Thousands of pictures, each with one word under it.</li>
+          <li>The periodic table with the human names.</li>
+          <li>Simple sentences beside pictures of what they said.</li>
+          <li>Books for children, and then everything else.</li>
+        </ol>
+        <p>The habit of working out a cube from its parts helps with new words. The way of thinking is harder. In the auxiliary language each sign has one meaning, and the context stands in front of the sentence. An English word such as "set" or "run" has many meanings, and nothing in the word tells which one is right. The linguists keep lists of them, and the lists still grow.</p>
+        <h3>An example: a Kurzgesagt video</h3>
+        <p>A video by Kurzgesagt explains science in about ten minutes with drawings, a narrator, music and jokes. For a Yeirane it is seven messages at the same time, and they differ in difficulty:</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Layer</th>
+                <th>What Korel understands at once</th>
+                <th>What needs work</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Moving pictures</th>
+                <td data-label="What Korel understands at once">Planets, stars, cells and machines. The Yeirane watch short films on their own feeds.</td>
+                <td data-label="What needs work">A screen mixes three colors for human eyes and has no violet, so the colors look poor. Korel stands close, because distant things are blurry.</td>
+              </tr>
+              <tr>
+                <th>Science</th>
+                <td data-label="What Korel understands at once">Gravity, atoms, light and large numbers. Their labs know the same laws.</td>
+                <td data-label="What needs work"><span>Human units, which have to be <a href="#ye-measures">converted</a></span></td>
+              </tr>
+              <tr>
+                <th>Voice</th>
+                <td data-label="What Korel understands at once">The words, when they are also written on the screen</td>
+                <td data-label="What needs work">The speed, about 150 words a minute. Korel pauses often.</td>
+              </tr>
+              <tr>
+                <th>Comparisons</th>
+                <td data-label="What Korel understands at once">That two things are placed side by side</td>
+                <td data-label="What needs work">Nothing in the sentence marks that it is only a comparison. Korel first takes it as a fact, then finds that it cannot be one.</td>
+              </tr>
+              <tr>
+                <th>Jokes</th>
+                <td data-label="What Korel understands at once">Little</td>
+                <td data-label="What needs work">There is no buzz in front. When a drawn bird dies for a joke, Korel asks whether it was a real one.</td>
+              </tr>
+              <tr>
+                <th>Feeling</th>
+                <td data-label="What Korel understands at once">That the music changes</td>
+                <td data-label="What needs work">Music has no smell. Korel learns which sounds humans use for fear and for hope.</td>
+              </tr>
+              <tr>
+                <th>Certainty</th>
+                <td data-label="What Korel understands at once">That the narrator states things as facts</td>
+                <td data-label="What needs work">Their language would ask how he knows. Korel opens the list of sources before the video.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Korel would go through it in this order:</p>
+        <ol class="cx-conv">
+          <li>Read the text of the narrator, without the pictures, and look up each word with several meanings.</li>
+          <li>Watch the pictures without the sound, and match each one with a sentence.</li>
+          <li>Watch both together, with pauses.</li>
+          <li>Write the main points in cubes. Each cube needs a context and a degree of certainty, so every sentence that was not understood shows itself here.</li>
+          <li>Ask a human about the rest, which is mostly jokes and feelings.</li>
+        </ol>
+        <p>The pictures carry most of the meaning. A drawing of a planet that falls toward a star needs no translation, because both species have seen planets and know why they fall. This is why a video about space or atoms is easier for Korel than a film about a human family. Orai, who knows no English and no physics, would see pretty shapes that move and hear a low voice.</p>
+        <h3>What stays difficult</h3>
+        <ul class="cx-conv">
+          <li>Ideas that come from the body: mouths, meals, sex, tears and sleep in a bed. Korel keeps forgetting that humans have a mouth.</li>
+          <li>Words with a different weight: the use of "dead" for food surprises their biologists, and a kernel of corn is for Korel a child.</li>
+          <li>Jokes: a human joke comes in the same voice as a true sentence, while theirs has a buzz in front.</li>
+        </ul>
+        <p>Humans have the same difficulty in the other direction, with smells, with the press and with a friendship that fades in a year. Each side understands the words of the other well before it understands the life behind them.</p>
+        <h3>Being near humans</h3>
+        <ul class="cx-conv">
+          <li>Fear: two eyes in the front of a head look like those of a hunter, and a human is twice as tall.</li>
+          <li>Silence: inside the suit a human has no smell, so a Yeirane cannot tell what the other feels. Korel has to ask, and learns to believe an answer without smelling it.</li>
+          <li>Curiosity: it is stronger than the fear, and both species have it. Korel names it as the first thing they share.</li>
+          <li>Time: a person who can live 700 years has the patience to learn a stranger slowly.</li>
+        </ul>
+        <p>Sapience is general, and knowledge is personal. Korel is a researcher who read human texts for eight months. Most Yeirane know no English and Orai speaks only Tali.</p>
+        <p>The scripts, the parts of the cubes, the four properties, the order of the messages, the words with many meanings, the hunter's eyes, the joke, the belief without a smell, the shared curiosity and the knowledge of each person come from the story. The way sapience developed, the effect of writing on the mind, the way the eyes read depth and the example of the video are set for this page. The sources for Earth are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-secretory">Secretory system</h2>
+      <section aria-labelledby="ye-secretory">
+        <p>The secretory system is the set of glands that release substances in the body or out of it. A Yeirane has only ten glands, four pairs and two single ones in the head. A human has millions, since the skin alone has 2 to 4 million sweat glands.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Gland</th>
+                <th>Number</th>
+                <th>Place</th>
+                <th>Work</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Smell glands</th>
+                <td data-label="Number">2</td>
+                <td data-label="Place">At the base of the petals</td>
+                <td data-label="Work">They make about ten substances. Fine channels bring them to the inner edges of the petals, and the proportions between them give each smell.</td>
+              </tr>
+              <tr>
+                <th>Resin glands</th>
+                <td data-label="Number">2</td>
+                <td data-label="Place">In the trunk</td>
+                <td data-label="Work">They make the resin that closes wounds and infected parts. It flows through channels under the skin, as in a pine tree.</td>
+              </tr>
+              <tr>
+                <th>Feet glands</th>
+                <td data-label="Number">2</td>
+                <td data-label="Place">At the base of the legs</td>
+                <td data-label="Work">They make a fluid that softens food in the soil, such as fish, so the feet can drink it.</td>
+              </tr>
+              <tr>
+                <th>Message glands</th>
+                <td data-label="Number">2</td>
+                <td data-label="Place">Beside the brains</td>
+                <td data-label="Work">They release substances into the sap that control growth, the seasons and the response to danger.</td>
+              </tr>
+              <tr>
+                <th>Lacquer gland</th>
+                <td data-label="Number">1</td>
+                <td data-label="Place">In the head, around the soft center</td>
+                <td data-label="Work">It makes the hard, glossy layer of the petals, which reflects ultraviolet and keeps water inside. A new petal gets its layer while it grows.</td>
+              </tr>
+              <tr>
+                <th>Soft center</th>
+                <td data-label="Number">1</td>
+                <td data-label="Place">In the head, under the petals</td>
+                <td data-label="Work">It makes the fluid and the signal substances of the press for a child.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Why so few are enough</h3>
+        <ul class="cx-conv">
+          <li>Sweat: a body at the temperature of the air has little heat to lose, so it has no sweat glands.</li>
+          <li>Tears: the eyes are dry pits, with no surface to keep wet.</li>
+          <li>Saliva: there is no mouth. The food is softened in the soil, outside the body.</li>
+          <li>Milk: the child takes its food from the store of the seed, the soil and the light.</li>
+          <li>Channels: the sap carries the substances everywhere, so one pair of glands can serve the whole body.</li>
+          <li>Single glands: the body can live without the soft center and the lacquer gland for a time, so they have no pair. The layer on a petal lasts until the petal falls.</li>
+        </ul>
+        <h3>How waste leaves the body</h3>
+        <p>Most waste leaves without a gland. Carbon dioxide and oxygen pass through the petals. Salt and metals from the soil collect in the oldest petals, and the body loses them when those petals fall, a few every year. Trees on Earth use their old leaves in a similar way.</p>
+        <p>The resin, the glossy petals, the dry eyes, the absence of a mouth, the food softened in wet soil and the petals that fall come from the story. The number, the place and the work of the glands are set for this page. The number of human sweat glands has its source on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-touch">Touch, smell and friendship</h2>
+      <section aria-labelledby="ye-touch">
+        <p>A light press of heads means friendship. Each one smells what the other feels, so a lie lasts only until the next touch. The cube for such a friend is halin, two curves leaning in until they touch at the top. Friendships fade with the smell when friends live apart, and new ones come with new touches, which the Yeirane count as normal. Songs about betrayal are about the one who leaves after the press and never returns to the light beds.</p>
+        <p>With Matias, Korel lists what is missing, that there is no smell through the suit, only the warmth of a hand through a glove, and no head to press. In chapter 9, out of the suit, Korel says Sofija smells like quiet water.</p>
+        <h3>How a feeling becomes a smell</h3>
+        <ol class="cx-conv">
+          <li>Signal: the brains react to an event and send signals to the two smell glands through the nerves. A slower message follows in the sap and keeps the smell going after the event ends.</li>
+          <li>Release: the glands open within a few seconds. In humans, fear releases a different sweat in a similar way, through adrenaline.</li>
+          <li>Distance: a strong feeling such as fear fills a room and stays in the air. Weaker ones are lost after a few centimeters, so they can be read only when two heads touch and a small pocket of air closes between the petals.</li>
+          <li>Reading: cells in the petals of the other Yeirane catch the substances, and the brains compare the mix with the ones they know. A part of it is always the same for one person and comes from the XNA, so a smell says who is there and what that person feels.</li>
+          <li>Echo: the reader's own smell glands answer with a weak copy of the same mix, so the reader feels a little of it too. Without new touches the memory of a smell fades, and after a year only the name is left.</li>
+        </ol>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>State</th>
+                <th>Smell in human words</th>
+                <th>Cause</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Strong fear</th>
+                <td data-label="Smell in human words">Sharp, like cut stems</td>
+                <td data-label="Cause">The substances that a cut leaf releases. The rooted ancestors used them as an alarm, and the neighbors closed their petals.</td>
+              </tr>
+              <tr>
+                <th>Sickness</th>
+                <td data-label="Smell in human words">Sweet</td>
+                <td data-label="Cause">Sugar from the sap that breaks down where the body fights an infection</td>
+              </tr>
+              <tr>
+                <th>Old age</th>
+                <td data-label="Smell in human words">Like dry grass</td>
+                <td data-label="Cause">Fats and walls of old cells that break down slowly in the sealed tissue</td>
+              </tr>
+              <tr>
+                <th>Calm</th>
+                <td data-label="Smell in human words">Like quiet water</td>
+                <td data-label="Cause">Few substances at once, mostly water vapor from the soft center</td>
+              </tr>
+              <tr>
+                <th>Trust</th>
+                <td data-label="Smell in human words">Like warm resin</td>
+                <td data-label="Cause">A light resin that the smell glands release during a friendly touch</td>
+              </tr>
+              <tr>
+                <th>Unease</th>
+                <td data-label="Smell in human words">Bitter, like fresh bark</td>
+                <td data-label="Cause">Bitter substances that once kept animals from eating the petals</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The second column describes each smell as a human would notice it. A Yeirane reads the mix directly as a feeling and has no need to compare it with stems or grass. When Korel speaks to humans, the smell has to be transposed into words, and a part of it is lost, as when a human describes music to a person who has never heard it.</p>
+        <h3>Why a lie has a smell</h3>
+        <p>A lie has no substance of its own. A Yeirane chooses the words, while the glands follow the feelings by themselves. When the two disagree, the one who touches notices it:</p>
+        <ul class="cx-conv">
+          <li>Mismatch: the words say "I am glad", and the smell says fear or unease.</li>
+          <li>Effort: the speaker must keep the true answer in mind and build another one. The two brains work at the same time, and the strain starts the smell of unease.</li>
+          <li>Time: the smell begins before the sentence ends, so the words come too late to explain it.</li>
+        </ul>
+        <p>Some untrue sentences pass. An honest mistake smells calm, because the speaker believes it. Silence about a subject smells only of unease, and the reader must ask for the reason. Through a call, a text or a suit, a lie works as well as among humans. This is one reason why each sentence of the auxiliary language states how the speaker knows it.</p>
+        <h3>What can be kept private</h3>
+        <p>The deepest feelings come out by themselves. For weaker ones a Yeirane has some choice, such as closing the petals, covering the ends of the channels and reducing the smell. The closed petals can be seen, so the others know that something is kept back, and it is polite to leave such a head untouched until it opens. Humans have no comparable signal. Studies of human lies have found only weak signs, and none that is certain.</p>
+        <p>The smells of fear, sickness and old age, the touch that reveals a lie, the feelings that come out by themselves and the year in which a smell fades come from the story. The smell of quiet water is how Korel describes Sofija. The causes of the smells, the smells of trust and unease, the echo and the custom of the closed petals are set for this page. The sources for Earth are on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-forms">The five forms</h2>
+      <section aria-labelledby="ye-forms">
+        <p>The bodies have no sex. When the human word "gender" arrived, the linguists of Uusti sorted the largest differences of XNA, which show in the petals and the voice, into five working names: soft petals with many folds, hard petals with few folds and a deep voice, soft petals with few folds, hard petals with many folds and a high voice, and everything in the middle. Most linguists use the paper, and none fully accepts it.</p>
+      </section>
+      <h2 id="ye-language">Language and scripts</h2>
+      <section aria-labelledby="ye-language">
+        <ul class="cx-conv">
+          <li>The auxiliary language grew about three hundred years before the story from a trade script of the eastern sea, one sign for each thing bought or sold, and became one sign for every concept. Each sentence must state how the speaker knows it and how sure the speaker is.</li>
+          <li>Cubes are its written form, three-dimensional signs for physical objects: books, signs, laws. Screens use the flat time script, one sign after another on a line of light.</li>
+          <li>The old languages are simpler, with flat scripts of thirty or forty letters, and one word can mean many things. Tali on the north coast is written in knot cords. Sheiri in the Sarni valley of Keshtari uses the letters of Orhuun, which miss one of its sounds.</li>
+          <li>The first alphabets of the coast had nineteen letters. A later reform removed the spaces between words to save clay. The south retains an old flat script of thirty-one letters for its holy text.</li>
+        </ul>
+        <p>The <a href="language.html">language guide</a> explains how to read the extended Latin of the story, and the basics of the auxiliary language and Tali.</p>
+      </section>
+      <h2 id="ye-measures">Measures and calendar</h2>
+      <section aria-labelledby="ye-measures">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>Unit</th>
+                <th>Quantity</th>
+                <th>Definition</th>
+                <th>Value</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>shil (ŝīl)</th>
+                <td data-label="Quantity">Time</td>
+                <td data-label="Definition">A fixed count of vibrations of cold hydrogen</td>
+                <td class="num" data-label="Value">2.44 s</td>
+              </tr>
+              <tr>
+                <th>ker (ǩȩ̈ŕ)</th>
+                <td data-label="Quantity">Length</td>
+                <td data-label="Definition">Light in a billionth of a shil</td>
+                <td class="num" data-label="Value">0.731 m</td>
+              </tr>
+              <tr>
+                <th>tar (tǟŕ)</th>
+                <td data-label="Quantity">Mass</td>
+                <td data-label="Definition">Water in a cube of a tenth of a ker</td>
+                <td class="num" data-label="Value">About 390 g</td>
+              </tr>
+              <tr>
+                <th>rein (ŕȩ̄ĭn)</th>
+                <td data-label="Quantity">Current</td>
+                <td data-label="Definition"><span>10<sup>19</sup> charges in a shil</span></td>
+                <td class="num" data-label="Value">About 0.66 A</td>
+              </tr>
+              <tr>
+                <th>koi (ǩǫ̈ĭ)</th>
+                <td data-label="Quantity">Angle</td>
+                <td data-label="Definition">A hundredth of a turn</td>
+                <td class="num" data-label="Value">3.6°</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The day of Ornesh lasts 30 hours in the borrowed human notation, with midnight at 30:00. The common calendar has ten months of forty days, each of four weeks of ten days, named after what the land does in them: the frost, dark, rain, soil, warm, light, sky, heavy-head, salt and wind months. It counts years from the union of Ishelli and Grav, 403 at the first landing. Uusti also counts from its founding, 141.</p>
+        <h3>How they understand metric</h3>
+        <p>The metric system is easier for the Yeirane than any human language. They count in tens, as humans do, and both species take their units from nature. A second is a number of vibrations of cesium, and a shil is a number of vibrations of hydrogen. Human clocks that use ytterbium are more precise than both. Hydrogen is the same on both planets, so it works as a dictionary between the two systems:</p>
+        <ol class="cx-conv">
+          <li>Time: human books say that cold hydrogen vibrates at 1,420,405,752 times in a second. The Yeirane count 3,463,400,000 of the same vibrations in a shil. One divided by the other gives 2.44 seconds in a shil.</li>
+          <li>Length: light travels at 299,792,458 meters in a second, and a billion ker in a shil. With the time already known, a ker is 0.731 meters.</li>
+          <li>Mass: a liter of water is about one kilogram, and a tar is the water in a cube of a tenth of a ker. This gives about 390 grams. For an exact value the labs compare the Planck constant, which is the same for both.</li>
+          <li>Current: every electron has the same charge, so the number of charges in a second or in a shil can be compared. A rein is about two thirds of an ampere.</li>
+          <li>Temperature: water freezes at 0 °C and boils at 100 °C under the air of Earth. The air of Ornesh is a little heavier, and water boils there at about 101.5 °C, so the labs have to correct for the pressure.</li>
+        </ol>
+        <p>The prefixes are simple, because they are steps of ten. "Kilo" means a thousand, for which the Yeirane have their own word, tei.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Human unit</th>
+                <th>Size in their units</th>
+                <th>How Korel can picture it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>1 second</th>
+                <td data-label="Size in their units">0.41 shil</td>
+                <td data-label="How Korel can picture it">A little less than half a shil</td>
+              </tr>
+              <tr>
+                <th>1 meter</th>
+                <td data-label="Size in their units">1.37 ker</td>
+                <td data-label="How Korel can picture it">A little taller than an adult Yeirane</td>
+              </tr>
+              <tr>
+                <th>1 kilogram</th>
+                <td data-label="Size in their units">2.6 tar</td>
+                <td data-label="How Korel can picture it">A fifteenth of an adult body</td>
+              </tr>
+              <tr>
+                <th>1 ampere</th>
+                <td data-label="Size in their units">1.5 rein</td>
+                <td data-label="How Korel can picture it">More than the body can survive</td>
+              </tr>
+              <tr>
+                <th>1 kilometer</th>
+                <td data-label="Size in their units">1,370 ker</td>
+                <td data-label="How Korel can picture it">A walk of half an hour</td>
+              </tr>
+              <tr>
+                <th>A full turn, 360°</th>
+                <td data-label="Size in their units">100 koi</td>
+                <td data-label="How Korel can picture it">The same turn, cut into other parts</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A Yeirane who reads "two meters" has to think of an adult with another one above it, and some more. With use the pictures come by themselves, as with any new unit. The parts that are not in tens stay awkward, such as the 60 seconds in a minute, 24 hours in a day and 360 degrees in a turn.</p>
+        <p>The counting in tens, the vibrations of hydrogen, the units, the word tei and the hundred parts of a turn come from the story. The conversions are worked out from them and from the <a href="credits.html">definitions of the metric system</a>. The pictures in the table are set for this page.</p>
+      </section>
+      <h2 id="ye-tech">Technology and science</h2>
+      <section aria-labelledby="ye-tech">
+        <p>The Yeirane discovered uranium, the warm stone, and built the first reactors in the east. Electric computers followed, with open firmware written in Uusti and Keshtari after Ishelli-Grav closed its own. They run hydrogen clocks, towns on the moons of Heroina, skyhooks and catapults on the icy moons, missiles and the domes that stop them, trains on four rails with the current supplied through the inner pair, and a particle lab whose detectors the Picardie copies. Four of their probes sent toward the plasma wall fell silent, and seventy years before the story a physicist proved that no ship of theirs could pass the cloud behind it. On the Kardashev scale the story places them at 0.71, against 0.78 for Earth. Their crewed aircraft fly below the speed of sound, since a hard turn would push the sap to one side of the trunk.</p>
+      </section>
+      <h2 id="ye-industry">Heavy industry</h2>
+      <section aria-labelledby="ye-industry">
+        <p>The Yeirane have heavy industry, and everything else they built depends on it. Together, the planet and its moons use about 1.3 &times; 10<sup>13</sup> W, two thirds of what Earth used in 2024. Such a civilization must have mines, furnaces, powerful equipment and large machine works. They are rare because they stand in a few places and belong to a few owners.</p>
+        <h3>What proves it</h3>
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>In the story</th>
+                <th>What it needs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Trains at about 260 km/h on four rails</th>
+                <td data-label="What it needs">Long and exact rails, electric engines and a power network</td>
+              </tr>
+              <tr>
+                <th>Many reactors, in the east and on two moons</th>
+                <td data-label="What it needs">Uranium mines, the preparation of fuel, thick metal vessels and pumps</td>
+              </tr>
+              <tr>
+                <th>Towns and mines on the moons of Heroina, reached in a few months</th>
+                <td data-label="What it needs">Heavy launches, reactors in ships, drilling machines</td>
+              </tr>
+              <tr>
+                <th>Skyhooks and catapults that throw cargo to the stations</th>
+                <td data-label="What it needs">Very strong cables and magnets</td>
+              </tr>
+              <tr>
+                <th>Missiles, domes, guns and aircraft</th>
+                <td data-label="What it needs">Alloys for high temperatures, explosives and production in series</td>
+              </tr>
+              <tr>
+                <th>A lab that makes element 118</th>
+                <td data-label="What it needs">Magnets, vacuum chambers and very pure metals</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Where it is</h3>
+        <ul class="cx-conv">
+          <li>Ore: in the West, where companies of Ishelli-Grav began to buy mining rights from the ruling houses about 250 years ago, in exchange for weapons and loans. They still own or control most mines in Orhuun and Keshtari.</li>
+          <li>Fuel: the uranium lies under the salt flats of the south. Tal-Seraan sells it to Ishelli-Grav, and Ilkanar has its own.</li>
+          <li>Works: mostly in Ishelli-Grav, which built the first reactors and the first permanent towns on the moons. Uusti and Tal-Seraan have smaller ones.</li>
+          <li>Moons: companies of Ishelli-Grav opened mines there about thirty years ago, and the West has fired missiles at them since the same year. Uusti mines the moons too, and Tal-Seraan has some of those with ice.</li>
+          <li>Islands: the Naiir Islands live from the food that they export to both sides.</li>
+        </ul>
+        <p>A large machine therefore needs ore from one country, fuel from a second and a factory in a third, and the ore and the fuel are paid in the money of Ishelli-Grav. A war, a debt or a closed border can stop the whole chain.</p>
+        <h3>Why it is smaller than the human one</h3>
+        <ul class="cx-conv">
+          <li>Time: about 140 years ago, the soldiers of Uusti who came to the north coast still carried long blades and shields for pushing. This is about 190 Earth years. Humans at the time of the Picardie have had industry for about 370 years.</li>
+          <li>Size: a body half as tall needs doors, coaches and machines of half the size, and the same object at half the size contains an eighth of the material. Fewer tonnes serve the same number of people.</li>
+          <li>Materials: basalt dust cast with resin is as strong as concrete when new. The sea eats metal, so boats and posts are made of stone and resin too. Metal is kept for rails, engines, reactors and weapons.</li>
+          <li>Power: on the Kardashev scale they are at 0.71 and Earth at 0.78, which means five times more power.</li>
+          <li>Heat: a body without sweat dries out near a furnace. The work is done from a distance, which needs more machines for each worker.</li>
+        </ul>
+        <h3>What is still missing</h3>
+        <p>They have no shipyard in space. A hull made on Ornesh has to be light to be launched, so it is cast from resin. Plates of metal in many layers would have to be made from the ore of the moons, next to hot mines. The Picardie carries its factories with it, in two industrial frigates that could build more ships, and the generals of Ornesh understand at once that such a fleet does not need to go home.</p>
+        <p>In small and exact work they are closer to humans. Their best microscope shows the electron cloud around one atom, a little ahead of the human ones, and the detectors that the Picardie built from plans of Uusti recorded what neither species had seen before. Their hydrogen clocks are as good as the old human ones. The ytterbium clocks of the Picardie are more precise.</p>
+        <p>The trains, the reactors, the moons, the weapons, the lab, the clocks, the figures of power, the owners of the ore, the uranium, the blades and shields, the basalt and resin and the frigates come from the story. What each of them needs, the smaller works of Uusti and Tal-Seraan, the comparison of time and size, the work at the furnaces and the missing shipyard are worked out or set for this page. The energy of Earth has its source on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-interstellar">Interstellar space</h2>
+      <section aria-labelledby="ye-interstellar">
+        <p>The Yeirane have towns on the moons of Heroina, and none of their ships has left the system. Two barriers surround Elas. The first is the plasma wall, where the wind of the star meets the gas between the stars. The second is the Oort cloud, a thick shell of dust and ice behind the wall.</p>
+        <h3>The difficulties</h3>
+        <ul class="cx-conv">
+          <li>Distance: Tailes is about seven times farther out than Heroina, and a ship of the Yeirane would need many years to reach it. The wall is farther still.</li>
+          <li>Plasma: at the edge of the Solar System the plasma has 30,000 to 50,000 K, and it is so thin that a small probe passes unharmed. The wind of Elas is much stronger, and its wall is dense enough to heat and damage a hull.</li>
+          <li>Dust: a grain of one milligram hits a probe at 17 km/s with about 145 J, the energy of a ball thrown hard. At a tenth of the speed of light the same grain has 450 MJ, as much as 100 kg of explosive. A faster ship arrives sooner and is hit harder.</li>
+          <li>Hull: the ships are made of resin, and Korel compares each grain of dust with a blade. Layers of metal plates would need a <a href="#ye-industry">shipyard in space</a>, which no country has.</li>
+          <li>Signal: plasma bends and absorbs radio waves. A probe that survives can still be impossible to hear.</li>
+          <li>Crew: a Yeirane needs deep soil, about 4 liters of water a day and light like that of Elas. Korel says that a ship for only a few of them would have to be enormous.</li>
+          <li>Belief: seventy years before the story a theoretician proved that no ship could pass the cloud, and the attempts stopped.</li>
+        </ul>
+        <h3>Why they cannot continue from where their probes left off</h3>
+        <p>The Yeirane sent four probes toward the wall, which Korel compares with the Voyagers of Earth. The few that passed it entered the cloud, and all four fell silent within a few years. A new ship cannot start from that point, for these reasons:</p>
+        <ul class="cx-conv">
+          <li>No last report: the signals ended without an explanation. The labs know when each probe fell silent, and they can only guess whether dust, heat or the plasma in front of the antenna was the cause.</li>
+          <li>No map: each probe measured one straight line, and all of them went through the thickest part. The result is four directions to avoid and no direction to take.</li>
+          <li>A wall that changes: the density of the plasma is different from week to week, so old measurements describe a wall that no longer exists.</li>
+          <li>Nothing stays behind: a probe leaves no station, fuel or road. The next ship begins at Ornesh and crosses the whole distance again.</li>
+          <li>Lost machines: the probes still drift outward, without power. They cannot answer, brake or wait for a ship.</li>
+          <li>The wrong design: a thin hull of resin failed four times. A larger ship with the same hull meets more dust, because its front is wider, and it carries a crew.</li>
+          <li>A long pause: after the proof about the cloud, no new probe was built for seventy years.</li>
+        </ul>
+        <p>The human Voyagers lasted longer. They crossed the wall of the Sun in 2012 and 2018 and kept sending, because the plasma there is thin and the cloud is far away. At 17 km/s, Voyager 1 needs about 300 years to reach its inner edge. Even so, they lose about 4 watts a year and will fall silent in the 2030s. At their speed, the way from Elas to TOI-9184 would take about 200,000 years.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>Voyager 1 and 2</th>
+                <th>Probes of the Yeirane</th>
+                <th>Picardie</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Crew</th>
+                <td data-label="Voyager 1 and 2">None</td>
+                <td data-label="Probes of the Yeirane">None</td>
+                <td data-label="Picardie">About 6,000 people</td>
+              </tr>
+              <tr>
+                <th>Hull</th>
+                <td data-label="Voyager 1 and 2">Less than a tonne</td>
+                <td data-label="Probes of the Yeirane">Thin, made of resin</td>
+                <td data-label="Picardie">Layers of added plates</td>
+              </tr>
+              <tr>
+                <th>Path</th>
+                <td data-label="Voyager 1 and 2">Straight out</td>
+                <td data-label="Probes of the Yeirane">Straight through the thickest part</td>
+                <td data-label="Picardie">A winding line through the coldest plasma</td>
+              </tr>
+              <tr>
+                <th>Dust</th>
+                <td data-label="Voyager 1 and 2">No protection needed at 17 km/s in thin space</td>
+                <td data-label="Probes of the Yeirane">No protection</td>
+                <td data-label="Picardie">A second ring that turns around the hull, darts sent ahead, and forward shields</td>
+              </tr>
+              <tr>
+                <th>Crossing</th>
+                <td data-label="Voyager 1 and 2">In 2012 and 2018</td>
+                <td data-label="Probes of the Yeirane">Four probes, silent within a few years</td>
+                <td data-label="Picardie">About three weeks, out of the system of Elas</td>
+              </tr>
+              <tr>
+                <th>After the wall</th>
+                <td data-label="Voyager 1 and 2">They drift and lose power</td>
+                <td data-label="Probes of the Yeirane">No signal</td>
+                <td data-label="Picardie">The bubble opens, and the fleet travels 11.1 light-years in about nine days</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>What the Picardie did differently</h3>
+        <p>The humans also began again from home, and used the Voyagers only as a warning. Both had met the wall in the same direction, so the Picardie mapped the opposite one, found the region where the plasma is least even, and followed a cold path through it. Korel notes that this needed patience and no new physics.</p>
+        <p>With such a map the Yeirane could begin again too, which is why their physicists want it most of all. They also have no darts, because no asteroid has ever come toward Ornesh and they never had to build any. Energy is a smaller problem. The bubble needs about 4 &times; 10<sup>16</sup> J once, which is what the planet and its moons use in about 50 minutes. The difficulty is to store this in one ship, and their physicists still doubt that the engine can work.</p>
+        <p>The wall, the cloud, the four probes, the resin, the proof, the map, the plates, the ring, the darts, the shields and the energy of the bubble come from the story. The energy of the dust and the travel times are worked out. The strength of the wall of Elas, its effect on a hull, what the labs know about the silence of the probes and the pause after the proof are set for this page. The figures for the Voyagers have their sources on the <a href="credits.html">credits page</a>.</p>
+      </section>
+      <h2 id="ye-states">States and society</h2>
+      <section aria-labelledby="ye-states">
+        <p>The planet is divided between an East of rich states around the eastern sea and a West poorer in money and richer in ore. Ishelli-Grav leads the Pact of the Eastern Sea with Tal-Seraan. Orhuun and Keshtari form a defense treaty in the West. The Naiir Islands stay neutral and feed both, and Uusti belongs to neither pact. Children who stand in poor soil grow thin, and the thin and dry ones from the West are separated in work, housing and pairing. The <a href="self-analysis.html">self-analysis</a> describes each state and its parallels.</p>
+      </section>
+      <h2 id="ye-faith">Faiths</h2>
+      <section aria-labelledby="ye-faith">
+        <ul class="cx-conv">
+          <li>The light of the star, in the five southern states: the light of Elas gives every life its first food before the soil does.</li>
+          <li>The faith of the soil, in the West: the dead go back into the soil and feed the next ones through the feet, so the old are buried under the light beds.</li>
+          <li>The north coast: the sea knows everything that happens on the shore, the answer to every knot in the song of the cord.</li>
+        </ul>
+        <p>Most young people in the cities follow no faith. A faith stated in cubes always comes out marked as a guess, and Korel's teachers said that did more against the old faiths than any law.</p>
+      </section>
+      <h2 id="ye-history">History</h2>
+      <section aria-labelledby="ye-history">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>When</th>
+                <th>Event</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Deep past</td>
+                <td data-label="Event">The rooted age. The outer legs free themselves on the coast of the eastern sea.</td>
+              </tr>
+              <tr>
+                <td>Before the union</td>
+                <td data-label="Event">Ruling houses own the light beds. Battles are fought by pushing until the Petal-cutter takes blades into battle.</td>
+              </tr>
+              <tr>
+                <td>About 400 years</td>
+                <td data-label="Event">The heirs of Ishelli and Grav press heads, in year 1 of the common calendar.</td>
+              </tr>
+              <tr>
+                <td>About 300 years</td>
+                <td data-label="Event">The trade script of the eastern sea grows into the auxiliary language.</td>
+              </tr>
+              <tr>
+                <td>About 250 years</td>
+                <td data-label="Event">The ruling houses of the West sell mining and farming rights to companies of Ishelli-Grav for weapons and loans.</td>
+              </tr>
+              <tr>
+                <td>About 210 to 110 years</td>
+                <td data-label="Event">Ishelli-Grav occupies the Naiir Islands as a supply base for its fleet.</td>
+              </tr>
+              <tr>
+                <td>About 140 years</td>
+                <td data-label="Event">Iles Raneke founds Uusti, makes the light beds public and moves courts and schools to the cubes. The north coast joins by a vote under soldiers.</td>
+              </tr>
+              <tr>
+                <td>About 90 years</td>
+                <td data-label="Event">The mountain valleys form the union of Keshtari.</td>
+              </tr>
+              <tr>
+                <td>About 70 years</td>
+                <td data-label="Event">A general takes power on the Naiir Islands and rules seventeen years. A physicist proves no ship of the Yeirane can pass the Oort cloud.</td>
+              </tr>
+              <tr>
+                <td>About 60 years</td>
+                <td data-label="Event">Revolution in Orhuun. The force wing takes power as the shared light beds.</td>
+              </tr>
+              <tr>
+                <td>About 50 years</td>
+                <td data-label="Event">Treaty of Naiir Neutrality.</td>
+              </tr>
+              <tr>
+                <td>About 35 years</td>
+                <td data-label="Event">Coup in Orhuun backed by Ishelli-Grav. A military council rules about twenty years.</td>
+              </tr>
+              <tr>
+                <td>About 30 years</td>
+                <td data-label="Event">Mines on the moons. The western defense treaty and the missile war begin.</td>
+              </tr>
+              <tr>
+                <td>About 20 years</td>
+                <td data-label="Event">Uusti, Tal-Seraan and the islands try a common money, the ista, which ends six years later.</td>
+              </tr>
+              <tr>
+                <td>Eight months</td>
+                <td data-label="Event">A human ship begins sending counting, the hydrogen line, pictures and texts.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Years in this table are years of Ornesh, as the texts of Uusti and the islands give them.</p>
+      </section>
+      <h2 id="ye-home">The home system</h2>
+      <section aria-labelledby="ye-home">
+        <p>Elas has six planets: Sirna, the burnt one; Kesera, a desert of white silica with breathable air and a single station at its cold pole; Ornesh, the soil; Iiler, a rocky world under ice and thick hydrogen air; Heroina, the great lamp, a gas giant with towns on its moons; and Tailes, a small blue ice giant seen only through telescopes. The <a href="maps.html">maps page</a> shows each of them.</p>
+      </section>
+      <footer class="end">
+        <p>The <a href="glossary.html">glossary</a> gives the native spelling of each word on this page.</p>
+      </footer>
+
+    </main>
+  </body>
+</html>

@@ -400,6 +400,7 @@
 }
 /* the notice about WebGL, for browsers that draw without it */
 .mp-gl {
+  position: relative;
   margin: 0 0 1.1rem;
   padding: 0.8rem 1.1rem;
   border: 1px solid var(--rule);
@@ -409,11 +410,38 @@
   color: var(--ink);
   font: 1.05rem/1.5 var(--sans);
 }
+/* the X sits in the corner, level with the first line; only the summary
+   keeps clear of it, the text below has the full width */
 .mp-gl-x {
-  float: right;
-  margin: -0.15rem 0 0.3rem 1rem;
+  position: absolute;
+  top: 0.6rem;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0.3rem;
+  background: transparent;
+  color: var(--ink-2);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.mp-gl-x .ico {
+  width: 1rem;
+  height: 1rem;
+}
+.mp-gl-x:hover {
+  background: color-mix(in srgb, var(--ink) 12%, transparent);
+  color: var(--ink);
+}
+.mp-gl-x:focus-visible {
+  outline: 2px solid var(--hl-yellow);
+  outline-offset: -2px;
 }
 .mp-gl summary {
+  padding-right: 1.5rem;
   cursor: pointer;
 }
 .mp-gl-more {
@@ -737,4 +765,9 @@
   .mp-facts {
     columns: 1;
   }
+}
+/* the player on the page of the hymn */
+.hy-audio {
+  display: block;
+  width: 100%;
 }

@@ -1,7 +1,5 @@
 # Hǟlĭn
 
-Note: this is a manual copy of the repository on [GitLab](https://gitlab.com/window-ops-web/halin).
-
 A roleplay story in the format of Keep the Life and R-174. Matias, born on an intergenerational ship, lands on the Plantoids' planet and meets Korel Yashi, a young researcher at a coastal station in Uusti.
 
 The question behind it is how would beings with another body perceive love and friendship?

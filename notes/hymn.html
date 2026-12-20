@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halin: EZB_EKT</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/notes/tokens.css">
+    <link rel="stylesheet" href="../css/notes/base.css">
+    <link rel="stylesheet" href="../css/notes/masthead.css">
+    <link rel="stylesheet" href="../css/notes/dock.css">
+    <link rel="stylesheet" href="../css/notes/tabs.css">
+    <link rel="stylesheet" href="../css/notes/end.css">
+    <link rel="stylesheet" href="../css/notes/motion.css">
+    <link rel="stylesheet" href="../css/notes/pages.css">
+    <link rel="stylesheet" href="../css/notes/glossary.css">
+    <link rel="stylesheet" href="../css/notes/print.css">
+    <link rel="stylesheet" href="../css/notes/hnotes.css">
+    <script src="../js/notes/base/core.js" defer></script>
+    <script src="../js/notes/base/theme.js" defer></script>
+    <script src="../js/notes/base/motion.js" defer></script>
+    <script src="../js/notes/text/pretty.js" defer></script>
+    <script src="../js/notes/text/width.js" defer></script>
+    <script src="../js/notes/pages/concept.js" defer></script>
+    <script src="../js/notes/reading/settings.js" defer></script>
+    <script src="../js/notes/reading/tocmenu.js" defer></script>
+    <script src="../js/notes/pages/settings.js" defer></script>
+    <script src="../js/notes/base/scrollfocus.js" defer></script>
+  </head>
+  <body class="cx-page pretty">
+    <header class="mast cx-mast">
+      <div class="mast-title">
+        <h1>Hǟlĭn</h1>
+        <p class="mast-sub">The hymn of the ship</p>
+      </div>
+      <button type="button" class="tool set-btn" aria-expanded="false" aria-controls="settings">Settings<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L8 10l3.5-3.5"/></svg></button>
+      <div class="mast-tools-wrap" id="settings" role="group" aria-label="Settings" data-open-key="notes-settings-open" data-start="closed" hidden>
+        <div class="mast-tools">
+          <span class="set-close-part"><button type="button" class="tool set-close">Close</button></span>
+          <button type="button" class="tool" data-toggle="pretty" data-default="1" aria-pressed="true">Pretty wrap: on</button>
+          <button type="button" class="tool" id="t-store" aria-pressed="false">Remember settings: this tab</button>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="th-label">
+            <span class="tg-label" id="th-label">Theme</span>
+            <button type="button" class="tool" data-theme-set="dark" aria-pressed="true">Dark</button>
+            <button type="button" class="tool" data-theme-set="light" aria-pressed="false">Light</button>
+            <button type="button" class="tool" data-theme-set="system" aria-pressed="false">System</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="mo-label">
+            <span class="tg-label" id="mo-label">Motion</span>
+            <button type="button" class="tool" data-motion-set="system" aria-pressed="true">System</button>
+            <button type="button" class="tool" data-motion-set="reduced" aria-pressed="false">Reduced</button>
+            <button type="button" class="tool" data-motion-set="full" aria-pressed="false">Full</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="sp-label">
+            <span class="tg-label" id="sp-label">Scroll speed</span>
+            <button type="button" class="tool" data-speed-set="slow" aria-pressed="false">Slow</button>
+            <button type="button" class="tool" data-speed-set="normal" aria-pressed="true">Normal</button>
+            <button type="button" class="tool" data-speed-set="fast" aria-pressed="false">Fast</button>
+          </div>
+          <span class="tool-sep" aria-hidden="true"></span>
+          <div class="tool-group" role="group" aria-labelledby="pw-label">
+            <span class="tg-label" id="pw-label">Page width</span>
+            <button type="button" class="tool" data-step="-4" aria-label="Narrower">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8h10"/>
+              </svg>
+            </button>
+            <output class="tg-out" id="t-width-out" aria-live="polite">76 rem</output>
+            <button type="button" class="tool" data-step="4" aria-label="Wider">
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3v10M3 8h10"/>
+              </svg>
+            </button>
+            <button type="button" class="tool" data-width="full" aria-pressed="false">Full</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="toc-dock">
+      <button type="button" class="toc-tuck" aria-pressed="false" aria-label="Hide the settings button" title="Hide the settings button"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="toc-set" aria-expanded="false" aria-controls="settings">Settings</button>
+    </div>
+    <main class="cx">
+      <nav class="cx-tabs" aria-label="Pages">
+        <a class="tab" href="../index.html">Story</a>
+        <a class="tab" href="concept.html">Concept</a>
+        <a class="tab" href="summary.html">Summary</a>
+        <a class="tab" href="glossary.html">Glossary</a>
+        <a class="tab" href="yeirane.html">Yeirane</a>
+        <a class="tab" href="language.html">Language</a>
+        <a class="tab" href="ship.html">Ship</a>
+        <a class="tab" href="maps.html">Maps</a>
+        <a class="tab" href="self-analysis.html">Self-analysis</a>
+        <a class="tab" href="making.html">Making</a>
+        <a class="tab" href="critics.html">Critics</a>
+        <a class="tab" href="credits.html">Credits</a>
+      </nav>
+      <p class="cx-title">EZB_EKT is the hymn of the Picardie. It has no lyrics. The crew chose it inside the bubble, between the departure from Elas and the arrival at TOI-9184.</p>
+      <h2 id="hy-song">The song</h2>
+      <section aria-labelledby="hy-song">
+        <audio class="hy-audio" controls preload="none" src="../audio/EZB_EKT.mp3"><a href="../audio/EZB_EKT.mp3">EZB_EKT, MP3</a></audio>
+        <p>Length: 3 minutes and 1 second. The theme is in the hijaz mode on D. It starts at 132 beats a minute and reaches 153 near the end.</p>
+        <p>The name consists of two abbreviations of the European Central Bank: EZB in German and EKT, written ΕΚΤ, in Greek. In the euro crisis Germany was the largest creditor and Greece the country with the largest loans, and the title writes both names side by side.</p>
+      </section>
+      <h2 id="hy-history">How it became the hymn</h2>
+      <section aria-labelledby="hy-history">
+        <div class="hn-tw">
+          <table class="hn-t">
+            <thead>
+              <tr>
+                <th>When</th>
+                <th>Event</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2124</td>
+                <td data-label="Event">Students at the ship school made a game about a running man</td>
+              </tr>
+              <tr>
+                <td>2125</td>
+                <td data-label="Event">A map of the euro countries replaced the running man</td>
+              </tr>
+              <tr>
+                <td>2126</td>
+                <td data-label="Event">The map grew to all of Europe</td>
+              </tr>
+              <tr>
+                <td>2127</td>
+                <td data-label="Event">Players could draw countries of their own</td>
+              </tr>
+              <tr>
+                <td>2128</td>
+                <td data-label="Event">Work began on a map of the whole Earth</td>
+              </tr>
+              <tr>
+                <td>13 April 2129</td>
+                <td data-label="Event">A maintainer wrote the script in the evening and the night</td>
+              </tr>
+              <tr>
+                <td>14 April 2129</td>
+                <td data-label="Event">The night shift at the recyclers played the piece</td>
+              </tr>
+              <tr>
+                <td>15 April 2129</td>
+                <td data-label="Event">It was played in the canteen</td>
+              </tr>
+              <tr>
+                <td>17 April 2129</td>
+                <td data-label="Event">A message on the internal network called it the hymn</td>
+              </tr>
+              <tr>
+                <td>18 April 2129</td>
+                <td data-label="Event">The last version of the script was committed</td>
+              </tr>
+              <tr>
+                <td>21 April 2129</td>
+                <td data-label="Event">Korel recorded the choice of the crew</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>The running man</h3>
+        <p>In 2124 a history class at the ship school studied the euro crisis, and a group of students handed in a small game. A man ran from three pursuers, the lenders of the Troika. The music was generated by code, because the run became up to 15 percent faster when the pursuers were near, and a recording would not have sounded right when sped up. The game was fun for an evening and explained little. The player learned that the man was running, and never why he owed anything.</p>
+        <h3>The map</h3>
+        <p>In 2125 the students replaced the running man with a map of the eurozone countries. The player now looked at the crisis from a distance in terms of loans and interest rates, and watched the result in the numbers of each country. The soundtrack of the first game was kept, and the theme of the run played when the Troika arrived in a country. Slower pieces were added for the long months between decisions.</p>
+        <p>Three of the students stayed as maintainers. They kept the simulator on the internal git and reviewed the changes that residents sent in. The map grew to all of Europe, with wars, borders, peace treaties and detailed public spending simulation, and later received an editor for invented countries. In 2128 the maintainers began to extend it to the whole Earth. That work was still unfinished when the bubble opened.</p>
+        <h3>The first night</h3>
+        <p>On 13 April 2129 the window screens turned gray, and the relay became silent in both directions. No news, films or music arrived from Earth. On the internal network, which stayed open, residents asked one another for something to listen to.</p>
+        <p>One of the maintainers had a free evening. The larger map needed more music, and she wanted to test how much the old sound code could play at once. She wrote a script that put the themes of the game one after another, from the running man to the newest pieces. The name of the script began as a joke among the maintainers: EZB_EKT is the same bank written twice, in German and in Greek, as if it were negotiating with itself.</p>
+        <p>The script was short, since the sounds and the tunes already existed. The first attempt prepared every note at the start and took far too long, so she changed it to create each note just before it was heard. After midnight she sent the script to another maintainer, who was on the night shift at the recyclers. He ran it on his console and heard a slightly different song, because the plucked strings used random numbers. They agreed on a fixed seed, 2010, the year of the first loan to Greece. From then on, every console produced the same song.</p>
+        <p>He played it aloud to the night shift as a joke. His colleagues laughed at the name, listened to the end and asked for it to be played again. It was already playing when the morning shift came in.</p>
+        <h3>From deck to deck</h3>
+        <p>People on the morning shift shared the file with each other on the internal network, and it soon became the most played song in the canteen at breakfast. At this point the maintainers began to have listeners who reported errors. Some drum sounds began with a click, because their start fell between two samples. The drums covered the strings, so the level of each instrument was moved to a separate file and adjusted there. The last version was committed on 18 April.</p>
+        <p>Some residents found the song too harsh, and a few shared softer versions of their own. The canteen continued to play the original. The Greek families recognized the run at once, and the Portuguese and Bosnian families heard their own years of crisis in it. At first people called it "the canteen song". On 17 April the canteen's playlist listed it as "Hymn of the Picardie", which was meant as a joke, like the name of the script. By the end of the jump, this had become its usual name.</p>
+        <h3>No vote</h3>
+        <p>The hymn was never put to a vote. The parliament had no session during the jump, and Korel Yashi, as president, gave no opinion. On 21 April Korel added one line to the calendar of the parliament: "During the jump, the people aboard chose a hymn". The map of the whole Earth is still being extended. The hymn is kept in the same repository, in a folder of its own, outside the game.</p>
+      </section>
+      <h2 id="hy-harsh">Why it sounds harsh</h2>
+      <section aria-labelledby="hy-harsh">
+        <p>Many residents say that the song is not harmonious enough because the theme is harsh in its notes, and the second theme in its sound.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>Theme</th>
+                <th>Second theme on top, slower</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Time in which the tune is a half step from a note of the chord or the bass</th>
+                <td data-label="Theme">26%</td>
+                <td data-label="Second theme, slow">16%</td>
+              </tr>
+              <tr>
+                <th>Steps of the tune that are half steps</th>
+                <td data-label="Theme">24 of 45</td>
+                <td data-label="Second theme, slow">7 of 23</td>
+              </tr>
+              <tr>
+                <th>Waveform of the main voice</th>
+                <td data-label="Theme">One square wave</td>
+                <td data-label="Second theme, slow">Two sawtooth waves and a square wave, overdriven</td>
+              </tr>
+              <tr>
+                <th>Average level</th>
+                <td data-label="Theme">-15.7 dB</td>
+                <td data-label="Second theme, slow">-12.0 dB</td>
+              </tr>
+              <tr>
+                <th>Peaks above the average level</th>
+                <td data-label="Theme">17.1 dB</td>
+                <td data-label="Second theme, slow">13.4 dB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="cx-conv">
+          <li>The scale: the hijaz mode puts E flat a half step above its home note D, and then jumps three half steps to F sharp. The theme crosses this gap seven times.</li>
+          <li>The chords: the scale meets chords that it does not fit. The theme plays F sharp against chords with a G, and returns to E flat over a chord on D in its last bar.</li>
+          <li>The overdrive: each held voice of the second theme is pushed until the tops of its waves are flattened. This adds overtones, as in an overdriven guitar.</li>
+          <li>The tuning: the two sawtooth waves of a voice are 11 hundredths of a half step apart. They drift in and out of phase two to four times a second, which is heard as a slow trembling.</li>
+          <li>The pressure: the slow second theme is the loudest part measured in the recording. Its notes are held at one level, and the difference between its peaks and its average is the smallest.</li>
+          <li>The tritone: near its end, the second theme holds C sharp over a G for half a bar. This interval of six half steps asks for a resolution, and the bar continues with a B flat against an A in the chord.</li>
+          <li>The climb: before the full band enters, the script holds a chord of A, C sharp, E and B flat for almost four bars, with a half step inside the chord.</li>
+        </ul>
+        <p>The harsh notes usually move on by a step to one that fits. The last chord has only the notes D and A, without the F or F sharp that would make it sound sad or happy.</p>
+        <p>The song expresses a people of many nations that resists one crisis after another. The theme returns after every interruption.</p>
+      </section>
+      <h2 id="hy-korel">What Korel hears</h2>
+      <section aria-labelledby="hy-korel">
+        <p>Korel is president and researcher at the same time, and studies the song as a researcher:</p>
+        <ul class="cx-conv">
+          <li>Low notes: the bass and the drone are between about 55 and 150 Hz, below the range of the petals. Korel feels them through the feet, as vibrations of the floor.</li>
+          <li>The tune: most of it is above 300 Hz, and the petals hear it as they hear a voice.</li>
+          <li>The harsh voice: it is made of tones that are slightly out of tune with one another. The two membranes of a Yeirane's voicebox work in the same way and give the voice its buzz. Humans hear a rough sound, and Korel hears something close to a voice.</li>
+          <li>The order: in the opening the low note sounds before the tune. Korel notes that the feet know about the song before the petals do.</li>
+        </ul>
+      </section>
+      <h2 id="hy-parts">The parts</h2>
+      <section aria-labelledby="hy-parts">
+        <p>The original description of the song states that it is about the Greek crisis from 2009 to 2018. However, the crew has given new meanings to the parts that it describes. The parts follow the music, so some events of the ship are out of order.</p>
+        <div class="hn-tw">
+          <table class="hn-t hn-fit">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Music</th>
+                <th>In the Greek crisis</th>
+                <th>On the ship</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>0:00</th>
+                <td data-label="Music">A lute, slow, over one low note</td>
+                <td data-label="In the Greek crisis">The new government finds a hole in the budget, October 2009</td>
+                <td data-label="On the ship">The tanks for fuel water are empty</td>
+              </tr>
+              <tr>
+                <th>0:14</th>
+                <td data-label="Music">Bass and drums, then the theme</td>
+                <td data-label="In the Greek crisis">The first loan is agreed, May 2010</td>
+                <td data-label="On the ship">The canteen fills with protesters</td>
+              </tr>
+              <tr>
+                <th>0:51</th>
+                <td data-label="Music">The second theme, slow and harsh</td>
+                <td data-label="In the Greek crisis">The second loan is agreed, February 2012</td>
+                <td data-label="On the ship">Three missiles rise toward the fleet</td>
+              </tr>
+              <tr>
+                <th>1:05</th>
+                <td data-label="Music">The theme in two voices</td>
+                <td data-label="In the Greek crisis">Greece votes twice in six weeks, 2012</td>
+                <td data-label="On the ship">The ship elects its first parliament</td>
+              </tr>
+              <tr>
+                <th>1:20</th>
+                <td data-label="Music">Everything stops</td>
+                <td data-label="In the Greek crisis">The public broadcaster is closed, June 2013</td>
+                <td data-label="On the ship">The relay to Earth becomes silent</td>
+              </tr>
+              <tr>
+                <th>1:23</th>
+                <td data-label="Music">Half speed, with bells</td>
+                <td data-label="In the Greek crisis">More than one worker in four has no job, 2013</td>
+                <td data-label="On the ship">The gray days inside the bubble</td>
+              </tr>
+              <tr>
+                <th>1:52</th>
+                <td data-label="Music">The drums return and climb</td>
+                <td data-label="In the Greek crisis">Voters choose a government that promises to end the cuts, January 2015</td>
+                <td data-label="On the ship">The Casimir bank fills</td>
+              </tr>
+              <tr>
+                <th>2:00</th>
+                <td data-label="Music">The second theme, with the beat of the run</td>
+                <td data-label="In the Greek crisis">The banks close, June 2015</td>
+                <td data-label="On the ship">The parliament votes to leave the system of Elas</td>
+              </tr>
+              <tr>
+                <th>2:14</th>
+                <td data-label="Music">The theme at its loudest</td>
+                <td data-label="In the Greek crisis">In a referendum, 61 percent vote No, July 2015</td>
+                <td data-label="On the ship">The referendum of 9 April</td>
+              </tr>
+              <tr>
+                <th>2:28</th>
+                <td data-label="Music">The theme, faster and faster</td>
+                <td data-label="In the Greek crisis">Leaders of the euro countries negotiate for 17 hours, July 2015</td>
+                <td data-label="On the ship">The fleet flies through the plasma wall</td>
+              </tr>
+              <tr>
+                <th>2:48</th>
+                <td data-label="Music">Three chords, then one low note</td>
+                <td data-label="In the Greek crisis">The third loan is agreed, August 2015</td>
+                <td data-label="On the ship">The bubble opens</td>
+              </tr>
+              <tr>
+                <th>2:52</th>
+                <td data-label="Music">The lute, alone</td>
+                <td data-label="In the Greek crisis">The last loan program ends, August 2018</td>
+                <td data-label="On the ship">The window screens turn gray</td>
+              </tr>
+              <tr>
+                <th>2:55</th>
+                <td data-label="Music">An open chord</td>
+                <td data-label="In the Greek crisis">It is unclear whether Greece could have got away</td>
+                <td data-label="On the ship">The next planet is still unknown</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <h2 id="hy-files">The files</h2>
+      <section aria-labelledby="hy-files">
+        <p>The song exists outside the story. It is TROIKA.RUN, rendered by a program from the music of the games Selk and ECB Simulator. The program generates its random numbers from the seed 2010.</p>
+        <ul class="cx-conv">
+          <li><a href="../audio/EZB_EKT.mp3">EZB_EKT.mp3</a>: the song, 7 MB</li>
+          <li><a href="../audio/EZB_EKT-source.zip">EZB_EKT-source.zip</a>: the song without loss (FLAC), the original description, the full source code and its license GPL 3.0, 22 MB</li>
+        </ul>
+      </section>
+      <footer class="end">
+        <p>The <a href="ship.html">ship page</a> describes the Picardie and its voyage.</p>
+      </footer>
+    </main>
+  </body>
+</html>

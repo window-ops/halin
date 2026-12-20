@@ -243,7 +243,8 @@
           for (k = first + 1; k <= LAST; k++) if (fits(places[0], k)) return;
           return;
         }
-        at = [n.lon, n.lat]; spots = l.k.dot ? SPOTS.map(function (x, i) { return beside(l.s[0], i); }) : n.k === "nation" || n.k === "relief" ? [[0, 0], [0, 15], [0, -15]] : [[0, 0]];
+        /* the name of a nation stays on the middle of its country, and shows from the first scale at which it has room there */
+        at = [n.lon, n.lat]; spots = l.k.dot ? SPOTS.map(function (x, i) { return beside(l.s[0], i); }) : n.k === "relief" ? [[0, 0], [0, 15], [0, -15]] : [[0, 0]];
         for (k = Math.max(first, Math.ceil(2 * Math.log(Math.max(1, l.k.from)) / Math.LN2)); k <= LAST; k++) for (i = 0; i < spots.length; i++) {
           b = [boxOf(spots[i][0], spots[i][1], l.s[0], 2)]; if (l.k.dot) b.push([-4, -4, 4, 4]); if (!clear(at, b, k)) continue;
           o = { at: at, from: k, shape: 0, dx: spots[i][0], dy: spots[i][1], boxes: b }; done.push(o); out.set(l, o); return;

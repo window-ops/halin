@@ -107,20 +107,21 @@
       <p class="cx-title">The planets the story visits or names, in one map program. Choose a planet, then a globe, a flat map or its data, a physical or an elevation style, and turn the overlay, the names and the names of the relief on or off. The data view lists the figures of each planet. Source tags in Settings marks which of them the story states.</p>
       <div class="mp-app">
         <div class="mp-gl" data-gl="off" hidden>
-          <button type="button" class="tool mp-gl-x">Hide this notice</button>
+          <button type="button" class="mp-gl-x" aria-label="Hide this notice" title="Hide this notice"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg></button>
           <details>
-          <summary><strong>WebGL is off or hidden in this browser.</strong> The map works, and turns more smoothly with it on. <span class="mp-gl-more">What it does and how to turn it on</span></summary>
+          <summary><strong>WebGL is off or hidden in this browser.</strong> The map works. With it on, the map moves more smoothly and stays at the chosen resolution. <span class="mp-gl-more">What it does and how to turn it on</span></summary>
           <p>WebGL is the part of a browser that lets a page draw with the graphics processor. Most browsers have it on by default. LibreWolf and some others turn it off, because websites can use it to recognize a visitor by the graphics card, which is called fingerprinting.</p>
           <p>This page uses WebGL only to draw the planets. It collects nothing about you or your device and sends nothing anywhere.</p>
-          <p>With WebGL on, the graphics processor draws the globe at full sharpness while it turns, and the processor of the computer has less to do. With WebGL off, the page draws the same map itself, coarser in motion and sharp again at rest.</p>
+          <p>With WebGL on, the graphics processor draws the map at the chosen resolution while it moves, and the processor of the computer has less to do.</p>
+          <p>With WebGL off, the page draws the same map itself. While the globe turns, its resolution is low at every setting, High and Maximum included, and the flat map is less sharp while it moves. At rest, the chosen resolution appears within a few seconds, or later on a slow computer.</p>
           <p>To turn it on in LibreWolf or Firefox, open <code>about:config</code>, set <code>webgl.disabled</code> to <code>false</code> and reload this page. The setting is applicable for every website until you change it back. Newer versions of LibreWolf add a permission for each website: with the setting changed, they hide WebGL from a website until you allow it there. If the browser asks for it on this page, allow it and reload. In Chrome, Edge and similar browsers the setting is under System, as graphics acceleration.</p>
         </details>
         </div>
         <div class="mp-gl" data-gl="slow" hidden>
-          <button type="button" class="tool mp-gl-x">Hide this notice</button>
+          <button type="button" class="mp-gl-x" aria-label="Hide this notice" title="Hide this notice"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg></button>
           <details>
-          <summary><strong>This browser draws without a graphics processor.</strong> The map works, and turns more smoothly with one. <span class="mp-gl-more">What can be done</span></summary>
-          <p>WebGL is on and runs on the main processor, which is slower than the map's own drawing, so the page draws the map itself: coarser in motion and sharp again at rest.</p>
+          <summary><strong>This browser draws without a graphics processor.</strong> The map works. With one, the map moves more smoothly and stays at the chosen resolution. <span class="mp-gl-more">What can be done</span></summary>
+          <p>WebGL is on and runs on the main processor, which is slower than the map's own drawing, so the page draws the map itself. While the globe turns, its resolution is low at every setting, High and Maximum included, and the flat map is less sharp while it moves. At rest, the chosen resolution appears within a few seconds, or later on a slow computer.</p>
           <p>In Chrome, Edge and similar browsers the setting is under System, as graphics acceleration. An update of the graphics driver can help as well.</p>
           <p>This page uses the graphics processor only to draw the planets. It collects nothing about you or your device and sends nothing anywhere.</p>
         </details>
@@ -199,7 +200,7 @@
         <ul class="cx-conv">
           <li><span class="tag tag-s">stated</span> Every placement the story gives is followed: the zero meridian through Sirishte, the station on the outer east coast of Uusti at the common day plus four, Shainora 340 km up the coast line, Raisala on the coast south of the station, Kelsani inland, the Naiir Islands between East and West.</li>
           <li><span class="tag tag-a">added</span> The coastlines, relief, climate, borders and the invented towns are drawn for this page, and so are the craters of Sirna. Most relief names are new to the lore as well: on the planets of Elas each people names the land in its own language, the auxiliary language, Tali, Old Seraani, Sheiri, Orhuuni or Naiiri, and on TOI-9184.01 the science office of the Picardie gave the names. The data view explains them. The relief follows a plate layout and the colors follow a climate model of latitude, height and prevailing winds.</li>
-          <li><span class="tag tag-r">sourced</span> Earth uses the coasts, lakes, borders and the names of seas and relief of Natural Earth, the land colors and land heights of NASA's Visible Earth and the sea floor of ETOPO1, with the member states of the European Union except Cyprus, and Bosnia and Herzegovina, the nations aboard the Picardie, in gold with their names on the political layer.</li>
+          <li><span class="tag tag-r">sourced</span> Earth uses the coasts, lakes, borders and the names of seas and relief of Natural Earth, the land colors and land heights of NASA's Visible Earth and the sea floor of ETOPO1, with the member states of the European Union except Cyprus, Luxembourg and Malta, and Bosnia and Herzegovina, the nations aboard the Picardie, in gold with their names on the political layer.</li>
         </ul>
         <h3>Resolution</h3>
         <p>At full detail the flat maps of Earth, Ornesh, Iiler and TOI-9184.01 are 16,384 pixels wide, those of Kesera, Sirna and Heroina 8,192, and that of Tailes 4,096. Sirna was drawn at that size. The other invented planets were drawn at 2,048 or 4,096 pixels and enlarged four times with the upscaling model Real-ESRGAN. When a view is closer than the sharpest tile, the page upscales the picture as it draws it. Globe and flat map use the same tiles and the same largest scale. The resolution, set with the gear button on the map, trades sharpness for speed.</p>
